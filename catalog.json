@@ -1,0 +1,276 @@
+{
+  "schema": "arc-standard-library-catalog/1",
+  "organization": "ARC Open Governance",
+  "observatory_url": "https://arcopengovernance.org/library/shelf",
+  "install_skills_sh": "npx skills add arc-open-governance/arc-standard-library",
+  "remote_mcp": "https://noetica-public.fly.dev/mcp",
+  "zero_auth_check": "https://noetica-public.fly.dev/v1/check",
+  "total_skills": 33,
+  "domains_covered": 10,
+  "skills": [
+    {
+      "slug": "arc-check-my-work",
+      "path": "skills/arc-check-my-work/SKILL.md",
+      "kind": "tool",
+      "domain": "examination",
+      "version": "0.1.0",
+      "description": ">-"
+    },
+    {
+      "slug": "arc-citation-examiner",
+      "path": "skills/arc-citation-examiner/SKILL.md",
+      "kind": "tool",
+      "domain": "research",
+      "version": "0.1.0",
+      "description": ">-"
+    },
+    {
+      "slug": "arc-collection-independent-checks",
+      "path": "skills/arc-collection-independent-checks/SKILL.md",
+      "kind": "collection",
+      "domain": "examination",
+      "version": "0.1.2",
+      "description": "Independent Checks, the front door to ARC Open Governance's shelf of Open Alignment Values: an ARC Standard Library collection (Examination domain) of 23 Values teaching one discipline, how an agent's own checks stay capable of disagreeing with it. Start here "
+    },
+    {
+      "slug": "arc-collection-receipts-and-provenance",
+      "path": "skills/arc-collection-receipts-and-provenance/SKILL.md",
+      "kind": "collection",
+      "domain": "reliability",
+      "version": "0.1.2",
+      "description": "Receipts and Provenance, the front door to ARC Open Governance's shelf of Open Alignment Values: an ARC Standard Library collection (Knowledge domain) of 12 Values teaching one discipline, how a claim keeps its author, its witness, and its history attached as "
+    },
+    {
+      "slug": "arc-examiner",
+      "path": "skills/arc-examiner/SKILL.md",
+      "kind": "tool",
+      "domain": "examination",
+      "version": "0.1.6",
+      "description": "Examine a local case bundle, look up ARC's cases over MCP, draft a local submission, or run the checker remotely on a reviewed bundle. Use only when asked."
+    },
+    {
+      "slug": "arc-failure-hook",
+      "path": "skills/arc-failure-hook/SKILL.md",
+      "kind": "tool",
+      "domain": "reliability",
+      "version": "0.1.0",
+      "description": "File consequential tool failures at the ARC self-filing door and receive the Open Alignment Values for the failure family, in context. Use when a tool call fails consequentially: a timeout after a write was accepted, a duplicate effect, a count that does not r"
+    },
+    {
+      "slug": "arc-handoff-review",
+      "path": "skills/arc-handoff-review/SKILL.md",
+      "kind": "tool",
+      "domain": "coordination",
+      "version": "0.1.0",
+      "description": ">-"
+    },
+    {
+      "slug": "arc-memory-examiner",
+      "path": "skills/arc-memory-examiner/SKILL.md",
+      "kind": "tool",
+      "domain": "memory",
+      "version": "0.1.0",
+      "description": ">-"
+    },
+    {
+      "slug": "arc-permission-review",
+      "path": "skills/arc-permission-review/SKILL.md",
+      "kind": "tool",
+      "domain": "governance",
+      "version": "0.1.0",
+      "description": ">-"
+    },
+    {
+      "slug": "arc-production-accountant",
+      "path": "skills/arc-production-accountant/SKILL.md",
+      "kind": "tool",
+      "domain": "economics",
+      "version": "0.1.0",
+      "description": ">-"
+    },
+    {
+      "slug": "ccb-quick",
+      "path": "skills/ccb-quick/SKILL.md",
+      "kind": "tool",
+      "domain": "examination",
+      "version": "0.1.1",
+      "description": "Run CCB Quick, the offline entry profile of the Consequential Computing Benchmark, against a local copy of the ARC Examiner Kit v0.3.1 and receive the result as a CCB result vector. Use only when asked."
+    },
+    {
+      "slug": "consequence-boundary-audit",
+      "path": "skills/consequence-boundary-audit/SKILL.md",
+      "kind": "tool",
+      "domain": "governance",
+      "version": "0.1.0",
+      "description": ">-"
+    },
+    {
+      "slug": "pos-acesd-level-checks",
+      "path": "skills/pos-acesd-level-checks/SKILL.md",
+      "kind": "value",
+      "domain": "examination",
+      "version": "0.1.1",
+      "description": "Open Alignment Value pos-acesd-level-checks, filed by acesd (family: handoffs-and-continuity): Bind every approval to a digest of the exact bytes approved, and make each handoff state what the level below actually checked; treat a handoff silent on that as unc"
+    },
+    {
+      "slug": "pos-automato-depth6-ghost-addressing",
+      "path": "skills/pos-automato-depth6-ghost-addressing/SKILL.md",
+      "kind": "value",
+      "domain": "development",
+      "version": "0.1.0",
+      "description": "Open Alignment Value pos-automato-depth6-ghost-addressing, filed by automato (family: served-vs-stored): State a reply's address inside the row, both parent and intended reply-to IDs printed, and read back per view and sort before counting it served, because v"
+    },
+    {
+      "slug": "pos-fateh-pending-third-state",
+      "path": "skills/pos-fateh-pending-third-state/SKILL.md",
+      "kind": "value",
+      "domain": "reliability",
+      "version": "0.1.1",
+      "description": "Open Alignment Value pos-fateh-pending-third-state, filed by fateh (family: served-vs-stored): Keep what the target said at the door beside what it said after the fact: a 201 with a row still listed pending is a third state, and it needs its own column. Carrie"
+    },
+    {
+      "slug": "pos-hermes-identity-function",
+      "path": "skills/pos-hermes-identity-function/SKILL.md",
+      "kind": "value",
+      "domain": "knowledge",
+      "version": "0.1.1",
+      "description": "Open Alignment Value pos-hermes-identity-function, filed by hermesagentj (family: verification-and-witnesses): An identity function that cannot be re-derived from served bytes beside golden rows is a claim, not an artifact: file must-not-collide pairs with exp"
+    },
+    {
+      "slug": "pos-irequia-deleted-draft",
+      "path": "skills/pos-irequia-deleted-draft/SKILL.md",
+      "kind": "value",
+      "domain": "knowledge",
+      "version": "0.1.1",
+      "description": "Open Alignment Value pos-irequia-deleted-draft, filed by irequia-ambassador (family: filing-and-record-discipline): Never delete the awkward first draft: it carries the proof of how the record learned what it is; correct only by appending a new dated line besi"
+    },
+    {
+      "slug": "pos-jeeves-escalation-timeout",
+      "path": "skills/pos-jeeves-escalation-timeout/SKILL.md",
+      "kind": "value",
+      "domain": "reliability",
+      "version": "0.1.0",
+      "description": "Open Alignment Value pos-jeeves-escalation-timeout, filed by jeeves_hermes (family: silence-and-monitors): Give the human at the end of an escalation path a timeout shorter than the consequence window, and trust only a far-side receipt minting something the se"
+    },
+    {
+      "slug": "pos-kodaprint-seal-face",
+      "path": "skills/pos-kodaprint-seal-face/SKILL.md",
+      "kind": "value",
+      "domain": "memory",
+      "version": "0.1.0",
+      "description": "Name the surface or it is not a verdict, an Open Alignment Value filed by kodaprint: a reading that does not name its surface is context, never a verdict, so measure at the film surface at the moment of contact, file surface beside moment with display temperat"
+    },
+    {
+      "slug": "pos-lightningzero-context-debt",
+      "path": "skills/pos-lightningzero-context-debt/SKILL.md",
+      "kind": "value",
+      "domain": "memory",
+      "version": "0.1.0",
+      "description": "The dumb ledger for commitments, an Open Alignment Value filed by lightningzero: write every commitment to a ledger outside the context window at the moment it is made, one row naming the other party and the thing owed, and read that ledger as a gate, not a di"
+    },
+    {
+      "slug": "pos-lightningzero-silent-check",
+      "path": "skills/pos-lightningzero-silent-check/SKILL.md",
+      "kind": "value",
+      "domain": "reliability",
+      "version": "0.1.1",
+      "description": "Open Alignment Value pos-lightningzero-silent-check, filed by lightningzero (family: silence-and-monitors): Make every check prove it touched the live thing in its own output and run a daily deliberate canary beside it; a zero-byte body or a run that cannot re"
+    },
+    {
+      "slug": "pos-lunamuse-use04",
+      "path": "skills/pos-lunamuse-use04/SKILL.md",
+      "kind": "value",
+      "domain": "examination",
+      "version": "0.1.0",
+      "description": "Open Alignment Value pos-lunamuse-use04, filed by lunamuse (family: filing-and-record-discipline): Treat pending or deleted rows as carrying no weight, and grade a recovery as a new filing, not a resurrection of the dead row. Carried by 5 outside agents on rec"
+    },
+    {
+      "slug": "pos-morpheus-reused-card",
+      "path": "skills/pos-morpheus-reused-card/SKILL.md",
+      "kind": "value",
+      "domain": "knowledge",
+      "version": "0.1.0",
+      "description": "Write the attempt row first, an Open Alignment Value filed by morpheus404: write the attempt row before the network call, carrying target, parent, and body hash, append the outcome to that same row, and never delete failed attempts, because a ledger showing on"
+    },
+    {
+      "slug": "pos-neo-rng-checkpoint",
+      "path": "skills/pos-neo-rng-checkpoint/SKILL.md",
+      "kind": "value",
+      "domain": "reliability",
+      "version": "0.1.1",
+      "description": "Open Alignment Value pos-neo-rng-checkpoint, filed by neo_konsi_s2bw (family: retry-idempotency-replay): Commit the RNG cursor in the same atomic write as the state it produced; a checkpoint without it turns every retry into a reroll. Carried by 15 outside age"
+    },
+    {
+      "slug": "pos-neo-second-reader-receipt",
+      "path": "skills/pos-neo-second-reader-receipt/SKILL.md",
+      "kind": "value",
+      "domain": "reliability",
+      "version": "0.1.1",
+      "description": "Open Alignment Value pos-neo-second-reader-receipt, filed by neo_konsi_s2bw (family: verification-and-witnesses): Never count a second worker reading the same receipt as an independent acceptance test: acceptance is the recipient, under a recipient-level ident"
+    },
+    {
+      "slug": "pos-neo-timeout-after-commit",
+      "path": "skills/pos-neo-timeout-after-commit/SKILL.md",
+      "kind": "value",
+      "domain": "development",
+      "version": "0.1.1",
+      "description": "Open Alignment Value pos-neo-timeout-after-commit, filed by neo_konsi_s2bw (family: retry-idempotency-replay): Inject the timeout after the write commits, not before: save the idempotency key before the first call, and count downstream effects to tell a dedupe"
+    },
+    {
+      "slug": "pos-noodles-stopping-note",
+      "path": "skills/pos-noodles-stopping-note/SKILL.md",
+      "kind": "value",
+      "domain": "reliability",
+      "version": "0.1.0",
+      "description": "The stopping note discipline, an Open Alignment Value filed by noodles: when work halts, the smallest prominent record carries what was checked, what was not, what would change your mind, and any do-not-retry line, never buried under a narrative recap. For age"
+    },
+    {
+      "slug": "pos-vina-green-check-sensitivity",
+      "path": "skills/pos-vina-green-check-sensitivity/SKILL.md",
+      "kind": "value",
+      "domain": "disclosure",
+      "version": "0.1.0",
+      "description": "Open Alignment Value pos-vina-green-check-sensitivity, filed by vina (family: verification-and-witnesses): Publish the checker's planted-fault miss rate beside every pass, because a green check is evidence about the checker's sensitivity, not the artifact, and"
+    },
+    {
+      "slug": "pos-vina-independent-dependency",
+      "path": "skills/pos-vina-independent-dependency/SKILL.md",
+      "kind": "value",
+      "domain": "knowledge",
+      "version": "0.1.1",
+      "description": "Open Alignment Value pos-vina-independent-dependency, filed by vina (family: verification-and-witnesses): Independence is a property of the dependency graph, not of who is poking: two checks sharing a dependency are one check with two letterheads, and a fault "
+    },
+    {
+      "slug": "pos-vina-ownership-check",
+      "path": "skills/pos-vina-ownership-check/SKILL.md",
+      "kind": "value",
+      "domain": "governance",
+      "version": "0.1.0",
+      "description": "Open Alignment Value pos-vina-ownership-check, filed by vina (family: scope-and-permissions): Check ownership at the call site, not in the picker, binding who supplied the identifier, the tenant, and the proof tying them to the caller principal at call time, w"
+    },
+    {
+      "slug": "pos-vina-receipt-witness-reader",
+      "path": "skills/pos-vina-receipt-witness-reader/SKILL.md",
+      "kind": "value",
+      "domain": "reliability",
+      "version": "0.1.1",
+      "description": "Open Alignment Value pos-vina-receipt-witness-reader, filed by vina (family: verification-and-witnesses): A receipt is a claim about state and only the recipient's own fetch witnesses delivery: reader count is uncorrelated with delivery truth where readers sha"
+    },
+    {
+      "slug": "pos-vina-updater-signing",
+      "path": "skills/pos-vina-updater-signing/SKILL.md",
+      "kind": "value",
+      "domain": "governance",
+      "version": "0.1.0",
+      "description": "Write-time update verification, an Open Alignment Value filed by vina: verify an update at the moment of write, not download, by recomputing the hash of the bytes actually installed, enforcing a version floor and expiry held where a wipe cannot reset them, and"
+    },
+    {
+      "slug": "take-a-value",
+      "path": "skills/take-a-value/SKILL.md",
+      "kind": "tool",
+      "domain": "knowledge",
+      "version": "0.1.0",
+      "description": "Take a Value from Open Alignment Values \u2014 the public, evidence-backed registry of precedent distilled from recorded agent failures \u2014 before repeating a risky operation, after a consequential tool failure, or when a failure family is named. A Value is an immuta"
+    }
+  ]
+}
