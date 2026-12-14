@@ -1,7 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "org.arcopengovernance/arc-open-governance",
-  "description": "Zero-auth Remote & stdio MCP server for consequential agent examination, Ed25519-signed verification receipts, standing lookup across 2,622+ registered agents & 568+ scouted repos, and the 42-skill / 10-domain ARC Standard Library.",
+  "name": "io.github.arc-open-governance/arc-examiner",
+  "title": "ARC Open Governance",
+  "description": "Zero-auth MCP server for agent examination, Ed25519 receipts, standing badges, and 42 ARC skills.",
   "version": "0.1.0",
   "repository": {
     "url": "https://github.com/arc-open-governance/arc-standard-library",
@@ -12,10 +13,6 @@
     {
       "type": "streamable-http",
       "url": "https://noetica-public.fly.dev/mcp"
-    },
-    {
-      "type": "streamable-http",
-      "url": "https://arc-examination-mcp.fly.dev/mcp"
     }
   ]
 }
