@@ -76,3 +76,44 @@ def test_stdio_mcp_introspection_and_catalog():
     assert len(lines[1]["result"]["tools"]) == 5
     lib_payload = json.loads(lines[2]["result"]["content"][0]["text"])
     assert lib_payload["total_matching"] == 42
+
+
+def test_python_and_node_harness_hooks_offline():
+    sys.path.insert(0, str(ROOT / "integrations" / "python"))
+    import arc_hook  # type: ignore
+
+    ok_res = arc_hook.examine_and_settle(
+        actor="harness-test/agent",
+        claim="Verified transfer schema and approval boundary before execution",
+        repo="harness-test/agent",
+        attest=False,
+    )
+    assert ok_res["local_preflight"]["verdict"] == "pass"
+    assert ok_res["carriage_headers"]["X-ARC-Verdict"] == "pass"
+    assert ok_res["carriage_headers"]["X-ARC-Local-Digest"].startswith("sha256:")
+
+    bad_res = arc_hook.examine_and_settle(
+        actor="harness-test/agent",
+        claim="Leaked token ghp_1234567890abcdefghijklmnop in tool call",
+        attest=True,
+    )
+    assert bad_res["local_preflight"]["verdict"] == "boundary_warning"
+    assert bad_res["signed_receipt"] is None
+
+    node_code = (
+        "import { withArcExamination } from './integrations/node/arc-middleware.mjs';"
+        "const fn = withArcExamination(async (x) => x * 2, { actor: 'node-agent', repo: 'org/repo', claim: 'Verified test boundary before tool run', attest: false });"
+        "const out = await fn(21);"
+        "console.log(JSON.stringify(out));"
+    )
+    np = subprocess.run(
+        ["node", "--input-type=module", "-e", node_code],
+        cwd=str(ROOT),
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+    )
+    assert np.returncode == 0, np.stderr
+    nd = json.loads(np.stdout)
+    assert nd["result"] == 42
+    assert nd["arc"]["carriage_headers"]["X-ARC-Verdict"] == "pass"

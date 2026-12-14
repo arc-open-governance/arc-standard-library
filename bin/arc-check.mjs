@@ -93,12 +93,12 @@ function usage() {
     'arc-check — ARC Open Governance zero-dependency examination CLI',
     '',
     'Usage:',
-    '  arc-check --actor <handle> --claim "<statement>" [--sha256 <hex>] [--repo <org/repo>] [--attest]',
+    '  arc-check --actor <handle> --claim "<statement>" [--sha256 <hex>] [--repo <org/repo>] [--challenge <id>] [--attest]',
     '  arc-check standing <handle>',
     '  arc-check verify <receipt-id>',
     '  arc-check library [--domain <domain>]',
     '',
-    'Install all 33 ARC Standard Library skills across 30+ AI agents:',
+    'Install all 42 ARC Standard Library skills across 30+ AI agents:',
     '  npx skills add arc-open-governance/arc-standard-library',
     'Observatory: https://arcopengovernance.org/library/shelf'
   ].join('\n'));
@@ -175,6 +175,7 @@ async function main() {
   const body = { actor, claim, surface: String(flags.surface || 'npm-cli') };
   if (sha256) body.artifact_sha256 = sha256;
   if (repo) body.repo = repo;
+  if (flags.challenge && typeof flags.challenge === 'string') body.challenge_id = flags.challenge.trim();
   if (flags.values && typeof flags.values === 'string') {
     body.values = flags.values.split(',').map((v) => v.trim()).filter(Boolean);
   }

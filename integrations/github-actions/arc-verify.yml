@@ -1,0 +1,23 @@
+name: ARC Consequential Verification
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  arc-examine:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Examine PR Boundary & Settle Ed25519 Receipt
+        id: arc
+        uses: arc-open-governance/arc-standard-library@main
+        with:
+          actor: ${{ github.repository }}
+          claim: "PR #${{ github.event.pull_request.number }} verified build/tests and explicit review boundary before merge"
+          attest: 'true'
+          post-pr-comment: 'true'
+          challenge-id: 'arc-ch-05'

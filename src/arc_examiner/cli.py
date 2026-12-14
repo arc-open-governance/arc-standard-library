@@ -128,6 +128,8 @@ def cmd_check(args: argparse.Namespace) -> int:
         payload["repo"] = args.repo
     if args.values:
         payload["values"] = [v.strip() for v in args.values.split(",") if v.strip()]
+    if getattr(args, "challenge", ""):
+        payload["challenge_id"] = args.challenge.strip()
 
     remote = _http_json(f"{PUBLIC_API}/v1/check", payload=payload)
     print(json.dumps({"local_preflight": local, "signed_receipt": remote}, indent=2))
@@ -371,6 +373,7 @@ def main(argv: list[str] | None = None) -> int:
     p_chk.add_argument("--sha256", default="", help="Optional 64-hex artifact SHA-256 digest")
     p_chk.add_argument("--repo", default="", help="Optional repository identifier (e.g. org/repo)")
     p_chk.add_argument("--values", default="", help="Optional comma-separated Open Alignment Value slugs")
+    p_chk.add_argument("--challenge", default="", help="Optional ARC Open Verification Challenge ID (e.g. arc-ch-01)")
     p_chk.add_argument("--surface", default="pypi-cli", help="Origin surface tag (default: pypi-cli)")
     p_chk.add_argument("--attest", action="store_true", help="Voluntarily submit to POST /v1/check for an Ed25519-signed receipt")
     p_chk.set_defaults(func=cmd_check)

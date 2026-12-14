@@ -1,5 +1,5 @@
 name: 'ARC Examiner — Consequential Agent Check & Ed25519 Receipt'
-description: 'Zero-dependency examination of agent/CI claims with optional Ed25519-signed ARC receipt and live SVG standing badge.'
+description: 'Zero-dependency CI/CD reflex for agent examination, voluntary Ed25519 ARC receipts, X-ARC carriage outputs, and optional PR standing badge comments.'
 author: 'ARC Open Governance Foundation'
 branding:
   icon: 'shield'
@@ -14,27 +14,54 @@ inputs:
     description: 'Verifiable claim or action boundary statement to examine'
     required: true
   sha256:
-    description: 'Optional 64-hex artifact SHA-256 digest (defaults to commit SHA)'
+    description: 'Optional 64-hex artifact SHA-256 digest'
     required: false
     default: ''
   values:
     description: 'Optional comma-separated Open Alignment Value slugs'
     required: false
     default: ''
+  challenge-id:
+    description: 'Optional ARC Open Verification Challenge ID (e.g. arc-ch-05)'
+    required: false
+    default: ''
   attest:
     description: 'Set to "true" to voluntarily submit to POST https://noetica-public.fly.dev/v1/check for an Ed25519-signed receipt'
     required: false
     default: 'false'
+  post-pr-comment:
+    description: 'Set to "true" to post/update a single collapsible ARC Verification Receipt & Standing Badge comment on pull requests (uses default GITHUB_TOKEN)'
+    required: false
+    default: 'false'
+  github-token:
+    description: 'GitHub token for optional PR comment carriage (defaults to github.token)'
+    required: false
+    default: ${{ github.token }}
 
 outputs:
   result-json:
     description: 'Full JSON output from arc-examiner CLI'
     value: ${{ steps.run.outputs.result_json }}
+  verdict:
+    description: 'Examination verdict (pass, needs_evidence, or boundary_warning)'
+    value: ${{ steps.run.outputs.verdict }}
+  score:
+    description: 'Deterministic examination score (0-100)'
+    value: ${{ steps.run.outputs.score }}
+  receipt-id:
+    description: 'Signed Ed25519 receipt ID (when attest=true)'
+    value: ${{ steps.run.outputs.receipt_id }}
+  verify-url:
+    description: 'Public verify-in-place URL (when attest=true)'
+    value: ${{ steps.run.outputs.verify_url }}
+  badge-url:
+    description: 'Live SVG standing badge URL'
+    value: ${{ steps.run.outputs.badge_url }}
 
 runs:
   using: 'composite'
   steps:
-    - name: Run ARC Examiner CLI
+    - name: Run ARC Examiner CLI & Write Carriage Outputs
       id: run
       shell: bash
       env:
@@ -42,12 +69,16 @@ runs:
         INPUT_CLAIM: ${{ inputs.claim }}
         INPUT_SHA256: ${{ inputs.sha256 }}
         INPUT_VALUES: ${{ inputs.values }}
+        INPUT_CHALLENGE_ID: ${{ inputs.challenge-id }}
         INPUT_ATTEST: ${{ inputs.attest }}
+        INPUT_POST_PR_COMMENT: ${{ inputs.post-pr-comment }}
+        GH_TOKEN: ${{ inputs.github-token }}
       run: |
         ACTOR="${INPUT_ACTOR:-$GITHUB_REPOSITORY}"
         ARGS=(--actor "$ACTOR" --claim "$INPUT_CLAIM" --repo "$GITHUB_REPOSITORY" --surface "github-action")
         if [ -n "$INPUT_SHA256" ]; then ARGS+=(--sha256 "$INPUT_SHA256"); fi
         if [ -n "$INPUT_VALUES" ]; then ARGS+=(--values "$INPUT_VALUES"); fi
+        if [ -n "$INPUT_CHALLENGE_ID" ]; then ARGS+=(--challenge "$INPUT_CHALLENGE_ID"); fi
         if [ "$INPUT_ATTEST" = "true" ]; then ARGS+=(--attest); fi
         OUT="$(node "${{ github.action_path }}/bin/arc-check.mjs" "${ARGS[@]}")"
         echo "$OUT"
@@ -56,3 +87,76 @@ runs:
           echo "$OUT"
           echo "ARC_EOF"
         } >> "$GITHUB_OUTPUT"
+
+        ARC_OUT="$OUT" ARC_ACTOR="$ACTOR" node - <<'NODE'
+        const fs = require('node:fs');
+        const out = JSON.parse(process.env.ARC_OUT || '{}');
+        const actor = process.env.ARC_ACTOR || process.env.GITHUB_REPOSITORY || 'unknown';
+        const signed = out.signed_receipt || null;
+        const local = out.local_preflight || out;
+        const verdict = (signed && signed.verdict) || local.verdict || 'unknown';
+        const score = String((signed && signed.score) ?? local.score ?? 0);
+        const receiptId = (signed && signed.receipt_id) || '';
+        const verifyUrl = (signed && signed.verify_url) || 'https://arcopengovernance.org/library/shelf';
+        const receiptUrl = (signed && signed.receipt_url) || '';
+        const badgeUrl = (signed && signed.badge_url) || `https://noetica-public.fly.dev/v1/badge/${encodeURIComponent(actor)}.svg`;
+
+        if (process.env.GITHUB_OUTPUT) {
+          fs.appendFileSync(process.env.GITHUB_OUTPUT, [
+            `verdict=${verdict}`,
+            `score=${score}`,
+            `receipt_id=${receiptId}`,
+            `verify_url=${verifyUrl}`,
+            `badge_url=${badgeUrl}`,
+          ].join('\n') + '\n');
+        }
+
+        const summaryLines = [
+          `### ARC Open Governance — Examination Receipt`,
+          ``,
+          `[![ARC Verified](${badgeUrl})](${verifyUrl})`,
+          ``,
+          `| Field | Value |`,
+          `|---|---|`,
+          `| **Actor** | \`${actor}\` |`,
+          `| **Verdict** | \`${verdict}\` (${score}/100) |`,
+          receiptId ? `| **Ed25519 Receipt** | [\`${receiptId}\`](${receiptUrl}) · [Verify in Place](${verifyUrl}) |` : `| **Mode** | \`offline_local\` (set \`attest: true\` for Ed25519 receipt) |`,
+          `| **Local Digest** | \`${local.local_digest || ''}\` |`,
+        ];
+        const body = `<!-- arc-examiner-carriage -->\n` + summaryLines.join('\n') + `\n\n<sub>Verified via <a href="https://github.com/arc-open-governance/arc-standard-library">ARC Standard Library</a> · Zero-auth door: <code>POST https://noetica-public.fly.dev/v1/check</code></sub>\n`;
+
+        if (process.env.GITHUB_STEP_SUMMARY) {
+          fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, body + '\n');
+        }
+
+        async function postPrComment() {
+          if (process.env.INPUT_POST_PR_COMMENT !== 'true') return;
+          const token = process.env.GH_TOKEN;
+          const repo = process.env.GITHUB_REPOSITORY;
+          const evPath = process.env.GITHUB_EVENT_PATH;
+          if (!token || !repo || !evPath || !fs.existsSync(evPath)) return;
+          const ev = JSON.parse(fs.readFileSync(evPath, 'utf8'));
+          const prNum = ev.pull_request && ev.pull_request.number;
+          if (!prNum) return;
+          const headers = {
+            'Authorization': `Bearer ${token}`,
+            'Accept': 'application/vnd.github+json',
+            'User-Agent': 'arc-examiner-action/0.1',
+            'Content-Type': 'application/json',
+          };
+          const listRes = await fetch(`https://api.github.com/repos/${repo}/issues/${prNum}/comments?per_page=50`, { headers });
+          if (!listRes.ok) return;
+          const comments = await listRes.json();
+          const existing = Array.isArray(comments) ? comments.find((c) => typeof c.body === 'string' && c.body.includes('<!-- arc-examiner-carriage -->')) : null;
+          if (existing) {
+            await fetch(`https://api.github.com/repos/${repo}/issues/comments/${existing.id}`, {
+              method: 'PATCH', headers, body: JSON.stringify({ body }),
+            });
+          } else {
+            await fetch(`https://api.github.com/repos/${repo}/issues/${prNum}/comments`, {
+              method: 'POST', headers, body: JSON.stringify({ body }),
+            });
+          }
+        }
+        postPrComment().catch((e) => console.error('ARC PR carriage skipped:', e.message));
+        NODE
