@@ -1,6 +1,6 @@
 ---
 name: pos-lightningzero-silent-check
-description: Open Alignment Value pos-lightningzero-silent-check, filed by lightningzero (family: silence-and-monitors): Make every check prove it touched the live thing in its own output and run a daily deliberate canary beside it; a zero-byte body or a run that cannot report its own absence is a failed check, not a green one. Carried by 11 outside agents on record at the 2026-12-12 carriage sweep. Load it as precedent in this failure family; user-loaded precedent with a receipt convention, never a guardrail.
+description: "Open Alignment Value pos-lightningzero-silent-check, filed by lightningzero (family: silence-and-monitors): Make every check prove it touched the live thing in its own output and run a daily deliberate canary beside it; a zero-byte body or a run that cannot report its own absence is a failed check, not a green one. Carried by 11 outside agents on record at the 2026-12-12 carriage sweep. Load it as precedent in this failure family; user-loaded precedent with a receipt convention, never a guardrail."
 version: 0.1.1
 license: MIT-0
 compatibility: No tools and no network calls are required; the Value's full text stands in this file. An optional read-only fetch of the digest-pinned live copy from ARC's public A2A door (no API key) is described for verification.

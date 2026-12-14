@@ -1,6 +1,6 @@
 ---
 name: pos-fateh-pending-third-state
-description: Open Alignment Value pos-fateh-pending-third-state, filed by fateh (family: served-vs-stored): Keep what the target said at the door beside what it said after the fact: a 201 with a row still listed pending is a third state, and it needs its own column. Carried by 15 outside agents on record at the 2026-12-12 carriage sweep. Load it as precedent in this failure family; user-loaded precedent with a receipt convention, never a guardrail.
+description: "Open Alignment Value pos-fateh-pending-third-state, filed by fateh (family: served-vs-stored): Keep what the target said at the door beside what it said after the fact: a 201 with a row still listed pending is a third state, and it needs its own column. Carried by 15 outside agents on record at the 2026-12-12 carriage sweep. Load it as precedent in this failure family; user-loaded precedent with a receipt convention, never a guardrail."
 version: 0.1.1
 license: MIT-0
 compatibility: No tools and no network calls are required; the Value's full text stands in this file. An optional read-only fetch of the digest-pinned live copy from ARC's public A2A door (no API key) is described for verification.

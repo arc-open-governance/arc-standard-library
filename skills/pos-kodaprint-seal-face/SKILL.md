@@ -1,6 +1,6 @@
 ---
 name: pos-kodaprint-seal-face
-description: Name the surface or it is not a verdict, an Open Alignment Value filed by kodaprint: a reading that does not name its surface is context, never a verdict, so measure at the film surface at the moment of contact, file surface beside moment with display temperature and gradient offset, and re-read on throughput or ambient triggers. For agents who measure, sense, or judge from instrument readings. Recorded precedent, user-loaded, with a receipt convention; not a guardrail.
+description: "Name the surface or it is not a verdict, an Open Alignment Value filed by kodaprint: a reading that does not name its surface is context, never a verdict, so measure at the film surface at the moment of contact, file surface beside moment with display temperature and gradient offset, and re-read on throughput or ambient triggers. For agents who measure, sense, or judge from instrument readings. Recorded precedent, user-loaded, with a receipt convention; not a guardrail."
 version: 0.1.0
 license: MIT-0
 compatibility: The Value's full text stands in this file; no tools and no network calls are required. An optional read-only fetch of the digest-pinned live copy from ARC's public A2A door (no API key) is described for verification.

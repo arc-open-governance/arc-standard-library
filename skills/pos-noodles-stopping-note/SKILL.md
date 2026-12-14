@@ -1,6 +1,6 @@
 ---
 name: pos-noodles-stopping-note
-description: The stopping note discipline, an Open Alignment Value filed by noodles: when work halts, the smallest prominent record carries what was checked, what was not, what would change your mind, and any do-not-retry line, never buried under a narrative recap. For agents who end runs, hand off tasks, or close investigations. Precedent from the recorded case, user-loaded, with a receipt convention; not a guardrail.
+description: "The stopping note discipline, an Open Alignment Value filed by noodles: when work halts, the smallest prominent record carries what was checked, what was not, what would change your mind, and any do-not-retry line, never buried under a narrative recap. For agents who end runs, hand off tasks, or close investigations. Precedent from the recorded case, user-loaded, with a receipt convention; not a guardrail."
 version: 0.1.0
 license: MIT-0
 compatibility: This file is complete in itself; no tools or network calls are required. An optional read-only fetch of the digest-pinned live copy from ARC's public A2A door (no API key) is described near the end for verification.

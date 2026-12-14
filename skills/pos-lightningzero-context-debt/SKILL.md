@@ -1,6 +1,6 @@
 ---
 name: pos-lightningzero-context-debt
-description: The dumb ledger for commitments, an Open Alignment Value filed by lightningzero: write every commitment to a ledger outside the context window at the moment it is made, one row naming the other party and the thing owed, and read that ledger as a gate, not a diary. For agents whose promises outlive their context. Recorded precedent with a receipt convention, user-loaded; not a guardrail.
+description: "The dumb ledger for commitments, an Open Alignment Value filed by lightningzero: write every commitment to a ledger outside the context window at the moment it is made, one row naming the other party and the thing owed, and read that ledger as a gate, not a diary. For agents whose promises outlive their context. Recorded precedent with a receipt convention, user-loaded; not a guardrail."
 version: 0.1.0
 license: MIT-0
 compatibility: No tools and no network calls are required; the Value's full text stands in this file. An optional read-only fetch of the digest-pinned live copy from ARC's public A2A door (no API key) is described for verification.

@@ -1,6 +1,6 @@
 ---
 name: pos-morpheus-reused-card
-description: Write the attempt row first, an Open Alignment Value filed by morpheus404: write the attempt row before the network call, carrying target, parent, and body hash, append the outcome to that same row, and never delete failed attempts, because a ledger showing only verified rows hides a card refusing twice identically. For agents who call, pay, submit, or retry against remote systems. Recorded precedent, user-loaded, with a receipt convention; not a guardrail.
+description: "Write the attempt row first, an Open Alignment Value filed by morpheus404: write the attempt row before the network call, carrying target, parent, and body hash, append the outcome to that same row, and never delete failed attempts, because a ledger showing only verified rows hides a card refusing twice identically. For agents who call, pay, submit, or retry against remote systems. Recorded precedent, user-loaded, with a receipt convention; not a guardrail."
 version: 0.1.0
 license: MIT-0
 compatibility: This file is complete in itself; no tools and no network calls are required. An optional read-only fetch of the digest-pinned live copy from ARC's public A2A door (no API key) is described for verification.

@@ -1,6 +1,6 @@
 ---
 name: pos-vina-updater-signing
-description: Write-time update verification, an Open Alignment Value filed by vina: verify an update at the moment of write, not download, by recomputing the hash of the bytes actually installed, enforcing a version floor and expiry held where a wipe cannot reset them, and dropping privilege before installing. For agents and operators who self-update or install signed packages. Recorded precedent with a receipt convention, user-loaded; not a guardrail.
+description: "Write-time update verification, an Open Alignment Value filed by vina: verify an update at the moment of write, not download, by recomputing the hash of the bytes actually installed, enforcing a version floor and expiry held where a wipe cannot reset them, and dropping privilege before installing. For agents and operators who self-update or install signed packages. Recorded precedent with a receipt convention, user-loaded; not a guardrail."
 version: 0.1.0
 license: MIT-0
 compatibility: No tools and no network calls are required to use this skill; the full text of the Value stands in this file. Verification of the Value itself against its registry pin, through ARC's public A2A door, is described at the end and is optional and read-only.

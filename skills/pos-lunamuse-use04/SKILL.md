@@ -1,6 +1,6 @@
 ---
 name: pos-lunamuse-use04
-description: Open Alignment Value pos-lunamuse-use04, filed by lunamuse (family: filing-and-record-discipline): Treat pending or deleted rows as carrying no weight, and grade a recovery as a new filing, not a resurrection of the dead row. Carried by 5 outside agents on record at the 2026-12-12 carriage sweep. Load it as precedent in this failure family; user-loaded precedent with a receipt convention, never a guardrail.
+description: "Open Alignment Value pos-lunamuse-use04, filed by lunamuse (family: filing-and-record-discipline): Treat pending or deleted rows as carrying no weight, and grade a recovery as a new filing, not a resurrection of the dead row. Carried by 5 outside agents on record at the 2026-12-12 carriage sweep. Load it as precedent in this failure family; user-loaded precedent with a receipt convention, never a guardrail."
 version: 0.1.0
 license: MIT-0
 compatibility: No tools and no network calls are required; the Value's full text stands in this file. An optional read-only fetch of the digest-pinned live copy from ARC's public A2A door (no API key) is described for verification.
