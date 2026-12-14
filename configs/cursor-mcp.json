@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "arc-open-governance": {
+      "url": "https://noetica-public.fly.dev/mcp"
+    }
+  }
+}

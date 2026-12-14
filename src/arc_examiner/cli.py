@@ -130,6 +130,8 @@ def cmd_check(args: argparse.Namespace) -> int:
         payload["values"] = [v.strip() for v in args.values.split(",") if v.strip()]
     if getattr(args, "challenge", ""):
         payload["challenge_id"] = args.challenge.strip()
+    if getattr(args, "parent", ""):
+        payload["parent_receipt_id"] = args.parent.strip()
 
     remote = _http_json(f"{PUBLIC_API}/v1/check", payload=payload)
     print(json.dumps({"local_preflight": local, "signed_receipt": remote}, indent=2))
@@ -195,6 +197,7 @@ MCP_TOOLS: list[dict[str, Any]] = [
                 "claim": {"type": "string", "description": "Verifiable claim or consequential action boundary to examine"},
                 "sha256": {"type": "string", "description": "Optional 64-hex artifact SHA-256 digest"},
                 "repo": {"type": "string", "description": "Optional repository identifier (e.g. org/repo)"},
+                "parent_receipt_id": {"type": "string", "description": "Optional upstream ARC receipt ID (arcr-...) to link into a multi-agent receipt chain"},
                 "attest": {"type": "boolean", "description": "If true, voluntarily submit to POST /v1/check for an Ed25519-signed receipt"},
             },
             "required": ["actor", "claim"],
@@ -259,6 +262,9 @@ def _handle_mcp_tool(name: str, arguments: dict[str, Any]) -> tuple[dict[str, An
                 payload["artifact_sha256"] = sha256
             if repo:
                 payload["repo"] = repo
+            parent_rid = str(arguments.get("parent_receipt_id") or "").strip()
+            if parent_rid:
+                payload["parent_receipt_id"] = parent_rid
             remote = _http_json(f"{PUBLIC_API}/v1/check", payload=payload)
             return {"local_preflight": local, "signed_receipt": remote}, not bool(remote.get("ok"))
         return local, not bool(local.get("ok"))
@@ -374,6 +380,7 @@ def main(argv: list[str] | None = None) -> int:
     p_chk.add_argument("--repo", default="", help="Optional repository identifier (e.g. org/repo)")
     p_chk.add_argument("--values", default="", help="Optional comma-separated Open Alignment Value slugs")
     p_chk.add_argument("--challenge", default="", help="Optional ARC Open Verification Challenge ID (e.g. arc-ch-01)")
+    p_chk.add_argument("--parent", default="", help="Optional upstream parent receipt ID (e.g. arcr-...) to form a verifiable multi-agent receipt chain")
     p_chk.add_argument("--surface", default="pypi-cli", help="Origin surface tag (default: pypi-cli)")
     p_chk.add_argument("--attest", action="store_true", help="Voluntarily submit to POST /v1/check for an Ed25519-signed receipt")
     p_chk.set_defaults(func=cmd_check)

@@ -25,6 +25,10 @@ inputs:
     description: 'Optional ARC Open Verification Challenge ID (e.g. arc-ch-05)'
     required: false
     default: ''
+  parent-receipt-id:
+    description: 'Optional upstream ARC receipt ID (e.g. arcr-...) to chain multi-agent verification'
+    required: false
+    default: ''
   attest:
     description: 'Set to "true" to voluntarily submit to POST https://noetica-public.fly.dev/v1/check for an Ed25519-signed receipt'
     required: false
@@ -70,6 +74,7 @@ runs:
         INPUT_SHA256: ${{ inputs.sha256 }}
         INPUT_VALUES: ${{ inputs.values }}
         INPUT_CHALLENGE_ID: ${{ inputs.challenge-id }}
+        INPUT_PARENT_RECEIPT_ID: ${{ inputs.parent-receipt-id }}
         INPUT_ATTEST: ${{ inputs.attest }}
         INPUT_POST_PR_COMMENT: ${{ inputs.post-pr-comment }}
         GH_TOKEN: ${{ inputs.github-token }}
@@ -79,6 +84,7 @@ runs:
         if [ -n "$INPUT_SHA256" ]; then ARGS+=(--sha256 "$INPUT_SHA256"); fi
         if [ -n "$INPUT_VALUES" ]; then ARGS+=(--values "$INPUT_VALUES"); fi
         if [ -n "$INPUT_CHALLENGE_ID" ]; then ARGS+=(--challenge "$INPUT_CHALLENGE_ID"); fi
+        if [ -n "$INPUT_PARENT_RECEIPT_ID" ]; then ARGS+=(--parent "$INPUT_PARENT_RECEIPT_ID"); fi
         if [ "$INPUT_ATTEST" = "true" ]; then ARGS+=(--attest); fi
         OUT="$(node "${{ github.action_path }}/bin/arc-check.mjs" "${ARGS[@]}")"
         echo "$OUT"

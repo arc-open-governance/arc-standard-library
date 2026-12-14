@@ -52,6 +52,7 @@ def examine_and_settle(
     repo: str = "",
     sha256: str = "",
     challenge_id: str = "",
+    parent_receipt_id: str = "",
     attest: bool = False,
     timeout: float = 10.0,
 ) -> dict[str, Any]:
@@ -72,6 +73,8 @@ def examine_and_settle(
         payload["artifact_sha256"] = sha256
     if challenge_id:
         payload["challenge_id"] = challenge_id
+    if parent_receipt_id:
+        payload["parent_receipt_id"] = parent_receipt_id
 
     req = urllib.request.Request(
         f"{PUBLIC_API}/v1/check",
@@ -97,4 +100,6 @@ def carriage_headers(preflight: dict[str, Any], signed: dict[str, Any] | None) -
         hdrs["X-ARC-Receipt"] = str(signed["receipt_id"])
         hdrs["X-ARC-Verify-URL"] = str(signed.get("verify_url") or "")
         hdrs["X-ARC-Badge-URL"] = str(signed.get("badge_url") or "")
+        if signed.get("chain_url"):
+            hdrs["X-ARC-Chain-URL"] = str(signed["chain_url"])
     return hdrs

@@ -40,6 +40,7 @@ export function buildCarriageHeaders(preflight, signed = null) {
     headers['X-ARC-Receipt'] = String(signed.receipt_id);
     headers['X-ARC-Verify-URL'] = String(signed.verify_url || '');
     headers['X-ARC-Badge-URL'] = String(signed.badge_url || '');
+    if (signed.chain_url) headers['X-ARC-Chain-URL'] = String(signed.chain_url);
   }
   return headers;
 }
@@ -51,6 +52,7 @@ export async function examineAndSettle({
   repo = '',
   sha256 = '',
   challengeId = '',
+  parentReceiptId = '',
   attest = false,
 }) {
   const pre = localPreflight({ actor, claim, sha256, repo });
@@ -61,6 +63,7 @@ export async function examineAndSettle({
   if (repo) payload.repo = repo;
   if (sha256) payload.artifact_sha256 = sha256;
   if (challengeId) payload.challenge_id = challengeId;
+  if (parentReceiptId) payload.parent_receipt_id = parentReceiptId;
 
   const res = await fetch(`${PUBLIC_API}/v1/check`, {
     method: 'POST',

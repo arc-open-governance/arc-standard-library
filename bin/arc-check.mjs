@@ -93,7 +93,7 @@ function usage() {
     'arc-check — ARC Open Governance zero-dependency examination CLI',
     '',
     'Usage:',
-    '  arc-check --actor <handle> --claim "<statement>" [--sha256 <hex>] [--repo <org/repo>] [--challenge <id>] [--attest]',
+    '  arc-check --actor <handle> --claim "<statement>" [--sha256 <hex>] [--repo <org/repo>] [--challenge <id>] [--parent <receipt-id>] [--attest]',
     '  arc-check standing <handle>',
     '  arc-check verify <receipt-id>',
     '  arc-check library [--domain <domain>]',
@@ -176,6 +176,7 @@ async function main() {
   if (sha256) body.artifact_sha256 = sha256;
   if (repo) body.repo = repo;
   if (flags.challenge && typeof flags.challenge === 'string') body.challenge_id = flags.challenge.trim();
+  if (flags.parent && typeof flags.parent === 'string') body.parent_receipt_id = flags.parent.trim();
   if (flags.values && typeof flags.values === 'string') {
     body.values = flags.values.split(',').map((v) => v.trim()).filter(Boolean);
   }

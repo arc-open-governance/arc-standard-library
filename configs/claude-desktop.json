@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "arc-open-governance": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "ghcr.io/arc-open-governance/arc-examiner:latest"
+      ]
+    }
+  }
+}

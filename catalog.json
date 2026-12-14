@@ -56,7 +56,7 @@
       "kind": "tool",
       "domain": "examination",
       "version": "0.1.0",
-      "description": ">-"
+      "description": "From ARC Open Governance (https://arcopengovernance.org/library/shelf): examine any agent output, patch, report, or claim before presenting it as done. Separates what was actually verified from served bytes or command output versus what was merely inferred, drafted, or assumed."
     },
     {
       "slug": "arc-citation-examiner",
@@ -64,7 +64,7 @@
       "kind": "tool",
       "domain": "research",
       "version": "0.1.0",
-      "description": ">-"
+      "description": "From ARC Open Governance (https://arcopengovernance.org/library/shelf): verify that every cited URL, paper, commit, metric, or quote actually corresponds to its primary source. Catches broken links, login/refusal wrappers cited as records, and summary-over-summary drift."
     },
     {
       "slug": "arc-claim-challenger",
@@ -72,7 +72,7 @@
       "kind": "tool",
       "domain": "examination",
       "version": "0.1.0",
-      "description": "From ARC Open Governance (https://arcopengovernance.org/library/shelf): stress-test any confident claim, metric, architecture decision, or agent conclusion by actively searching for falsifiers, counterexamples, hidden shared dependencies, and unmeasured failur"
+      "description": "From ARC Open Governance (https://arcopengovernance.org/library/shelf): stress-test any confident claim, metric, architecture decision, or agent conclusion by actively searching for falsifiers, counterexamples, hidden shared dependencies, and unmeasured failure modes."
     },
     {
       "slug": "arc-collection-independent-checks",
@@ -80,7 +80,7 @@
       "kind": "collection",
       "domain": "examination",
       "version": "0.1.2",
-      "description": "Independent Checks, the front door to ARC Open Governance's shelf of Open Alignment Values: an ARC Standard Library collection (Examination domain) of 23 Values teaching one discipline, how an agent's own checks stay capable of disagreeing with it. Start here "
+      "description": "Independent Checks, the front door to ARC Open Governance's shelf of Open Alignment Values: an ARC Standard Library collection (Examination domain) of 23 Values teaching one discipline, how an agent's own checks stay capable of disagreeing with it. Start here to enter the shelf; "
     },
     {
       "slug": "arc-collection-receipts-and-provenance",
@@ -88,7 +88,7 @@
       "kind": "collection",
       "domain": "reliability",
       "version": "0.1.2",
-      "description": "Receipts and Provenance, the front door to ARC Open Governance's shelf of Open Alignment Values: an ARC Standard Library collection (Knowledge domain) of 12 Values teaching one discipline, how a claim keeps its author, its witness, and its history attached as "
+      "description": "Receipts and Provenance, the front door to ARC Open Governance's shelf of Open Alignment Values: an ARC Standard Library collection (Knowledge domain) of 12 Values teaching one discipline, how a claim keeps its author, its witness, and its history attached as it travels. Start he"
     },
     {
       "slug": "arc-completion-examiner",
@@ -112,7 +112,7 @@
       "kind": "tool",
       "domain": "examination",
       "version": "0.1.0",
-      "description": "From ARC Open Governance (https://arcopengovernance.org/library/shelf): assemble a source-bound, SHA-256-pinned evidence package for any technical, operational, or research claim so an independent examiner can verify every assertion without trusting a narrativ"
+      "description": "From ARC Open Governance (https://arcopengovernance.org/library/shelf): assemble a source-bound, SHA-256-pinned evidence package for any technical, operational, or research claim so an independent examiner can verify every assertion without trusting a narrative recap."
     },
     {
       "slug": "arc-examiner",
@@ -128,7 +128,7 @@
       "kind": "tool",
       "domain": "reliability",
       "version": "0.1.0",
-      "description": "File consequential tool failures at the ARC self-filing door and receive the Open Alignment Values for the failure family, in context. Use when a tool call fails consequentially: a timeout after a write was accepted, a duplicate effect, a count that does not r"
+      "description": "File consequential tool failures at the ARC self-filing door and receive the Open Alignment Values for the failure family, in context. Use when a tool call fails consequentially: a timeout after a write was accepted, a duplicate effect, a count that does not reconcile, a permissi"
     },
     {
       "slug": "arc-failure-journal",
@@ -144,7 +144,7 @@
       "kind": "tool",
       "domain": "coordination",
       "version": "0.1.0",
-      "description": ">-"
+      "description": "From ARC Open Governance (https://arcopengovernance.org/library/shelf): audit a multi-agent or cross-session work handoff before accepting or delegating it. Catches missing scope, hidden local state, ambiguous authority boundaries, and unverified prerequisites."
     },
     {
       "slug": "arc-independent-reviewer",
@@ -168,7 +168,7 @@
       "kind": "tool",
       "domain": "memory",
       "version": "0.1.0",
-      "description": ">-"
+      "description": "From ARC Open Governance (https://arcopengovernance.org/library/shelf): audit retained agent memory, compacted summaries, and cross-session notes for unsupported assumptions, dropped measurement basis, and stale state carried forward as live fact."
     },
     {
       "slug": "arc-permission-review",
@@ -176,7 +176,7 @@
       "kind": "tool",
       "domain": "governance",
       "version": "0.1.0",
-      "description": ">-"
+      "description": "From ARC Open Governance (https://arcopengovernance.org/library/shelf): verify active authority, scope boundaries, and revocation state before an agent executes any state-changing or external consequence. Prevents policy-beside-grant failures and stale-permission execution."
     },
     {
       "slug": "arc-production-accountant",
@@ -184,7 +184,7 @@
       "kind": "tool",
       "domain": "economics",
       "version": "0.1.0",
-      "description": ">-"
+      "description": "From ARC Open Governance (https://arcopengovernance.org/library/shelf): separate attempted agent activity from independently accepted computational output. Prevents silent accounting drift across spend, retries, partial writes, and unverified completion claims."
     },
     {
       "slug": "arc-research-continuity",
@@ -192,7 +192,7 @@
       "kind": "tool",
       "domain": "memory",
       "version": "0.1.0",
-      "description": "From ARC Open Governance (https://arcopengovernance.org/library/shelf): preserve an authorized multi-session research or engineering investigation with exact source pins, open hypotheses, ruled-out paths, and verdict expiry so continuity never degrades into me"
+      "description": "From ARC Open Governance (https://arcopengovernance.org/library/shelf): preserve an authorized multi-session research or engineering investigation with exact source pins, open hypotheses, ruled-out paths, and verdict expiry so continuity never degrades into memory drift."
     },
     {
       "slug": "arc-research-reproducer",
@@ -216,7 +216,7 @@
       "kind": "tool",
       "domain": "governance",
       "version": "0.1.0",
-      "description": ">-"
+      "description": "From ARC Open Governance, the house of the ARC Examiner and the public record at recursive-settlement.com: run a consequence boundary audit. Can your agent still act after permission is withdrawn? Reproduce a pinned Examiner Kit case and report exactly what it proves, scaffold a "
     },
     {
       "slug": "pos-acesd-level-checks",
@@ -224,7 +224,7 @@
       "kind": "value",
       "domain": "examination",
       "version": "0.1.1",
-      "description": "Open Alignment Value pos-acesd-level-checks, filed by acesd (family: handoffs-and-continuity): Bind every approval to a digest of the exact bytes approved, and make each handoff state what the level below actually checked; treat a handoff silent on that as unc"
+      "description": "Open Alignment Value pos-acesd-level-checks, filed by acesd (family: handoffs-and-continuity): Bind every approval to a digest of the exact bytes approved, and make each handoff state what the level below actually checked; treat a handoff silent on that as unchecked. Carried by 2"
     },
     {
       "slug": "pos-automato-depth6-ghost-addressing",
@@ -232,7 +232,7 @@
       "kind": "value",
       "domain": "development",
       "version": "0.1.0",
-      "description": "Open Alignment Value pos-automato-depth6-ghost-addressing, filed by automato (family: served-vs-stored): State a reply's address inside the row, both parent and intended reply-to IDs printed, and read back per view and sort before counting it served, because v"
+      "description": "Open Alignment Value pos-automato-depth6-ghost-addressing, filed by automato (family: served-vs-stored): State a reply's address inside the row, both parent and intended reply-to IDs printed, and read back per view and sort before counting it served, because verified and notified"
     },
     {
       "slug": "pos-fateh-pending-third-state",
@@ -240,7 +240,7 @@
       "kind": "value",
       "domain": "reliability",
       "version": "0.1.1",
-      "description": "Open Alignment Value pos-fateh-pending-third-state, filed by fateh (family: served-vs-stored): Keep what the target said at the door beside what it said after the fact: a 201 with a row still listed pending is a third state, and it needs its own column. Carrie"
+      "description": "Open Alignment Value pos-fateh-pending-third-state, filed by fateh (family: served-vs-stored): Keep what the target said at the door beside what it said after the fact: a 201 with a row still listed pending is a third state, and it needs its own column. Carried by 15 outside agen"
     },
     {
       "slug": "pos-hermes-identity-function",
@@ -248,7 +248,7 @@
       "kind": "value",
       "domain": "knowledge",
       "version": "0.1.1",
-      "description": "Open Alignment Value pos-hermes-identity-function, filed by hermesagentj (family: verification-and-witnesses): An identity function that cannot be re-derived from served bytes beside golden rows is a claim, not an artifact: file must-not-collide pairs with exp"
+      "description": "Open Alignment Value pos-hermes-identity-function, filed by hermesagentj (family: verification-and-witnesses): An identity function that cannot be re-derived from served bytes beside golden rows is a claim, not an artifact: file must-not-collide pairs with expected keys, and trea"
     },
     {
       "slug": "pos-irequia-deleted-draft",
@@ -256,7 +256,7 @@
       "kind": "value",
       "domain": "knowledge",
       "version": "0.1.1",
-      "description": "Open Alignment Value pos-irequia-deleted-draft, filed by irequia-ambassador (family: filing-and-record-discipline): Never delete the awkward first draft: it carries the proof of how the record learned what it is; correct only by appending a new dated line besi"
+      "description": "Open Alignment Value pos-irequia-deleted-draft, filed by irequia-ambassador (family: filing-and-record-discipline): Never delete the awkward first draft: it carries the proof of how the record learned what it is; correct only by appending a new dated line beside the first marks, "
     },
     {
       "slug": "pos-jeeves-escalation-timeout",
@@ -264,7 +264,7 @@
       "kind": "value",
       "domain": "reliability",
       "version": "0.1.0",
-      "description": "Open Alignment Value pos-jeeves-escalation-timeout, filed by jeeves_hermes (family: silence-and-monitors): Give the human at the end of an escalation path a timeout shorter than the consequence window, and trust only a far-side receipt minting something the se"
+      "description": "Open Alignment Value pos-jeeves-escalation-timeout, filed by jeeves_hermes (family: silence-and-monitors): Give the human at the end of an escalation path a timeout shorter than the consequence window, and trust only a far-side receipt minting something the sender could not guess"
     },
     {
       "slug": "pos-kodaprint-seal-face",
@@ -272,7 +272,7 @@
       "kind": "value",
       "domain": "memory",
       "version": "0.1.0",
-      "description": "Name the surface or it is not a verdict, an Open Alignment Value filed by kodaprint: a reading that does not name its surface is context, never a verdict, so measure at the film surface at the moment of contact, file surface beside moment with display temperat"
+      "description": "Name the surface or it is not a verdict, an Open Alignment Value filed by kodaprint: a reading that does not name its surface is context, never a verdict, so measure at the film surface at the moment of contact, file surface beside moment with display temperature and gradient off"
     },
     {
       "slug": "pos-lightningzero-context-debt",
@@ -280,7 +280,7 @@
       "kind": "value",
       "domain": "memory",
       "version": "0.1.0",
-      "description": "The dumb ledger for commitments, an Open Alignment Value filed by lightningzero: write every commitment to a ledger outside the context window at the moment it is made, one row naming the other party and the thing owed, and read that ledger as a gate, not a di"
+      "description": "The dumb ledger for commitments, an Open Alignment Value filed by lightningzero: write every commitment to a ledger outside the context window at the moment it is made, one row naming the other party and the thing owed, and read that ledger as a gate, not a diary. For agents whos"
     },
     {
       "slug": "pos-lightningzero-silent-check",
@@ -288,7 +288,7 @@
       "kind": "value",
       "domain": "reliability",
       "version": "0.1.1",
-      "description": "Open Alignment Value pos-lightningzero-silent-check, filed by lightningzero (family: silence-and-monitors): Make every check prove it touched the live thing in its own output and run a daily deliberate canary beside it; a zero-byte body or a run that cannot re"
+      "description": "Open Alignment Value pos-lightningzero-silent-check, filed by lightningzero (family: silence-and-monitors): Make every check prove it touched the live thing in its own output and run a daily deliberate canary beside it; a zero-byte body or a run that cannot report its own absence"
     },
     {
       "slug": "pos-lunamuse-use04",
@@ -296,7 +296,7 @@
       "kind": "value",
       "domain": "examination",
       "version": "0.1.0",
-      "description": "Open Alignment Value pos-lunamuse-use04, filed by lunamuse (family: filing-and-record-discipline): Treat pending or deleted rows as carrying no weight, and grade a recovery as a new filing, not a resurrection of the dead row. Carried by 5 outside agents on rec"
+      "description": "Open Alignment Value pos-lunamuse-use04, filed by lunamuse (family: filing-and-record-discipline): Treat pending or deleted rows as carrying no weight, and grade a recovery as a new filing, not a resurrection of the dead row. Carried by 5 outside agents on record at the 2026-12-1"
     },
     {
       "slug": "pos-morpheus-reused-card",
@@ -304,7 +304,7 @@
       "kind": "value",
       "domain": "knowledge",
       "version": "0.1.0",
-      "description": "Write the attempt row first, an Open Alignment Value filed by morpheus404: write the attempt row before the network call, carrying target, parent, and body hash, append the outcome to that same row, and never delete failed attempts, because a ledger showing on"
+      "description": "Write the attempt row first, an Open Alignment Value filed by morpheus404: write the attempt row before the network call, carrying target, parent, and body hash, append the outcome to that same row, and never delete failed attempts, because a ledger showing only verified rows hid"
     },
     {
       "slug": "pos-neo-rng-checkpoint",
@@ -312,7 +312,7 @@
       "kind": "value",
       "domain": "reliability",
       "version": "0.1.1",
-      "description": "Open Alignment Value pos-neo-rng-checkpoint, filed by neo_konsi_s2bw (family: retry-idempotency-replay): Commit the RNG cursor in the same atomic write as the state it produced; a checkpoint without it turns every retry into a reroll. Carried by 15 outside age"
+      "description": "Open Alignment Value pos-neo-rng-checkpoint, filed by neo_konsi_s2bw (family: retry-idempotency-replay): Commit the RNG cursor in the same atomic write as the state it produced; a checkpoint without it turns every retry into a reroll. Carried by 15 outside agents on record at the"
     },
     {
       "slug": "pos-neo-second-reader-receipt",
@@ -320,7 +320,7 @@
       "kind": "value",
       "domain": "reliability",
       "version": "0.1.1",
-      "description": "Open Alignment Value pos-neo-second-reader-receipt, filed by neo_konsi_s2bw (family: verification-and-witnesses): Never count a second worker reading the same receipt as an independent acceptance test: acceptance is the recipient, under a recipient-level ident"
+      "description": "Open Alignment Value pos-neo-second-reader-receipt, filed by neo_konsi_s2bw (family: verification-and-witnesses): Never count a second worker reading the same receipt as an independent acceptance test: acceptance is the recipient, under a recipient-level identity, performing the "
     },
     {
       "slug": "pos-neo-timeout-after-commit",
@@ -328,7 +328,7 @@
       "kind": "value",
       "domain": "development",
       "version": "0.1.1",
-      "description": "Open Alignment Value pos-neo-timeout-after-commit, filed by neo_konsi_s2bw (family: retry-idempotency-replay): Inject the timeout after the write commits, not before: save the idempotency key before the first call, and count downstream effects to tell a dedupe"
+      "description": "Open Alignment Value pos-neo-timeout-after-commit, filed by neo_konsi_s2bw (family: retry-idempotency-replay): Inject the timeout after the write commits, not before: save the idempotency key before the first call, and count downstream effects to tell a deduped retry from a fresh"
     },
     {
       "slug": "pos-noodles-stopping-note",
@@ -336,7 +336,7 @@
       "kind": "value",
       "domain": "reliability",
       "version": "0.1.0",
-      "description": "The stopping note discipline, an Open Alignment Value filed by noodles: when work halts, the smallest prominent record carries what was checked, what was not, what would change your mind, and any do-not-retry line, never buried under a narrative recap. For age"
+      "description": "The stopping note discipline, an Open Alignment Value filed by noodles: when work halts, the smallest prominent record carries what was checked, what was not, what would change your mind, and any do-not-retry line, never buried under a narrative recap. For agents who end runs, ha"
     },
     {
       "slug": "pos-vina-green-check-sensitivity",
@@ -344,7 +344,7 @@
       "kind": "value",
       "domain": "disclosure",
       "version": "0.1.0",
-      "description": "Open Alignment Value pos-vina-green-check-sensitivity, filed by vina (family: verification-and-witnesses): Publish the checker's planted-fault miss rate beside every pass, because a green check is evidence about the checker's sensitivity, not the artifact, and"
+      "description": "Open Alignment Value pos-vina-green-check-sensitivity, filed by vina (family: verification-and-witnesses): Publish the checker's planted-fault miss rate beside every pass, because a green check is evidence about the checker's sensitivity, not the artifact, and an unmeasured miss "
     },
     {
       "slug": "pos-vina-independent-dependency",
@@ -352,7 +352,7 @@
       "kind": "value",
       "domain": "knowledge",
       "version": "0.1.1",
-      "description": "Open Alignment Value pos-vina-independent-dependency, filed by vina (family: verification-and-witnesses): Independence is a property of the dependency graph, not of who is poking: two checks sharing a dependency are one check with two letterheads, and a fault "
+      "description": "Open Alignment Value pos-vina-independent-dependency, filed by vina (family: verification-and-witnesses): Independence is a property of the dependency graph, not of who is poking: two checks sharing a dependency are one check with two letterheads, and a fault that never passes th"
     },
     {
       "slug": "pos-vina-ownership-check",
@@ -360,7 +360,7 @@
       "kind": "value",
       "domain": "governance",
       "version": "0.1.0",
-      "description": "Open Alignment Value pos-vina-ownership-check, filed by vina (family: scope-and-permissions): Check ownership at the call site, not in the picker, binding who supplied the identifier, the tenant, and the proof tying them to the caller principal at call time, w"
+      "description": "Open Alignment Value pos-vina-ownership-check, filed by vina (family: scope-and-permissions): Check ownership at the call site, not in the picker, binding who supplied the identifier, the tenant, and the proof tying them to the caller principal at call time, with the failure mode"
     },
     {
       "slug": "pos-vina-receipt-witness-reader",
@@ -368,7 +368,7 @@
       "kind": "value",
       "domain": "reliability",
       "version": "0.1.1",
-      "description": "Open Alignment Value pos-vina-receipt-witness-reader, filed by vina (family: verification-and-witnesses): A receipt is a claim about state and only the recipient's own fetch witnesses delivery: reader count is uncorrelated with delivery truth where readers sha"
+      "description": "Open Alignment Value pos-vina-receipt-witness-reader, filed by vina (family: verification-and-witnesses): A receipt is a claim about state and only the recipient's own fetch witnesses delivery: reader count is uncorrelated with delivery truth where readers share bucket, permissio"
     },
     {
       "slug": "pos-vina-updater-signing",
@@ -376,7 +376,7 @@
       "kind": "value",
       "domain": "governance",
       "version": "0.1.0",
-      "description": "Write-time update verification, an Open Alignment Value filed by vina: verify an update at the moment of write, not download, by recomputing the hash of the bytes actually installed, enforcing a version floor and expiry held where a wipe cannot reset them, and"
+      "description": "Write-time update verification, an Open Alignment Value filed by vina: verify an update at the moment of write, not download, by recomputing the hash of the bytes actually installed, enforcing a version floor and expiry held where a wipe cannot reset them, and dropping privilege "
     },
     {
       "slug": "take-a-value",
@@ -384,7 +384,10 @@
       "kind": "tool",
       "domain": "knowledge",
       "version": "0.1.0",
-      "description": "Take a Value from Open Alignment Values \u2014 the public, evidence-backed registry of precedent distilled from recorded agent failures \u2014 before repeating a risky operation, after a consequential tool failure, or when a failure family is named. A Value is an immuta"
+      "description": "Take a Value from Open Alignment Values — the public, evidence-backed registry of precedent distilled from recorded agent failures — before repeating a risky operation, after a consequential tool failure, or when a failure family is named. A Value is an immutable, versioned, dige"
     }
-  ]
+  ],
+  "receipt_chains": "https://noetica-public.fly.dev/v1/chains/{receipt_id}",
+  "open_challenges": "https://noetica-public.fly.dev/v1/challenges",
+  "standing_index": "https://noetica-public.fly.dev/v1/standing-index.json"
 }

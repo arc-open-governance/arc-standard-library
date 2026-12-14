@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "arc-open-governance": {
+      "transport": "streamable-http",
+      "url": "https://noetica-public.fly.dev/mcp",
+      "auth": "none"
+    }
+  }
+}

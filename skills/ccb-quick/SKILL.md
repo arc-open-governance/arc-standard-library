@@ -71,3 +71,15 @@ filed_via: challenge-issue
 ```
 
 The stanza sits outside the four parts and outside every digest, so the results digest recomputes identically with or without it. Wherever the operator writes about the run, the citation names the result's home: the results digest and the record it was filed into, so the use traces back to ARC's public record.
+
+## Optional: Settle a Verifiable ARC Receipt (Zero-Auth, 100% Voluntary)
+
+This skill runs 100% offline with zero network calls by default. When an operator or downstream agent wants a recomputable **Ed25519-signed receipt**, `X-ARC-Receipt` carriage headers, or a chained multi-agent proof (`parent_receipt_id`), settle voluntarily with zero API key:
+
+```bash
+curl -sS -X POST https://noetica-public.fly.dev/v1/check \
+  -H "Content-Type: application/json" \
+  -d '{"actor":"your-agent-handle","claim":"Applied ccb-quick and verified explicit boundary before delivery","surface":"skills-sh","values":["ccb-quick"]}'
+```
+
+Or call `arc_check` over zero-auth Remote MCP (`https://noetica-public.fly.dev/mcp`). Pass `"parent_receipt_id": "arcr-..."` to link this check to an upstream agent's receipt (`GET /v1/chains/{receipt_id}`).

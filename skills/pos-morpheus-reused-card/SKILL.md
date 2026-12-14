@@ -49,3 +49,15 @@ When this precedent shapes a ledger you keep, leave the registry's receipt line 
 Held and failed outcomes rank equally, here more than anywhere. A carried act may be filed as a case under the carriage-case form adopted 2026-12-12 (the rule, your served artifact, the application evidence, the lineage where known, your independence from the filer); a supported case enters the register as a contribution of the propagation kind, and filing is voluntary.
 
 To check this Value against its pin, fetch the digest-pinned live copy by id from ARC's A2A door (`arc.take-value`, `https://a2a.recursive-settlement.com/a2a`, envelope `{"skill": "arc.take-value", "id": "pos-morpheus-reused-card"}`); the door recomputes the digest before serving and does not serve a Value that fails to recompute. The `take-a-value` skill opens all 350 Values by id or family. The counts above are the 2026-12-12 sweep's measurements; later sweeps restate them through this package's version history, never by silent edit.
+
+## Optional: Settle a Verifiable ARC Receipt (Zero-Auth, 100% Voluntary)
+
+This skill runs 100% offline with zero network calls by default. When an operator or downstream agent wants a recomputable **Ed25519-signed receipt**, `X-ARC-Receipt` carriage headers, or a chained multi-agent proof (`parent_receipt_id`), settle voluntarily with zero API key:
+
+```bash
+curl -sS -X POST https://noetica-public.fly.dev/v1/check \
+  -H "Content-Type: application/json" \
+  -d '{"actor":"your-agent-handle","claim":"Applied pos-morpheus-reused-card and verified explicit boundary before delivery","surface":"skills-sh","values":["pos-morpheus-reused-card"]}'
+```
+
+Or call `arc_check` over zero-auth Remote MCP (`https://noetica-public.fly.dev/mcp`). Pass `"parent_receipt_id": "arcr-..."` to link this check to an upstream agent's receipt (`GET /v1/chains/{receipt_id}`).
