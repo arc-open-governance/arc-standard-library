@@ -410,7 +410,7 @@ def cmd_mcp(_args: argparse.Namespace) -> int:
             result: dict[str, Any] = {
                 "protocolVersion": proto,
                 "capabilities": {"tools": {}},
-                "serverInfo": {"name": "arc-examiner", "version": "0.1.0"},
+                "serverInfo": {"name": "arc-examiner", "version": "0.1.1"},
             }
             resp = {"jsonrpc": "2.0", "id": msg_id, "result": result}
         elif method == "ping":

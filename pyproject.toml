@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "arc-examiner"
-version = "0.1.0"
-description = "ARC Open Governance zero-dependency CLI for consequential agent examination, Ed25519 signed receipts, standing lookup, and the 33-skill ARC Standard Library."
+version = "0.1.1"
+description = "ARC Open Governance zero-dependency CLI & stdio MCP server for consequential agent examination, Ed25519 receipts, OAV Application Passports, and the 42-skill ARC Standard Library."
 readme = "README.md"
 license = { text = "Apache-2.0" }
 requires-python = ">=3.9"
