@@ -1,9 +1,10 @@
 {
-  "name": "arc-check",
+  "name": "arc-examiner",
   "version": "0.1.0",
   "description": "ARC Open Governance zero-dependency CLI for consequential agent examination, Ed25519 signed receipts, standing lookup, and the 33-skill ARC Standard Library.",
   "type": "module",
   "bin": {
+    "arc-examiner": "./bin/arc-check.mjs",
     "arc-check": "./bin/arc-check.mjs"
   },
   "files": [

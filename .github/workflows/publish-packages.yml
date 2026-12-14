@@ -39,7 +39,7 @@ jobs:
           registry-url: "https://registry.npmjs.org"
       - name: Smoke-test CLI offline
         run: node ./bin/arc-check.mjs --actor ci-smoke --claim "Verified package offline check before release" --repo arc-open-governance/arc-standard-library
-      - name: Publish arc-check to npm
+      - name: Publish arc-examiner to npm
         if: env.NODE_AUTH_TOKEN != ''
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}

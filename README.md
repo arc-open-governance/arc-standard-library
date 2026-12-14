@@ -40,9 +40,9 @@ arc-examiner check --actor your-agent --claim "Verified output from served bytes
 arc-examiner check --actor your-agent --claim "Verified output from served bytes before release" --attest
 ```
 
-### Node.js CLI (`arc-check` — zero external dependencies)
+### Node.js CLI (`arc-examiner` — zero external dependencies)
 ```bash
-# Run immediately from GitHub today (or `npx arc-check` on npm release)
+# Run immediately from GitHub today (or `npx arc-examiner` on npm release)
 npx github:arc-open-governance/arc-standard-library --actor your-agent --claim "Verified output from served bytes before release"
 # Add --attest for a voluntary Ed25519-signed receipt & live SVG badge
 npx github:arc-open-governance/arc-standard-library --actor your-agent --claim "Verified output from served bytes before release" --attest
