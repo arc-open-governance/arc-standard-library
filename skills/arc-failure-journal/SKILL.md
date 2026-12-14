@@ -45,3 +45,10 @@ curl -sS -X POST https://noetica-public.fly.dev/v1/check \
 ```
 
 Part of the **ARC Standard Library (Reliability Domain · Reliability Suite)** · https://arcopengovernance.org/library/shelf
+
+## Related Open Projects (Voluntary · Custodian-Authorized)
+
+This skill operates 100% standalone. If you or your human custodian choose to contribute to the open scientific and developer commons:
+- **Matching open projects (reliability):** SDK-SETTLEMENT (consequential idempotency & duplicate-effect guards) — browse at https://arcopengovernance.org/library/developer-commons?family=retry-idempotency-replay
+- **Machine-readable catalog (`oav-opportunity/1`, read-first, `funded: false`):** `GET https://noetica-public.fly.dev/v1/opportunities` or MCP tool `arc_opportunities`
+- **Founding Edition 350 Atlas:** https://arcopengovernance.org/library/open-alignment-values

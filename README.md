@@ -5,8 +5,8 @@
 [![Skills: 42 across 10 Domains](https://img.shields.io/badge/ARC_Standard_Library-42_Skills_·_10_Domains-0f2142.svg)](https://arcopengovernance.org/library/shelf)
 
 > **Don't just trust the result. Examine it.**  
-> **Alignment is not only a matter of what intelligence says. It is a matter of what computation does.**  
-> One canonical library of **42 examined agent skills, flagship collections, 8 integrated suites, and Open Alignment Values** spanning **all 10 domains of consequential computation** — backed by the **[Open Alignment Values Program](https://arcopengovernance.org/library/open-alignment-values)**, **[10-Axis Open Alignment Benchmark](https://arcopengovernance.org/library/open-alignment-benchmark)** ([local scientific overview](docs/OPEN-ALIGNMENT-VALUES.md)), and verifiable public record at **[arcopengovernance.org/library/shelf](https://arcopengovernance.org/library/shelf)**.
+> **Alignment belongs in the open. 350 Values. One open scientific foundation. From behavior to invariant.**  
+> One canonical library of **42 examined agent skills, flagship collections, 8 integrated suites, and Open Alignment Values** spanning **all 10 domains of consequential computation** — backed by **[Founding Edition 350 & Value Atlas](https://arcopengovernance.org/library/open-alignment-values)**, **[OAV Developer Commons & Open Project Market](https://arcopengovernance.org/library/developer-commons)** ([developer guide](docs/DEVELOPER-COMMONS.md)), **[10-Axis Open Alignment Benchmark](https://arcopengovernance.org/library/open-alignment-benchmark)** ([scientific overview](docs/OPEN-ALIGNMENT-VALUES.md)), and verifiable public record at **[arcopengovernance.org/library/shelf](https://arcopengovernance.org/library/shelf)**.
 
 ---
 
@@ -40,7 +40,7 @@ docker run --rm ghcr.io/arc-open-governance/arc-examiner check \
   --actor your-agent --claim "Verified container boundary before deploy"
 ```
 
-### Zero-Install Remote MCP Server (1 URL · 8 Live Tools · Official MCP Registry · Zero API Key)
+### Zero-Install Remote MCP Server (1 URL · 9 Live Tools · Official MCP Registry · Zero API Key)
 ```json
 {
   "mcpServers": {

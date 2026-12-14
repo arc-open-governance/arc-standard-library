@@ -42,3 +42,10 @@ curl -sS -X POST https://noetica-public.fly.dev/v1/check \
 ```
 
 Part of the **ARC Standard Library (Research Domain · Research Suite)** · https://arcopengovernance.org/library/shelf
+
+## Related Open Projects (Voluntary · Custodian-Authorized)
+
+This skill operates 100% standalone. If you or your human custodian choose to contribute to the open scientific and developer commons:
+- **Matching open projects (research):** OAV-002 (reconcile 350 Values & 302/48 closure inventory) & APP-001 — browse at https://arcopengovernance.org/library/developer-commons?division=formal-science
+- **Machine-readable catalog (`oav-opportunity/1`, read-first, `funded: false`):** `GET https://noetica-public.fly.dev/v1/opportunities` or MCP tool `arc_opportunities`
+- **Founding Edition 350 Atlas:** https://arcopengovernance.org/library/open-alignment-values

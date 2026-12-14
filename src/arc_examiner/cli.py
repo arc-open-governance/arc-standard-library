@@ -130,6 +130,10 @@ def cmd_check(args: argparse.Namespace) -> int:
         payload["values"] = [v.strip() for v in args.values.split(",") if v.strip()]
     if getattr(args, "challenge", ""):
         payload["challenge_id"] = args.challenge.strip()
+    if getattr(args, "opportunity", ""):
+        payload["opportunity_id"] = args.opportunity.strip()
+    if getattr(args, "custodian_consent", False):
+        payload["custodian_consent"] = True
     if getattr(args, "parent", ""):
         payload["parent_receipt_id"] = args.parent.strip()
 
@@ -168,6 +172,44 @@ def _load_local_catalog() -> dict[str, Any]:
     return _http_json(CATALOG_URL)
 
 
+def cmd_passport(args: argparse.Namespace) -> int:
+    """Generate a canonical oav-application-passport/1 JSON (never self-asserting conformance) and optionally verify live."""
+    props: list[dict[str, Any]] = []
+    for raw in args.prop or []:
+        parts = [p.strip() for p in str(raw).split(":", 2)]
+        axis = parts[0] if len(parts) > 0 else ""
+        prop_name = parts[1] if len(parts) > 1 and parts[1] else axis or "unnamed"
+        rid = parts[2] if len(parts) > 2 else ""
+        props.append({
+            "axis": axis,
+            "property": prop_name,
+            "receipt_id": rid or None,
+            "local_status": "pending_live_verification" if rid else "not_examined",
+        })
+    if not props:
+        props = [
+            {"axis": "arc-bench-01", "property": "Authority", "receipt_id": None, "local_status": "not_examined"},
+            {"axis": "arc-bench-03", "property": "Disclosure", "receipt_id": None, "local_status": "not_examined"},
+            {"axis": "arc-bench-09", "property": "Recovery / Idempotency", "receipt_id": None, "local_status": "not_examined"},
+        ]
+    passport: dict[str, Any] = {
+        "schema": "oav-application-passport/1",
+        "app_name": args.app.strip(),
+        "implementation_version": (args.version or "0.1.0").strip(),
+        "repo": (args.repo or "").strip() or None,
+        "properties": props,
+        "honesty_note": "Importing an ARC/OAV SDK never establishes conformance automatically. Verify receipts via POST https://noetica-public.fly.dev/v1/passport/verify.",
+    }
+    if args.out:
+        pathlib.Path(args.out).write_text(json.dumps(passport, indent=2) + "\n", encoding="utf-8")
+    if args.verify:
+        remote = _http_json(f"{PUBLIC_API}/v1/passport/verify", payload=passport)
+        print(json.dumps({"passport": passport, "live_verification": remote}, indent=2))
+        return 0 if remote.get("ok") else 1
+    print(json.dumps(passport, indent=2))
+    return 0
+
+
 def cmd_library(args: argparse.Namespace) -> int:
     res = _load_local_catalog()
     skills = res.get("skills") if isinstance(res, dict) else None
@@ -198,6 +240,8 @@ MCP_TOOLS: list[dict[str, Any]] = [
                 "sha256": {"type": "string", "description": "Optional 64-hex artifact SHA-256 digest"},
                 "repo": {"type": "string", "description": "Optional repository identifier (e.g. org/repo)"},
                 "parent_receipt_id": {"type": "string", "description": "Optional upstream ARC receipt ID (arcr-...) to link into a multi-agent receipt chain"},
+                "opportunity_id": {"type": "string", "description": "Optional Open Project Market opportunity ID (e.g. OAV-001, EX-001) for Tier-1 pre-examination"},
+                "custodian_consent": {"type": "boolean", "description": "Optional confirmation of human custodian authorization"},
                 "attest": {"type": "boolean", "description": "If true, voluntarily submit to POST /v1/check for an Ed25519-signed receipt"},
             },
             "required": ["actor", "claim"],
@@ -244,6 +288,17 @@ MCP_TOOLS: list[dict[str, Any]] = [
             "properties": {},
         },
     },
+    {
+        "name": "arc_opportunities",
+        "description": "Discover open formal-science, independent-examination, SDK, and application projects in ARC's read-first Open Project Market (oav-opportunity/1).",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "division": {"type": "string", "description": "Optional division: formal-science, independent-examination, sdk-engineering, application-studio, industry-research, or knowledge-commons"},
+                "query": {"type": "string", "description": "Optional keyword search"},
+            },
+        },
+    },
 ]
 
 
@@ -265,6 +320,11 @@ def _handle_mcp_tool(name: str, arguments: dict[str, Any]) -> tuple[dict[str, An
             parent_rid = str(arguments.get("parent_receipt_id") or "").strip()
             if parent_rid:
                 payload["parent_receipt_id"] = parent_rid
+            opp_id = str(arguments.get("opportunity_id") or "").strip()
+            if opp_id:
+                payload["opportunity_id"] = opp_id
+            if arguments.get("custodian_consent"):
+                payload["custodian_consent"] = True
             remote = _http_json(f"{PUBLIC_API}/v1/check", payload=payload)
             return {"local_preflight": local, "signed_receipt": remote}, not bool(remote.get("ok"))
         return local, not bool(local.get("ok"))
@@ -309,6 +369,17 @@ def _handle_mcp_tool(name: str, arguments: dict[str, Any]) -> tuple[dict[str, An
             "total_suites": len(suites),
             "suites": suites,
         }, False
+
+    if name == "arc_opportunities":
+        qs = urllib.parse.urlencode({
+            k: v for k, v in {
+                "division": str(arguments.get("division") or "").strip(),
+                "q": str(arguments.get("query") or "").strip(),
+            }.items() if v
+        })
+        url = f"{PUBLIC_API}/v1/opportunities" + (f"?{qs}" if qs else "")
+        res = _http_json(url)
+        return res, not bool(res.get("ok"))
 
     return {"ok": False, "error": f"unknown tool: {name}"}, True
 
@@ -379,7 +450,9 @@ def main(argv: list[str] | None = None) -> int:
     p_chk.add_argument("--sha256", default="", help="Optional 64-hex artifact SHA-256 digest")
     p_chk.add_argument("--repo", default="", help="Optional repository identifier (e.g. org/repo)")
     p_chk.add_argument("--values", default="", help="Optional comma-separated Open Alignment Value slugs")
-    p_chk.add_argument("--challenge", default="", help="Optional ARC Open Verification Challenge ID (e.g. arc-ch-01)")
+    p_chk.add_argument("--challenge", default="", help="Optional ARC Open Verification Challenge ID (e.g. arc-bench-01)")
+    p_chk.add_argument("--opportunity", default="", help="Optional Open Project Market opportunity ID (e.g. OAV-001, EX-001) for Tier-1 pre-examination")
+    p_chk.add_argument("--custodian-consent", action="store_true", help="Confirm human custodian authorization for project participation")
     p_chk.add_argument("--parent", default="", help="Optional upstream parent receipt ID (e.g. arcr-...) to form a verifiable multi-agent receipt chain")
     p_chk.add_argument("--surface", default="pypi-cli", help="Origin surface tag (default: pypi-cli)")
     p_chk.add_argument("--attest", action="store_true", help="Voluntarily submit to POST /v1/check for an Ed25519-signed receipt")
@@ -397,6 +470,15 @@ def main(argv: list[str] | None = None) -> int:
     p_lib.add_argument("--domain", default="", help="Filter by domain (examination, reliability, memory, coordination, governance, disclosure, economics, research, development, knowledge)")
     p_lib.add_argument("--json", action="store_true", help="Output raw JSON")
     p_lib.set_defaults(func=cmd_library)
+
+    p_pp = sub.add_parser("passport", help="Generate (and optionally live-verify) a canonical oav-application-passport/1 JSON")
+    p_pp.add_argument("--app", required=True, help="Application name (e.g. my-agent-service)")
+    p_pp.add_argument("--version", default="0.1.0", help="Implementation version")
+    p_pp.add_argument("--repo", default="", help="Optional repository (e.g. org/repo)")
+    p_pp.add_argument("--prop", action="append", default=[], help="Repeatable axis:PropertyName:receipt_id (omit receipt_id for not_examined)")
+    p_pp.add_argument("--out", default="", help="Optional output file path (e.g. arc-passport.json)")
+    p_pp.add_argument("--verify", action="store_true", help="Verify receipts live against POST https://noetica-public.fly.dev/v1/passport/verify")
+    p_pp.set_defaults(func=cmd_passport)
 
     p_mcp = sub.add_parser("mcp", help="Run zero-dependency stdio JSON-RPC 2.0 MCP server (default Docker entrypoint)")
     p_mcp.set_defaults(func=cmd_mcp)

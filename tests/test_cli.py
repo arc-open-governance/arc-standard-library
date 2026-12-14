@@ -73,9 +73,29 @@ def test_stdio_mcp_introspection_and_catalog():
     lines = [json.loads(x) for x in p.stdout.strip().splitlines() if x.strip()]
     assert len(lines) == 3
     assert lines[0]["result"]["serverInfo"]["name"] == "arc-examiner"
-    assert len(lines[1]["result"]["tools"]) == 5
+    assert len(lines[1]["result"]["tools"]) == 6
     lib_payload = json.loads(lines[2]["result"]["content"][0]["text"])
     assert lib_payload["total_matching"] == 42
+
+
+def test_offline_passport_generation_never_self_asserts_verified(tmp_path: Path):
+    out_file = tmp_path / "arc-passport.json"
+    p = _run_py(
+        "passport",
+        "--app", "acme-agent-wallet",
+        "--version", "1.0.0",
+        "--repo", "acme/agent-wallet",
+        "--prop", "arc-bench-01:Authority:arcr-example12345678",
+        "--prop", "arc-bench-04:Accountable Memory:",
+        "--out", str(out_file),
+    )
+    assert p.returncode == 0
+    doc = json.loads(p.stdout)
+    assert doc["schema"] == "oav-application-passport/1"
+    assert doc["app_name"] == "acme-agent-wallet"
+    assert doc["properties"][0]["local_status"] == "pending_live_verification"
+    assert doc["properties"][1]["local_status"] == "not_examined"
+    assert out_file.is_file()
 
 
 def test_python_and_node_harness_hooks_offline():

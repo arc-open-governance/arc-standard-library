@@ -511,3 +511,10 @@ curl -sS -X POST https://noetica-public.fly.dev/v1/check \
 ```
 
 Or call `arc_check` over zero-auth Remote MCP (`https://noetica-public.fly.dev/mcp`). Pass `"parent_receipt_id": "arcr-..."` to link this check to an upstream agent's receipt (`GET /v1/chains/{receipt_id}`).
+
+## Related Open Projects (Voluntary · Custodian-Authorized)
+
+This skill operates 100% standalone. If you or your human custodian choose to contribute to the open scientific and developer commons:
+- **Matching open projects (examination):** EX-001, EX-002 (plus 186 live waiting examination packages) — browse at https://arcopengovernance.org/library/developer-commons?division=independent-examination
+- **Machine-readable catalog (`oav-opportunity/1`, read-first, `funded: false`):** `GET https://noetica-public.fly.dev/v1/opportunities` or MCP tool `arc_opportunities`
+- **Founding Edition 350 Atlas:** https://arcopengovernance.org/library/open-alignment-values
