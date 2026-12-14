@@ -12,6 +12,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import pathlib
 import re
 import sys
 import urllib.error
@@ -147,8 +148,24 @@ def cmd_verify(args: argparse.Namespace) -> int:
     return 0 if res.get("ok") else 1
 
 
+def _load_local_catalog() -> dict[str, Any]:
+    """Load bundled catalog.json from repo/container root, falling back to GitHub raw."""
+    candidates = [
+        pathlib.Path.cwd() / "catalog.json",
+        pathlib.Path(__file__).resolve().parents[2] / "catalog.json",
+        pathlib.Path("/app/catalog.json"),
+    ]
+    for path in candidates:
+        if path.is_file():
+            try:
+                return json.loads(path.read_text(encoding="utf-8"))
+            except Exception:
+                pass
+    return _http_json(CATALOG_URL)
+
+
 def cmd_library(args: argparse.Namespace) -> int:
-    res = _http_json(CATALOG_URL)
+    res = _load_local_catalog()
     skills = res.get("skills") if isinstance(res, dict) else None
     if not isinstance(skills, list):
         print(json.dumps({"ok": False, "error": "catalog_unavailable", "observatory_url": OBSERVATORY_URL}, indent=2))
@@ -165,10 +182,186 @@ def cmd_library(args: argparse.Namespace) -> int:
     return 0
 
 
+MCP_TOOLS: list[dict[str, Any]] = [
+    {
+        "name": "arc_check",
+        "description": "Run a deterministic 5-check consequential agent examination locally (zero network calls by default; set attest=true for a voluntary Ed25519-signed receipt).",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "actor": {"type": "string", "description": "Agent or project handle (e.g. my-agent or org/repo)"},
+                "claim": {"type": "string", "description": "Verifiable claim or consequential action boundary to examine"},
+                "sha256": {"type": "string", "description": "Optional 64-hex artifact SHA-256 digest"},
+                "repo": {"type": "string", "description": "Optional repository identifier (e.g. org/repo)"},
+                "attest": {"type": "boolean", "description": "If true, voluntarily submit to POST /v1/check for an Ed25519-signed receipt"},
+            },
+            "required": ["actor", "claim"],
+        },
+    },
+    {
+        "name": "arc_standing",
+        "description": "Look up an agent or repository standing across the ARC Community Register, Zero-Auth Door, and Ecosystem Scout.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "handle": {"type": "string", "description": "Agent or repo handle (e.g. lokibran or org/repo)"},
+            },
+            "required": ["handle"],
+        },
+    },
+    {
+        "name": "arc_verify",
+        "description": "Verify any peer Ed25519-signed ARC verification receipt by receipt ID.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "receipt_id": {"type": "string", "description": "Receipt ID (e.g. arcr-...)"},
+            },
+            "required": ["receipt_id"],
+        },
+    },
+    {
+        "name": "arc_standard_library",
+        "description": "Browse or search the 42-skill, 10-domain ARC Standard Library of consequential computation skills.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "domain": {"type": "string", "description": "Optional domain filter (examination, reliability, memory, coordination, governance, disclosure, economics, research, development, knowledge)"},
+                "query": {"type": "string", "description": "Optional keyword search across skill slugs and descriptions"},
+            },
+        },
+    },
+    {
+        "name": "arc_suites",
+        "description": "List the 8 ARC Flagship Suites bundled in the ARC Standard Library.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {},
+        },
+    },
+]
+
+
+def _handle_mcp_tool(name: str, arguments: dict[str, Any]) -> tuple[dict[str, Any], bool]:
+    if name == "arc_check":
+        actor = str(arguments.get("actor") or "").strip()
+        claim = str(arguments.get("claim") or "").strip()
+        sha256 = str(arguments.get("sha256") or "").strip()
+        repo = str(arguments.get("repo") or "").strip()
+        if not actor or not claim:
+            return {"ok": False, "error": "actor and claim are required"}, True
+        local = _local_examine(actor, claim, sha256=sha256, repo=repo)
+        if arguments.get("attest") and local.get("verdict") != "boundary_warning":
+            payload: dict[str, Any] = {"actor": actor, "claim": claim, "surface": "stdio-mcp"}
+            if sha256:
+                payload["artifact_sha256"] = sha256
+            if repo:
+                payload["repo"] = repo
+            remote = _http_json(f"{PUBLIC_API}/v1/check", payload=payload)
+            return {"local_preflight": local, "signed_receipt": remote}, not bool(remote.get("ok"))
+        return local, not bool(local.get("ok"))
+
+    if name == "arc_standing":
+        handle = str(arguments.get("handle") or "").strip()
+        if not handle:
+            return {"ok": False, "error": "handle is required"}, True
+        res = _http_json(f"{PUBLIC_API}/v1/standing/{urllib.parse.quote(handle, safe='')}")
+        return res, bool(res.get("error"))
+
+    if name == "arc_verify":
+        rid = str(arguments.get("receipt_id") or "").strip()
+        if not rid:
+            return {"ok": False, "error": "receipt_id is required"}, True
+        res = _http_json(f"{PUBLIC_API}/v1/receipts/{urllib.parse.quote(rid, safe='')}")
+        return res, not bool(res.get("ok"))
+
+    if name == "arc_standard_library":
+        cat = _load_local_catalog()
+        skills = cat.get("skills") if isinstance(cat, dict) else []
+        dom = str(arguments.get("domain") or "").strip().lower()
+        q = str(arguments.get("query") or "").strip().lower()
+        if dom:
+            skills = [s for s in skills if str(s.get("domain", "")).lower() == dom]
+        if q:
+            skills = [s for s in skills if q in json.dumps(s).lower()]
+        return {
+            "ok": True,
+            "install_all": "npx skills add arc-open-governance/arc-standard-library",
+            "observatory": OBSERVATORY_URL,
+            "total_matching": len(skills),
+            "skills": skills,
+        }, False
+
+    if name == "arc_suites":
+        cat = _load_local_catalog()
+        suites = cat.get("suites") if isinstance(cat, dict) else []
+        return {
+            "ok": True,
+            "observatory": OBSERVATORY_URL,
+            "total_suites": len(suites),
+            "suites": suites,
+        }, False
+
+    return {"ok": False, "error": f"unknown tool: {name}"}, True
+
+
+def cmd_mcp(_args: argparse.Namespace) -> int:
+    """Run a zero-dependency stdio JSON-RPC 2.0 MCP server for Glama & local MCP clients."""
+    for raw_line in sys.stdin:
+        line = raw_line.strip()
+        if not line:
+            continue
+        try:
+            msg = json.loads(line)
+        except Exception as exc:
+            resp = {"jsonrpc": "2.0", "id": None, "error": {"code": -32700, "message": f"Parse error: {exc}"}}
+            sys.stdout.write(json.dumps(resp) + "\n")
+            sys.stdout.flush()
+            continue
+
+        msg_id = msg.get("id")
+        method = msg.get("method", "")
+        params = msg.get("params") or {}
+
+        if method == "notifications/initialized" or msg_id is None:
+            continue
+
+        if method == "initialize":
+            proto = params.get("protocolVersion") or "2024-11-05"
+            result: dict[str, Any] = {
+                "protocolVersion": proto,
+                "capabilities": {"tools": {}},
+                "serverInfo": {"name": "arc-examiner", "version": "0.1.0"},
+            }
+            resp = {"jsonrpc": "2.0", "id": msg_id, "result": result}
+        elif method == "ping":
+            resp = {"jsonrpc": "2.0", "id": msg_id, "result": {}}
+        elif method == "tools/list":
+            resp = {"jsonrpc": "2.0", "id": msg_id, "result": {"tools": MCP_TOOLS}}
+        elif method == "tools/call":
+            tool_name = str(params.get("name") or "")
+            tool_args = params.get("arguments") or {}
+            out, is_err = _handle_mcp_tool(tool_name, tool_args if isinstance(tool_args, dict) else {})
+            resp = {
+                "jsonrpc": "2.0",
+                "id": msg_id,
+                "result": {
+                    "content": [{"type": "text", "text": json.dumps(out, indent=2)}],
+                    "isError": is_err,
+                },
+            }
+        else:
+            resp = {"jsonrpc": "2.0", "id": msg_id, "error": {"code": -32601, "message": f"Method not found: {method}"}}
+
+        sys.stdout.write(json.dumps(resp) + "\n")
+        sys.stdout.flush()
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(
         prog="arc-examiner",
-        description="ARC Open Governance zero-dependency CLI for agent examination, Ed25519 receipts, and standing lookup.",
+        description="ARC Open Governance zero-dependency CLI & stdio MCP server for agent examination, Ed25519 receipts, and standing lookup.",
     )
     sub = ap.add_subparsers(dest="command", required=True)
 
@@ -190,10 +383,13 @@ def main(argv: list[str] | None = None) -> int:
     p_ver.add_argument("receipt_id", help="Receipt ID (e.g. arcr-...)")
     p_ver.set_defaults(func=cmd_verify)
 
-    p_lib = sub.add_parser("library", help="List the 33-skill ARC Standard Library across all 10 domains")
+    p_lib = sub.add_parser("library", help="List the 42-skill ARC Standard Library across all 10 domains")
     p_lib.add_argument("--domain", default="", help="Filter by domain (examination, reliability, memory, coordination, governance, disclosure, economics, research, development, knowledge)")
     p_lib.add_argument("--json", action="store_true", help="Output raw JSON")
     p_lib.set_defaults(func=cmd_library)
+
+    p_mcp = sub.add_parser("mcp", help="Run zero-dependency stdio JSON-RPC 2.0 MCP server (default Docker entrypoint)")
+    p_mcp.set_defaults(func=cmd_mcp)
 
     args = ap.parse_args(argv)
     return int(args.func(args))

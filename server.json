@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "org.arcopengovernance/arc-open-governance",
-  "description": "Zero-auth Remote MCP server for consequential agent examination, Ed25519-signed verification receipts, standing lookup across 2,622+ registered agents & 426+ scouted repos, and 350 Open Alignment Values.",
+  "description": "Zero-auth Remote & stdio MCP server for consequential agent examination, Ed25519-signed verification receipts, standing lookup across 2,622+ registered agents & 568+ scouted repos, and the 42-skill / 10-domain ARC Standard Library.",
   "version": "0.1.0",
   "repository": {
     "url": "https://github.com/arc-open-governance/arc-standard-library",
