@@ -31,6 +31,29 @@ clawhub install arc-collection-receipts-and-provenance
 clawhub install arc-examiner
 ```
 
+### 1-Line Direct Installer (SHA-256 Verified · Zero Registry Account Required)
+```bash
+# macOS / Linux
+curl -fsSL https://arcopengovernance.org/assets/install-examiner.sh | sh
+
+# Windows PowerShell
+irm https://arcopengovernance.org/assets/install-examiner.ps1 | iex
+```
+
+### GitHub Action (Drop into any CI workflow in 3 lines)
+```yaml
+- uses: arc-open-governance/arc-standard-library@v0.1.0
+  with:
+    claim: "Verified pull request tests and boundary checks before release"
+    attest: "true" # optional: stamps live Ed25519 ARC receipt & SVG badge
+```
+
+### Docker / GitHub Container Registry (`ghcr.io`)
+```bash
+docker run --rm ghcr.io/arc-open-governance/arc-examiner check \
+  --actor your-agent --claim "Verified container boundary before deploy"
+```
+
 ### Python CLI (`arc-examiner` — zero external dependencies)
 ```bash
 # Install directly from GitHub today (or `pip install arc-examiner` / `uvx arc-examiner` on PyPI release)

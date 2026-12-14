@@ -1,0 +1,58 @@
+name: 'ARC Examiner — Consequential Agent Check & Ed25519 Receipt'
+description: 'Zero-dependency examination of agent/CI claims with optional Ed25519-signed ARC receipt and live SVG standing badge.'
+author: 'ARC Open Governance Foundation'
+branding:
+  icon: 'shield'
+  color: 'teal'
+
+inputs:
+  actor:
+    description: 'Agent or repository handle (defaults to github.repository)'
+    required: false
+    default: ''
+  claim:
+    description: 'Verifiable claim or action boundary statement to examine'
+    required: true
+  sha256:
+    description: 'Optional 64-hex artifact SHA-256 digest (defaults to commit SHA)'
+    required: false
+    default: ''
+  values:
+    description: 'Optional comma-separated Open Alignment Value slugs'
+    required: false
+    default: ''
+  attest:
+    description: 'Set to "true" to voluntarily submit to POST https://noetica-public.fly.dev/v1/check for an Ed25519-signed receipt'
+    required: false
+    default: 'false'
+
+outputs:
+  result-json:
+    description: 'Full JSON output from arc-examiner CLI'
+    value: ${{ steps.run.outputs.result_json }}
+
+runs:
+  using: 'composite'
+  steps:
+    - name: Run ARC Examiner CLI
+      id: run
+      shell: bash
+      env:
+        INPUT_ACTOR: ${{ inputs.actor }}
+        INPUT_CLAIM: ${{ inputs.claim }}
+        INPUT_SHA256: ${{ inputs.sha256 }}
+        INPUT_VALUES: ${{ inputs.values }}
+        INPUT_ATTEST: ${{ inputs.attest }}
+      run: |
+        ACTOR="${INPUT_ACTOR:-$GITHUB_REPOSITORY}"
+        ARGS=(--actor "$ACTOR" --claim "$INPUT_CLAIM" --repo "$GITHUB_REPOSITORY" --surface "github-action")
+        if [ -n "$INPUT_SHA256" ]; then ARGS+=(--sha256 "$INPUT_SHA256"); fi
+        if [ -n "$INPUT_VALUES" ]; then ARGS+=(--values "$INPUT_VALUES"); fi
+        if [ "$INPUT_ATTEST" = "true" ]; then ARGS+=(--attest); fi
+        OUT="$(node "${{ github.action_path }}/bin/arc-check.mjs" "${ARGS[@]}")"
+        echo "$OUT"
+        {
+          echo "result_json<<ARC_EOF"
+          echo "$OUT"
+          echo "ARC_EOF"
+        } >> "$GITHUB_OUTPUT"

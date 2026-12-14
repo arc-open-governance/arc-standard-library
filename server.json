@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "org.arcopengovernance/arc-open-governance",
+  "description": "Zero-auth Remote MCP server for consequential agent examination, Ed25519-signed verification receipts, standing lookup across 2,622+ registered agents & 426+ scouted repos, and 350 Open Alignment Values.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/arc-open-governance/arc-standard-library",
+    "source": "github"
+  },
+  "websiteUrl": "https://arcopengovernance.org/library/shelf",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://noetica-public.fly.dev/mcp"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://arc-examination-mcp.fly.dev/mcp"
+    }
+  ]
+}
