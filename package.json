@@ -1,0 +1,35 @@
+{
+  "name": "arc-check",
+  "version": "0.1.0",
+  "description": "ARC Open Governance zero-dependency CLI for consequential agent examination, Ed25519 signed receipts, standing lookup, and the 33-skill ARC Standard Library.",
+  "type": "module",
+  "bin": {
+    "arc-check": "./bin/arc-check.mjs"
+  },
+  "files": [
+    "bin/",
+    "catalog.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "ai-agents",
+    "mcp",
+    "governance",
+    "verification",
+    "examination",
+    "openclaw",
+    "skills-sh",
+    "arc-open-governance"
+  ],
+  "author": "ARC Open Governance Foundation & Syzygy Laboratories",
+  "license": "Apache-2.0",
+  "homepage": "https://arcopengovernance.org/library/shelf",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/arc-open-governance/arc-standard-library.git"
+  }
+}

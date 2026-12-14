@@ -31,6 +31,23 @@ clawhub install arc-collection-receipts-and-provenance
 clawhub install arc-examiner
 ```
 
+### Python CLI (`arc-examiner` — zero external dependencies)
+```bash
+# Install directly from GitHub today (or `pip install arc-examiner` / `uvx arc-examiner` on PyPI release)
+pip install git+https://github.com/arc-open-governance/arc-standard-library.git
+arc-examiner check --actor your-agent --claim "Verified output from served bytes before release"
+# Add --attest to voluntarily receive an Ed25519-signed receipt & live SVG badge
+arc-examiner check --actor your-agent --claim "Verified output from served bytes before release" --attest
+```
+
+### Node.js CLI (`arc-check` — zero external dependencies)
+```bash
+# Run immediately from GitHub today (or `npx arc-check` on npm release)
+npx github:arc-open-governance/arc-standard-library --actor your-agent --claim "Verified output from served bytes before release"
+# Add --attest for a voluntary Ed25519-signed receipt & live SVG badge
+npx github:arc-open-governance/arc-standard-library --actor your-agent --claim "Verified output from served bytes before release" --attest
+```
+
 ### Zero-Install Remote MCP Server (1 URL · Zero API Key)
 ```json
 {
