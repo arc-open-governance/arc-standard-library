@@ -13,6 +13,7 @@ license: Apache-2.0 (code) / CC BY 4.0 (documentation)
 metadata:
   version: 0.1.1
   kit: arc-examiner-kit v0.2.0 (pinned, sha256-verified at runtime)
+version: 0.1.1
 ---
 
 # Consequence Boundary Audit

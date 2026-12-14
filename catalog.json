@@ -5,8 +5,50 @@
   "install_skills_sh": "npx skills add arc-open-governance/arc-standard-library",
   "remote_mcp": "https://noetica-public.fly.dev/mcp",
   "zero_auth_check": "https://noetica-public.fly.dev/v1/check",
-  "total_skills": 33,
+  "total_skills": 42,
   "domains_covered": 10,
+  "flagship_suites": [
+    {
+      "name": "ARC Examiner Suite",
+      "domain": "Examination",
+      "members": "arc-collection-independent-checks, arc-examiner, ccb-quick, arc-check-my-work, arc-evidence-builder, arc-claim-challenger, arc-independent-reviewer"
+    },
+    {
+      "name": "ARC Reliability Suite",
+      "domain": "Reliability",
+      "members": "arc-collection-receipts-and-provenance, arc-failure-hook, arc-failure-journal, pos-neo-second-reader-receipt, pos-vina-receipt-witness-reader"
+    },
+    {
+      "name": "ARC Research Suite",
+      "domain": "Research & Memory",
+      "members": "arc-citation-examiner, arc-research-reproducer, arc-research-continuity"
+    },
+    {
+      "name": "ARC Governance Suite",
+      "domain": "Governance & Disclosure",
+      "members": "consequence-boundary-audit, arc-permission-review, pos-vina-ownership-check, pos-vina-updater-signing, pos-vina-green-check-sensitivity"
+    },
+    {
+      "name": "ARC Coordination Suite",
+      "domain": "Coordination",
+      "members": "arc-handoff-review"
+    },
+    {
+      "name": "ARC Economics Suite",
+      "domain": "Economics",
+      "members": "arc-production-accountant, arc-cost-analyst"
+    },
+    {
+      "name": "ARC Knowledge Commons",
+      "domain": "Knowledge",
+      "members": "take-a-value, arc-knowledge-reuse, and 20 published Open Alignment Values"
+    },
+    {
+      "name": "ARC Professional",
+      "domain": "Development & Cross-Domain",
+      "members": "arc-completion-examiner, arc-memory-examiner, plus full 42-skill integrated suite"
+    }
+  ],
   "skills": [
     {
       "slug": "arc-check-my-work",
@@ -25,6 +67,14 @@
       "description": ">-"
     },
     {
+      "slug": "arc-claim-challenger",
+      "path": "skills/arc-claim-challenger/SKILL.md",
+      "kind": "tool",
+      "domain": "examination",
+      "version": "0.1.0",
+      "description": "From ARC Open Governance (https://arcopengovernance.org/library/shelf): stress-test any confident claim, metric, architecture decision, or agent conclusion by actively searching for falsifiers, counterexamples, hidden shared dependencies, and unmeasured failur"
+    },
+    {
       "slug": "arc-collection-independent-checks",
       "path": "skills/arc-collection-independent-checks/SKILL.md",
       "kind": "collection",
@@ -39,6 +89,30 @@
       "domain": "reliability",
       "version": "0.1.2",
       "description": "Receipts and Provenance, the front door to ARC Open Governance's shelf of Open Alignment Values: an ARC Standard Library collection (Knowledge domain) of 12 Values teaching one discipline, how a claim keeps its author, its witness, and its history attached as "
+    },
+    {
+      "slug": "arc-completion-examiner",
+      "path": "skills/arc-completion-examiner/SKILL.md",
+      "kind": "tool",
+      "domain": "development",
+      "version": "0.1.0",
+      "description": "From ARC Open Governance (https://arcopengovernance.org/library/shelf): establish whether an engineering, deployment, or operational task was genuinely completed end-to-end rather than left half-wired, unverified, or stuck behind an undetected access gate."
+    },
+    {
+      "slug": "arc-cost-analyst",
+      "path": "skills/arc-cost-analyst/SKILL.md",
+      "kind": "tool",
+      "domain": "economics",
+      "version": "0.1.0",
+      "description": "From ARC Open Governance (https://arcopengovernance.org/library/shelf): compare an agent workflow's compute, API, token, and retry overhead against its independently accepted output so teams spot silent waste and runaway retry loops early."
+    },
+    {
+      "slug": "arc-evidence-builder",
+      "path": "skills/arc-evidence-builder/SKILL.md",
+      "kind": "tool",
+      "domain": "examination",
+      "version": "0.1.0",
+      "description": "From ARC Open Governance (https://arcopengovernance.org/library/shelf): assemble a source-bound, SHA-256-pinned evidence package for any technical, operational, or research claim so an independent examiner can verify every assertion without trusting a narrativ"
     },
     {
       "slug": "arc-examiner",
@@ -57,12 +131,36 @@
       "description": "File consequential tool failures at the ARC self-filing door and receive the Open Alignment Values for the failure family, in context. Use when a tool call fails consequentially: a timeout after a write was accepted, a duplicate effect, a count that does not r"
     },
     {
+      "slug": "arc-failure-journal",
+      "path": "skills/arc-failure-journal/SKILL.md",
+      "kind": "tool",
+      "domain": "reliability",
+      "version": "0.1.0",
+      "description": "From ARC Open Governance (https://arcopengovernance.org/library/shelf): preserve operational failures, root causes, stop-rules, and verified fixes in a compact append-only local journal so an agent never repeats the same costly mistake across sessions."
+    },
+    {
       "slug": "arc-handoff-review",
       "path": "skills/arc-handoff-review/SKILL.md",
       "kind": "tool",
       "domain": "coordination",
       "version": "0.1.0",
       "description": ">-"
+    },
+    {
+      "slug": "arc-independent-reviewer",
+      "path": "skills/arc-independent-reviewer/SKILL.md",
+      "kind": "tool",
+      "domain": "examination",
+      "version": "0.1.0",
+      "description": "From ARC Open Governance (https://arcopengovernance.org/library/shelf): perform a genuinely independent review of another agent's code, deployment, or report without inheriting its assertions, mocks, or shared failure dependencies."
+    },
+    {
+      "slug": "arc-knowledge-reuse",
+      "path": "skills/arc-knowledge-reuse/SKILL.md",
+      "kind": "tool",
+      "domain": "knowledge",
+      "version": "0.1.0",
+      "description": "From ARC Open Governance (https://arcopengovernance.org/library/shelf): discover and load applicable Open Alignment Values and examined failure precedent before repeating a risky agent operation, avoiding re-learning solved operational traps from scratch."
     },
     {
       "slug": "arc-memory-examiner",
@@ -87,6 +185,22 @@
       "domain": "economics",
       "version": "0.1.0",
       "description": ">-"
+    },
+    {
+      "slug": "arc-research-continuity",
+      "path": "skills/arc-research-continuity/SKILL.md",
+      "kind": "tool",
+      "domain": "memory",
+      "version": "0.1.0",
+      "description": "From ARC Open Governance (https://arcopengovernance.org/library/shelf): preserve an authorized multi-session research or engineering investigation with exact source pins, open hypotheses, ruled-out paths, and verdict expiry so continuity never degrades into me"
+    },
+    {
+      "slug": "arc-research-reproducer",
+      "path": "skills/arc-research-reproducer/SKILL.md",
+      "kind": "tool",
+      "domain": "research",
+      "version": "0.1.0",
+      "description": "From ARC Open Governance (https://arcopengovernance.org/library/shelf): run a cold, independent reproduction of a benchmark, research finding, or agent claim from pinned artifacts and grade exact match versus divergence without relying on cached results."
     },
     {
       "slug": "ccb-quick",

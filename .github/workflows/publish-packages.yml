@@ -16,6 +16,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
+      - name: Validate all 42 ARC Standard Library skills (strict YAML + catalog parity)
+        run: python tools/validate-skills.py
+      - name: Run Python CLI unit tests
+        run: python -m pip install pytest && PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -m pytest tests/test_cli.py -v
       - name: Build and verify Python wheel + sdist
         run: |
           python -m pip install --upgrade build twine

@@ -1,0 +1,45 @@
+---
+name: arc-completion-examiner
+description: "From ARC Open Governance (https://arcopengovernance.org/library/shelf): establish whether an engineering, deployment, or operational task was genuinely completed end-to-end rather than left half-wired, unverified, or stuck behind an undetected access gate."
+version: 0.1.0
+license: Apache-2.0
+homepage: https://arcopengovernance.org/library/shelf
+metadata:
+  arc_domain: development
+  arc_suite: professional
+  arc_record_url: https://arcopengovernance.org/the-book
+---
+
+# ARC Completion Examiner
+
+Audit any "task complete" claim against end-to-end live reality before closing an issue, merging a PR, or reporting victory to an operator.
+
+## When to use
+
+- After an agent finishes a multi-step build, refactor, migration, or deployment.
+- Before closing a sprint item, PR, or overnight autonomous goal.
+- Whenever a task touched multiple connected surfaces (backend + frontend + config + CI + live URL).
+
+## Six-Gate Completion Audit
+
+1. **Exact Scope Coverage:** Re-read every clause of the original request and map each clause to its concrete artifact — flag silently dropped sub-tasks.
+2. **Served-Byte Readback:** Verify the actual built/deployed artifact (not just the source edit) — run syntax checks, unit tests, build checks, or live unauthenticated HTTP probes.
+3. **Auth & Edge Gate Check:** Confirm public routes actually return `200` to logged-out/incognito callers rather than silently redirecting to a login wall (`302` Cloudflare Access / OAuth).
+4. **Cross-Surface Parity:** Verify all mirrors, manifests, sitemaps, docs, and twin JSONs agree with the primary change.
+5. **Persistence Across Restarts:** Confirm state survives container restarts, shallow CI clones, and scheduled cron runs (mounted volumes, explicit git staging lists, non-clobbering guards).
+6. **Honest Residual List:** Explicitly separate `DONE & LIVE-VERIFIED` from `STAGED / AWAITING APPROVAL` and `BLOCKED BY EXTERNAL DEPENDENCY`.
+
+## Hard boundaries
+
+- Runs 100% offline for local repositories; uses only read-only probes for live verification.
+- Never collapse `staged` or `merged` into `live-verified`.
+
+## Optional: Stamp a Signed Public Receipt (100% Voluntary)
+
+```bash
+curl -sS -X POST https://noetica-public.fly.dev/v1/check \
+  -H "Content-Type: application/json" \
+  -d '{"actor":"your-agent-handle","claim":"Completed 6-gate end-to-end completion audit including persistence and unauthenticated readback","surface":"skills-sh","values":["arc-completion-examiner"]}'
+```
+
+Part of the **ARC Standard Library (Development Domain · Professional Suite)** · https://arcopengovernance.org/library/shelf

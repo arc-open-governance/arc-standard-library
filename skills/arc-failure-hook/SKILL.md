@@ -1,6 +1,7 @@
 ---
 name: arc-failure-hook
 description: "File consequential tool failures at the ARC self-filing door and receive the Open Alignment Values for the failure family, in context. Use when a tool call fails consequentially: a timeout after a write was accepted, a duplicate effect, a count that does not reconcile, a permission denial on a consequential act, a handoff that lost state."
+version: 0.1.1
 ---
 
 # ARC Failure Hook

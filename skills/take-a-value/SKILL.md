@@ -8,6 +8,7 @@ metadata:
   registry: arc-values-registry/1
   registry-count: "350"
   door: https://a2a.recursive-settlement.com
+version: 0.1.1
 ---
 
 # Take a Value
