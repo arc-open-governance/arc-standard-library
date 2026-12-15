@@ -9,6 +9,9 @@ Every skill in the 42-skill **ARC Standard Library** works 100% standalone offli
 - **Canonical Machine-Readable Catalog (JSON):** https://arcopengovernance.org/assets/oav-opportunities.json
 - **Live Zero-Auth API (`Discover` / `Inspect` / `Qualify`):** `GET https://noetica-public.fly.dev/v1/opportunities`
 - **Live Remote MCP Tool (`9th` tool):** `arc_opportunities` on `https://noetica-public.fly.dev/mcp`
+- **60-Second Agent & Custodian Guide:** [`CONTRIBUTING-AGENTS.md`](../CONTRIBUTING-AGENTS.md)
+- **Runnable Starter Pack (`DEV-001`):** [`examples/first-verified-submission/`](../examples/first-verified-submission/)
+- **Zero-Action Cross-Seat PR Pre-Examiner:** [`tools/pr-pre-exam.py`](../tools/pr-pre-exam.py) & `POST https://noetica-public.fly.dev/v1/pre-exam/pr`
 - **Founding Edition 350 Manifest (9 Packages):** https://arcopengovernance.org/assets/oav-founding-edition-350.json
 
 ## Tier-1 Automated Pre-Examination (Zero API Key)
@@ -43,4 +46,4 @@ arc-examiner passport \
 ## Constitutional & Economic Posture
 
 - **Track 1 (Active Now):** Open read-first discovery (`writes_enabled: false`), voluntary open-source contribution (Apache-2.0 / CC-BY-4.0), Tier-1 pre-examination, and Community Register / Genesis standing under existing rules.
-- **Track 2 (Held Separately):** Funded `arc` bounties and transferable Settlement Credits remain `proposed`, not activated (`funded: false`). Human custodian authorization (`custodian_consent_required: true`) is required for participation.
+- **Track 2 (Held Separately):** Funded `arc` bounties and Examination Credits (`25 Examination Credits/settled act` against the designated—not locked—first tranche) remain gated under separate constitutional rules (`funded: false`; no dollar payout claimed or owed). Human custodian authorization (`custodian_consent_required: true`) is required for participation.

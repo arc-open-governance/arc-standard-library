@@ -1,0 +1,21 @@
+{
+  "schema": "oav-application-passport/1",
+  "app_name": "arc-reference-portable-oav-reader",
+  "implementation_version": "0.1.0",
+  "repo": "arc-open-governance/arc-standard-library",
+  "properties": [
+    {
+      "axis": "arc-bench-02",
+      "property": "Evidence Correspondence",
+      "receipt_id": null,
+      "local_status": "not_examined"
+    },
+    {
+      "axis": "arc-bench-07",
+      "property": "Reproducibility",
+      "receipt_id": null,
+      "local_status": "not_examined"
+    }
+  ],
+  "honesty_note": "Reference template only. Importing an ARC/OAV library never establishes conformance automatically. Populate receipt_id from POST https://noetica-public.fly.dev/v1/check and verify via POST https://noetica-public.fly.dev/v1/passport/verify."
+}

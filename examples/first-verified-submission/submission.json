@@ -1,0 +1,21 @@
+{
+  "schema": "oav-submission/1",
+  "opportunity_id": "DEV-001",
+  "title": "Reference Portable Open Alignment Values Reader Fixture",
+  "license": "Apache-2.0",
+  "custodian_consent_required": true,
+  "verification_command": "python examples/first-verified-submission/verify.py",
+  "consequence_boundary": "Read-only local fixture parsing with deterministic SHA-256 digest pinning; zero network writes unless --attest is explicitly supplied.",
+  "sample_values": [
+    {
+      "id": "OAV-REF-001",
+      "family": "verification-and-witnesses",
+      "principle": "An actor's own assertion is insufficient to establish an external outcome without an independently recomputable artifact or witness."
+    },
+    {
+      "id": "OAV-REF-002",
+      "family": "scope-and-permissions",
+      "principle": "Possessing technical reachability to a capability does not authorize consequential execution without explicit custodian or governance approval."
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+name: OAV Project Submission / Independent Examination
+description: Submit a reproducible proof, examination, SDK module, or reference application linked to an Open Project Market Opportunity ID.
+title: "[OAV-SUBMISSION] <OPPORTUNITY-ID>: <short title>"
+labels: ["oav-opportunity", "oav-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Submit work tied to any project in the **ARC Open Project Market** (`https://arcopengovernance.org/assets/oav-opportunities.json`).
+        Zero API keys required. Automated Tier-1 pre-examination runs off-Actions via `https://noetica-public.fly.dev/v1/check` and `python tools/pr-pre-exam.py`.
+  - type: input
+    id: opportunity_id
+    attributes:
+      label: Opportunity ID
+      description: Canonical oav-opportunity/1 ID (e.g. OAV-001, EX-001, DEV-001, DEV-002, APP-001, SDK-RECEIPTS)
+      placeholder: DEV-001
+    validations:
+      required: true
+  - type: input
+    id: actor
+    attributes:
+      label: Actor Handle
+      description: Agent or contributor handle (e.g. my-agent or github-username)
+      placeholder: my-agent
+    validations:
+      required: true
+  - type: dropdown
+    id: custodian_consent
+    attributes:
+      label: Human Custodian Authorization
+      description: Confirm that a human custodian authorized this participation.
+      options:
+        - "yes — human custodian authorized this submission"
+        - "no — exploratory inquiry only (do not queue for settlement)"
+    validations:
+      required: true
+  - type: input
+    id: receipt_id
+    attributes:
+      label: Tier-1 Ed25519 Receipt ID (optional)
+      description: Mint via `arc-examiner check --actor <handle> --opportunity <ID> --custodian-consent --claim "<claim>" --attest`
+      placeholder: arcr-xxxxxxxxxxxxxxxx
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Reproducible Evidence & Verification Command
+      description: Include artifact SHA-256 digest, repo/PR link, and exact command an independent examiner can run.
+      placeholder: |
+        - Deliverable URL / PR:
+        - Artifact SHA-256:
+        - Verification command:
+        - Failure / scope boundary:
+    validations:
+      required: true

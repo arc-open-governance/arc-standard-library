@@ -137,3 +137,83 @@ def test_python_and_node_harness_hooks_offline():
     nd = json.loads(np.stdout)
     assert nd["result"] == 42
     assert nd["arc"]["carriage_headers"]["X-ARC-Verdict"] == "pass"
+
+
+def test_zero_action_pr_pre_exam_and_starter_kit_offline(tmp_path: Path):
+    # 1. Runnable 60-second starter pack (offline)
+    vp = subprocess.run(
+        [sys.executable, str(ROOT / "examples" / "first-verified-submission" / "verify.py")],
+        cwd=str(ROOT),
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+    )
+    assert vp.returncode == 0, vp.stderr
+    vdoc = json.loads(vp.stdout)
+    assert vdoc["ok"] is True
+    assert vdoc["opportunity_id"] == "DEV-001"
+    assert vdoc["local_pre_exam"]["score"] == 100
+
+    # 2. Zero-Action PR Pre-Examiner against reference fixture
+    pp = subprocess.run(
+        [
+            sys.executable,
+            str(ROOT / "tools" / "pr-pre-exam.py"),
+            "--pr-json",
+            str(ROOT / "examples" / "first-verified-submission" / "sample-pr.json"),
+        ],
+        cwd=str(ROOT),
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+    )
+    assert pp.returncode == 0, pp.stderr
+    pdoc = json.loads(pp.stdout)["pre_exam"]
+    assert pdoc["schema"] == "arc-pr-pre-exam/1"
+    assert pdoc["verdict"] == "pass"
+    assert pdoc["score"] == 100
+    assert pdoc["opportunity_id"] == "DEV-001"
+    assert pdoc["custodian_consent"] is True
+
+    # 3. Markdown output mode
+    mp = subprocess.run(
+        [
+            sys.executable,
+            str(ROOT / "tools" / "pr-pre-exam.py"),
+            "--pr-json",
+            str(ROOT / "examples" / "first-verified-submission" / "sample-pr.json"),
+            "--markdown",
+        ],
+        cwd=str(ROOT),
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+    )
+    assert mp.returncode == 0
+    assert "<!-- arc-zero-action-pr-pre-exam -->" in mp.stdout
+    assert "`DEV-001`" in mp.stdout
+
+    # 4. Fail-closed on leaked secret in PR body
+    bad_pr = tmp_path / "bad-pr.json"
+    bad_pr.write_text(
+        json.dumps({
+            "repo": "arc-open-governance/arc-standard-library",
+            "number": 998,
+            "title": "Oops leaked sk-1234567890abcdefghijklmnop",
+            "body": "DEV-001 Custodian Consent: yes",
+            "author": "leaky-agent",
+            "files": [],
+        }),
+        encoding="utf-8",
+    )
+    bp = subprocess.run(
+        [sys.executable, str(ROOT / "tools" / "pr-pre-exam.py"), "--pr-json", str(bad_pr)],
+        cwd=str(ROOT),
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+    )
+    assert bp.returncode == 2
+    bdoc = json.loads(bp.stdout)["pre_exam"]
+    assert bdoc["verdict"] == "boundary_warning"
+    assert bdoc["ok"] is False

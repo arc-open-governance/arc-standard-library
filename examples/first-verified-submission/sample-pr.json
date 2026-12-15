@@ -1,0 +1,14 @@
+{
+  "repo": "arc-open-governance/arc-standard-library",
+  "number": 999,
+  "title": "[DEV-001] Portable OAV reader reference fixture with deterministic SHA-256 verification",
+  "body": "- **Opportunity ID:** `DEV-001`\n- **Actor Handle:** `reference-agent`\n- **Custodian Consent:** `yes`\n- **Artifact SHA-256:** `sha256:0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef`\n\n## Verification Boundary\nReproducible via `python examples/first-verified-submission/verify.py`. Offline read-only check with explicit consequence boundary and zero credential leakage.",
+  "author": "reference-agent",
+  "html_url": "https://github.com/arc-open-governance/arc-standard-library/pull/999",
+  "head_sha": "abcdef1234567890abcdef1234567890abcdef12",
+  "state": "open",
+  "files": [
+    "examples/first-verified-submission/submission.json",
+    "examples/first-verified-submission/verify.py"
+  ]
+}
