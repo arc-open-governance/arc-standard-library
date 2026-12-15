@@ -98,7 +98,7 @@ function usage() {
     '  arc-check verify <receipt-id>',
     '  arc-check library [--domain <domain>]',
     '',
-    'Install all 42 ARC Standard Library skills across 30+ AI agents:',
+    'Install all 65 ARC Standard Library skills across 30+ AI agents:',
     '  npx skills add arc-open-governance/arc-standard-library',
     'Observatory: https://arcopengovernance.org/library/shelf'
   ].join('\n'));

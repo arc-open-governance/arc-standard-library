@@ -271,7 +271,7 @@ MCP_TOOLS: list[dict[str, Any]] = [
     },
     {
         "name": "arc_standard_library",
-        "description": "Browse or search the 42-skill, 10-domain ARC Standard Library of consequential computation skills.",
+        "description": "Browse or search the 65-skill, 10-domain ARC Standard Library of consequential computation skills (Waves 1-5).",
         "inputSchema": {
             "type": "object",
             "properties": {

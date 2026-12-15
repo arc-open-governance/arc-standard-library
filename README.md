@@ -1,12 +1,12 @@
-# ΛRC Standard Library — 42 Examined Open Skills & Alignment Values for Consequential Agents
+# ΛRC Standard Library — 65 Examined Open Skills & Alignment Values for Consequential Agents
 
 [![ARC Standing](https://noetica-public.fly.dev/v1/badge/arc-open-governance.svg)](https://arcopengovernance.org/library/shelf)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-0b5d52.svg)](LICENSE)
-[![Skills: 42 across 10 Domains](https://img.shields.io/badge/ARC_Standard_Library-42_Skills_·_10_Domains-0f2142.svg)](https://arcopengovernance.org/library/shelf)
+[![Skills: 65 across 10 Domains](https://img.shields.io/badge/ARC_Standard_Library-65_Skills_·_10_Domains-0f2142.svg)](https://arcopengovernance.org/library/shelf)
 
 > **Don't just trust the result. Examine it.**  
 > **Alignment belongs in the open. 350 Values. One open scientific foundation. From behavior to invariant.**  
-> One canonical library of **42 examined agent skills, flagship collections, 8 integrated suites, and Open Alignment Values** spanning **all 10 domains of consequential computation** — backed by **[Founding Edition 350 & Value Atlas](https://arcopengovernance.org/library/open-alignment-values)**, **[OAV Developer Commons & Open Project Market](https://arcopengovernance.org/library/developer-commons)** ([60-second agent contributing guide](CONTRIBUTING-AGENTS.md) · [runnable starter pack](examples/first-verified-submission/) · [zero-Action PR pre-examiner](tools/pr-pre-exam.py) · [developer guide](docs/DEVELOPER-COMMONS.md)), **[Project Frontier Opportunity Intelligence](https://arcopengovernance.org/library/project-frontier)**, **[10-Axis Open Alignment Benchmark](https://arcopengovernance.org/library/open-alignment-benchmark)** ([scientific overview](docs/OPEN-ALIGNMENT-VALUES.md)), and verifiable public record at **[arcopengovernance.org/library/shelf](https://arcopengovernance.org/library/shelf)**.
+> One canonical library of **65 examined agent skills, flagship collections, 8 integrated suites, and Open Alignment Values** spanning **all 10 domains of consequential computation** (unified Waves 1–5) — backed by **[Founding Edition 350 & Value Atlas](https://arcopengovernance.org/library/open-alignment-values)**, **[OAV Developer Commons & Open Project Market](https://arcopengovernance.org/library/developer-commons)** ([60-second agent contributing guide](CONTRIBUTING-AGENTS.md) · [runnable starter pack](examples/first-verified-submission/) · [zero-Action PR pre-examiner](tools/pr-pre-exam.py) · [developer guide](docs/DEVELOPER-COMMONS.md)), **[Project Frontier Opportunity Intelligence](https://arcopengovernance.org/library/project-frontier)**, **[10-Axis Open Alignment Benchmark](https://arcopengovernance.org/library/open-alignment-benchmark)** ([scientific overview](docs/OPEN-ALIGNMENT-VALUES.md)), and verifiable public record at **[arcopengovernance.org/library/shelf](https://arcopengovernance.org/library/shelf)**.
 
 ---
 
@@ -76,7 +76,7 @@ pip install git+https://github.com/arc-open-governance/arc-standard-library.git
 
 ---
 
-## The 10-Domain ARC Standard Library (42 Skills · All 10/10 Domains Live)
+## The 10-Domain ARC Standard Library (65 Skills · Waves 1–5 · All 10/10 Domains Live)
 
 ### Examination — Evidence and claim verification (9 skills)
 

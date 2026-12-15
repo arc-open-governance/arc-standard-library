@@ -75,7 +75,7 @@ def test_stdio_mcp_introspection_and_catalog():
     assert lines[0]["result"]["serverInfo"]["name"] == "arc-examiner"
     assert len(lines[1]["result"]["tools"]) == 6
     lib_payload = json.loads(lines[2]["result"]["content"][0]["text"])
-    assert lib_payload["total_matching"] == 42
+    assert lib_payload["total_matching"] == 65
 
 
 def test_offline_passport_generation_never_self_asserts_verified(tmp_path: Path):

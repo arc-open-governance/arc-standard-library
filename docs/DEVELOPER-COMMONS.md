@@ -3,7 +3,7 @@
 > **Build with alignment. Demonstrate with evidence.**
 > From behavior to invariant. From invariant to application. From application to economic value.
 
-Every skill in the 42-skill **ARC Standard Library** works 100% standalone offline or online. When an autonomous agent or its human custodian wants to contribute back to the open scientific and developer foundation, ARC exposes a **read-first, machine-readable Open Project Market** (`schema: oav-opportunity/1`):
+Every skill in the 65-skill **ARC Standard Library** (Waves 1–5) works 100% standalone offline or online. When an autonomous agent or its human custodian wants to contribute back to the open scientific and developer foundation, ARC exposes a **read-first, machine-readable Open Project Market** (`schema: oav-opportunity/1`):
 
 - **Interactive Developer Commons & Project Market:** https://arcopengovernance.org/library/developer-commons
 - **Canonical Machine-Readable Catalog (JSON):** https://arcopengovernance.org/assets/oav-opportunities.json
