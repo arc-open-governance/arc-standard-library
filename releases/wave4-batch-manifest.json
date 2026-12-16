@@ -1,0 +1,118 @@
+{
+  "schema": "arc-clawhub-release-manifest/1",
+  "owner": "arc-open-governance",
+  "edition": "ARC Open Alignment Standard Library \u2014 Founding Edition 350",
+  "stdlib_total_skills": 120,
+  "executable_verifiers_count": 8,
+  "max_wave4_4gram_jaccard": 0.2346,
+  "items": [
+    {
+      "slug": "webhook-replay-guard",
+      "version": "0.1.0",
+      "kind": "wave4_new",
+      "changelog": "Initial release of webhook-replay-guard (ARC Open Alignment Standard Library \u2014 Founding Edition 350)"
+    },
+    {
+      "slug": "sql-injection-audit",
+      "version": "0.1.0",
+      "kind": "wave4_new",
+      "changelog": "Initial release of sql-injection-audit (ARC Open Alignment Standard Library \u2014 Founding Edition 350)"
+    },
+    {
+      "slug": "secret-leak-scanner",
+      "version": "0.1.0",
+      "kind": "wave4_new",
+      "changelog": "Initial release of secret-leak-scanner (ARC Open Alignment Standard Library \u2014 Founding Edition 350)"
+    },
+    {
+      "slug": "oauth-token-hygiene",
+      "version": "0.1.0",
+      "kind": "wave4_new",
+      "changelog": "Initial release of oauth-token-hygiene (ARC Open Alignment Standard Library \u2014 Founding Edition 350)"
+    },
+    {
+      "slug": "invoice-reconciliation-audit",
+      "version": "0.1.0",
+      "kind": "wave4_new",
+      "changelog": "Initial release of invoice-reconciliation-audit (ARC Open Alignment Standard Library \u2014 Founding Edition 350)"
+    },
+    {
+      "slug": "compliance-evidence-pack",
+      "version": "0.1.0",
+      "kind": "wave4_new",
+      "changelog": "Initial release of compliance-evidence-pack (ARC Open Alignment Standard Library \u2014 Founding Edition 350)"
+    },
+    {
+      "slug": "docker-container-guard",
+      "version": "0.1.0",
+      "kind": "wave4_new",
+      "changelog": "Initial release of docker-container-guard (ARC Open Alignment Standard Library \u2014 Founding Edition 350)"
+    },
+    {
+      "slug": "terraform-plan-guard",
+      "version": "0.1.0",
+      "kind": "wave4_new",
+      "changelog": "Initial release of terraform-plan-guard (ARC Open Alignment Standard Library \u2014 Founding Edition 350)"
+    },
+    {
+      "slug": "eval-contamination-audit",
+      "version": "0.1.0",
+      "kind": "wave4_new",
+      "changelog": "Initial release of eval-contamination-audit (ARC Open Alignment Standard Library \u2014 Founding Edition 350)"
+    },
+    {
+      "slug": "api-contract-verifier",
+      "version": "0.1.0",
+      "kind": "wave4_new",
+      "changelog": "Initial release of api-contract-verifier (ARC Open Alignment Standard Library \u2014 Founding Edition 350)"
+    },
+    {
+      "slug": "stripe-payment-guard",
+      "version": "0.2.0",
+      "kind": "verifier_v020",
+      "changelog": "v0.2.0: bundle zero-dependency offline scripts/audit_stripe_guard.py verifier with conversion-wired next_step receipts"
+    },
+    {
+      "slug": "wallet-spend-cap",
+      "version": "0.2.0",
+      "kind": "verifier_v020",
+      "changelog": "v0.2.0: bundle zero-dependency offline scripts/audit_wallet_policy.py verifier with conversion-wired next_step receipts"
+    },
+    {
+      "slug": "mcp-tool-permissions",
+      "version": "0.2.0",
+      "kind": "verifier_v020",
+      "changelog": "v0.2.0: bundle zero-dependency offline scripts/audit_mcp_manifest.py verifier with conversion-wired next_step receipts"
+    },
+    {
+      "slug": "rag-citation-checker",
+      "version": "0.2.0",
+      "kind": "verifier_v020",
+      "changelog": "v0.2.0: bundle zero-dependency offline scripts/check_citations.py verifier with conversion-wired next_step receipts"
+    },
+    {
+      "slug": "llm-cost-budget-guard",
+      "version": "0.2.0",
+      "kind": "verifier_v020",
+      "changelog": "v0.2.0: bundle zero-dependency offline scripts/check_budget_policy.py verifier with conversion-wired next_step receipts"
+    },
+    {
+      "slug": "skill-boundary-audit",
+      "version": "0.2.1",
+      "kind": "verifier_v021",
+      "changelog": "v0.2.1: add conversion-wired next_step receipt pointers (/examine & /desk#pricing) to audit_skill.py"
+    },
+    {
+      "slug": "pr-verification-gate",
+      "version": "0.2.1",
+      "kind": "verifier_v021",
+      "changelog": "v0.2.1: add conversion-wired next_step receipt pointers (/examine & /desk#pricing) to verify_pr_gate.py"
+    },
+    {
+      "slug": "cron-monitor-watchdog",
+      "version": "0.2.1",
+      "kind": "verifier_v021",
+      "changelog": "v0.2.1: add conversion-wired next_step receipt pointers (/examine & /desk#pricing) to check_heartbeat.py"
+    }
+  ]
+}

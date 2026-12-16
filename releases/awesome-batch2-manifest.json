@@ -1,0 +1,43 @@
+{
+  "schema": "arc-awesome-pr-batch/1",
+  "created_at_utc": "2026-12-16T10:25:00Z",
+  "fork_owner": "Syzygy-research",
+  "targets": [
+    {
+      "repo": "travisvn/awesome-claude-skills",
+      "stars": 16113,
+      "branch": "add-arc-standard-library",
+      "file": "README.md",
+      "anchor": "### Collections & Libraries\n",
+      "insert_mode": "after_anchor",
+      "entry": "\n- **[arc-open-governance/arc-standard-library](https://github.com/arc-open-governance/arc-standard-library)** - 120 portable verification, security, payment/wallet guard, and Open Alignment Value skills (Founding Edition 350) with 8 zero-dependency offline Python verifiers\n  - Install across 30+ harnesses: `npx skills add arc-open-governance/arc-standard-library`\n  - Free zero-auth Ed25519 receipt verification: [arcopengovernance.org/examine](https://arcopengovernance.org/examine)\n",
+      "commit_message": "docs: add arc-standard-library under Collections & Libraries",
+      "pr_title": "Add arc-standard-library under Collections & Libraries",
+      "pr_body": "Adds **[arc-open-governance/arc-standard-library](https://github.com/arc-open-governance/arc-standard-library)** under **Collections & Libraries**: 120 MIT-0 / Apache-2.0 portable agent skills covering all 350 case-derived Open Alignment Values plus 8 zero-dependency offline Python verifiers (`skill-boundary-audit`, `stripe-payment-guard`, `wallet-spend-cap`, `mcp-tool-permissions`, `pr-verification-gate`, `rag-citation-checker`, `cron-monitor-watchdog`, `llm-cost-budget-guard`). Installs cleanly via `npx skills add arc-open-governance/arc-standard-library`."
+    },
+    {
+      "repo": "BehiSecc/awesome-claude-skills",
+      "stars": 10559,
+      "branch": "add-arc-standard-library",
+      "file": "README.md",
+      "anchor": "## 🛠 Development & Code Tools\n",
+      "insert_mode": "after_anchor",
+      "entry": "- [arc-standard-library](https://github.com/arc-open-governance/arc-standard-library) - 120 portable security, PR verification, payment/wallet guard, and Open Alignment Value skills (Founding Edition 350) with 8 zero-dependency offline Python verifiers (`npx skills add arc-open-governance/arc-standard-library`).\n",
+      "commit_message": "docs: add arc-standard-library under Development & Code Tools",
+      "pr_title": "Add arc-standard-library under Development & Code Tools",
+      "pr_body": "Adds **[arc-standard-library](https://github.com/arc-open-governance/arc-standard-library)** under **Development & Code Tools**: 120 portable MIT-0 / Apache-2.0 skills covering 350 case-derived Open Alignment Values and 8 zero-dependency offline Python verifiers (`skill-boundary-audit`, `pr-verification-gate`, `stripe-payment-guard`, `wallet-spend-cap`, `mcp-tool-permissions`, `rag-citation-checker`, `cron-monitor-watchdog`, `llm-cost-budget-guard`)."
+    },
+    {
+      "repo": "yzfly/Awesome-MCP-ZH",
+      "stars": 7920,
+      "branch": "add-arc-mcp-and-standard-library",
+      "file": "README.md",
+      "anchor": "| [executeautomation/playwright-mcp-server](https://github.com/executeautomation/mcp-playwright)",
+      "insert_mode": "after_line",
+      "entry": "| [arc-open-governance/arc-standard-library](https://github.com/arc-open-governance/arc-standard-library) | ARC Open Governance 9-tool Remote MCP (`https://noetica-public.fly.dev/mcp`) + 120 portable verification skills & 8 offline Python verifiers (350 Open Alignment Values, Ed25519 receipts). | 开源协议 (MIT-0 / Apache-2.0), 零认证 Remote MCP & Python 🐍. |",
+      "commit_message": "docs: add ARC Open Governance Remote MCP and Standard Library",
+      "pr_title": "Add ARC Open Governance Remote MCP & Standard Library",
+      "pr_body": "Adds **ARC Open Governance** ([`arc-open-governance/arc-standard-library`](https://github.com/arc-open-governance/arc-standard-library)): live zero-auth 9-tool Remote MCP server (`https://noetica-public.fly.dev/mcp`), 120 portable verification/security skills covering 350 Open Alignment Values, and 8 zero-dependency offline Python verifiers."
+    }
+  ]
+}

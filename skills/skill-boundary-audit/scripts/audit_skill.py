@@ -88,6 +88,12 @@ def audit_target(target: Path) -> dict:
         "findings_count": len(findings),
         "findings": findings,
         "verdict": verdict,
+        "next_step": {
+            "free_signed_receipt_api": "https://noetica-public.fly.dev/v1/check",
+            "verify_certificate_url": "https://arcopengovernance.org/examine",
+            "check_packs_and_48h_exam": "https://arcopengovernance.org/desk#pricing",
+            "note": "Offline check is not a human-grade examination; payment never buys a favorable verdict.",
+        },
         "checked_at_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
     }
 

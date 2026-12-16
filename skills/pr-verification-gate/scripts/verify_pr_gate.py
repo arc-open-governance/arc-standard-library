@@ -71,6 +71,12 @@ def run_gate(repo: Path, tests_json: Path | None) -> dict:
         "blockers": blockers,
         "lifecycle_stage": "dirty_working_tree" if dirty_files else "clean_committed",
         "verdict": verdict,
+        "next_step": {
+            "free_signed_receipt_api": "https://noetica-public.fly.dev/v1/check",
+            "verify_certificate_url": "https://arcopengovernance.org/examine",
+            "check_packs_and_48h_exam": "https://arcopengovernance.org/desk#pricing",
+            "note": "Offline check is not a human-grade examination; payment never buys a favorable verdict.",
+        },
         "checked_at_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
     }
 
