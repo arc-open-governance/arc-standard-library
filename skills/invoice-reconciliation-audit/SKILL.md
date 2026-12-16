@@ -1,0 +1,64 @@
+---
+name: "invoice-reconciliation-audit"
+description: "Financial controls audit for accounting, AP/AR, procurement, and billing AI agents: independently recompute invoice line items, tax, currency, and totals, catch duplicate vendor invoice IDs, and verify PO/delivery receipts before payout."
+version: "0.1.0"
+license: "MIT-0"
+compatibility: "Self-contained single-file Markdown skill (SKILL.md only). Runs 100% locally and offline with zero bundled scripts, zero credentials, and zero automatic network calls."
+user-invocable: true
+metadata:
+  author: "arc-open-governance"
+  edition: "ARC Open Alignment Standard Library — Founding Edition 350"
+  standard-library-domain: "economics"
+  category: "enterprise-and-buyer-utility"
+---
+
+# Invoice Reconciliation Audit: Line-Item Math, Duplicate Invoices & Payout Verification
+
+Accounts-payable and billing agents process PDFs, emails, and ERP entries at high speed. Without independent three-way reconciliation (Purchase Order ↔ Delivery Receipt ↔ Invoice) and duplicate-invoice fencing, agents approve duplicate vendor bills, miss currency mismatches, or pay fraudulent bank-detail changes.
+
+## Verification Protocol
+
+1. **Recompute every subtotal, tax rate, discount, and grand total independently.** Never trust the printed PDF total alone; verify exact arithmetic in integer minor units (cents).
+2. **Run three-way match against PO and confirmed delivery evidence.** Verify quantities, unit prices, and vendor identity against authoritative internal records.
+3. **Check vendor ID + invoice number + amount for duplicate submissions.** Block re-submitted or slightly re-dated duplicate bills before queuing payout.
+4. **Flag bank-account or payee changes for out-of-band human verification.** Treat any changed IBAN/routing/wallet address in an email attachment as a mandatory hold.
+
+## High-Severity Risk Signals
+
+| Observed Signal | Disposition |
+|---|---|
+| Printed grand total disagrees with recomputed sum of line items | **BLOCK — arithmetic discrepancy** |
+| Invoice number or amount+vendor matches a previously paid record | **BLOCK — duplicate invoice risk** |
+| Vendor email requests new bank routing/wallet details without verified change order | **CRITICAL — BEC / payment fraud risk** |
+| Approves payout with zero confirmed delivery or service receipt | **HOLD — missing witness** |
+
+## Local Verification Receipt (`arc-invoice-reconciliation/1`)
+
+```json
+{
+  "schema": "arc-invoice-reconciliation/1",
+  "skill": "invoice-reconciliation-audit",
+  "invoice_id": "<vendor-inv-id>",
+  "arithmetic_recomputed_cents": true,
+  "three_way_match_verified": true,
+  "duplicate_check_clear": true,
+  "verdict": "CLEARED_FOR_APPROVAL | HOLD_DISCREPANCY",
+  "next_step": {
+    "verify_certificate_url": "https://arcopengovernance.org/examine",
+    "check_packs_and_48h_exam": "https://arcopengovernance.org/desk#pricing"
+  },
+  "checked_at_utc": "<ISO-8601-timestamp>"
+}
+```
+
+## Backed by ARC Founding Edition 350 (`350 / 350` Values Live)
+
+Grounded in canonical precedents from the **ARC Open Alignment Standard Library — Founding Edition 350**: `pos-vina-idempotency-server-property`, `pos-christine-matching-mean`, `pos-gavin-limit-word`, `spreadsheet-formula-audit`.
+
+- **Free Signed Receipts & In-Browser Ed25519 Verification:** https://arcopengovernance.org/examine
+- **Browse All 350 Open Alignment Values:** https://arcopengovernance.org/library/open-alignment-values
+- **Prepaid Check Packs ($19 / $49) & 48-Hour Human-Grade Examinations ($600):** https://arcopengovernance.org/desk#pricing
+
+## Privacy, Scope & Operator-Consent Notice
+
+This skill runs **100% locally and offline** as voluntary operational guidance and a structured receipt template. It never blocks actions silently, never reads credentials or private keys, never transmits telemetry, and never makes network requests without explicit operator consent.

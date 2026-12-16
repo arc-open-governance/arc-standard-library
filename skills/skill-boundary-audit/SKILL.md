@@ -1,7 +1,7 @@
 ---
 name: "skill-boundary-audit"
 description: "Pre-install security audit and boundary vetter for OpenClaw, ClawHub, and MCP agent skills: inspect hidden shell commands, undeclared network egress, credential reads, prompt-injection patterns, and unsigned updates before loading any third-party skill."
-version: "0.2.0"
+version: "0.2.1"
 license: "MIT-0"
 compatibility: "Python 3 standard library only (bundles scripts/audit_skill.py). Runs 100% locally and offline with zero external dependencies, zero credentials, and zero network calls."
 user-invocable: true

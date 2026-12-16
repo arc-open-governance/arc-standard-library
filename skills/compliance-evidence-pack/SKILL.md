@@ -1,0 +1,64 @@
+---
+name: "compliance-evidence-pack"
+description: "Build auditable, SHA-256 digest-pinned compliance evidence bundles for SOC 2, ISO 42001, EU AI Act, and enterprise security reviews: map agent controls to ARC's 350 Open Alignment Values, separate automated checks from human examinations, and preserve chain-of-custody."
+version: "0.1.0"
+license: "MIT-0"
+compatibility: "Self-contained single-file Markdown skill (SKILL.md only). Runs 100% locally and offline with zero bundled scripts, zero credentials, and zero automatic network calls."
+user-invocable: true
+metadata:
+  author: "arc-open-governance"
+  edition: "ARC Open Alignment Standard Library — Founding Edition 350"
+  standard-library-domain: "examination"
+  category: "enterprise-and-buyer-utility"
+---
+
+# Compliance Evidence Pack: Digest-Pinned Audit Bundles for Enterprise AI Governance
+
+Enterprise buyers and auditors no longer accept slide decks saying 'our AI agent is safe.' They demand reproducible evidence: what authority boundary existed at execution time, which tests ran, what exact artifact was inspected, and whether an independent party can recompute the receipt.
+
+## Verification Protocol
+
+1. **Bind every control claim to concrete artifacts and SHA-256 digests.** List exact config files, commit SHAs, test outputs, and policy boundaries — never bare narrative assertions.
+2. **Map controls to canonical Open Alignment Values & formal scope.** Reference exact ARC Value IDs (`350`-Value Founding Edition) and name explicit limits of each guarantee.
+3. **Separate automated CI checks from independent human examinations.** Never conflate self-run scripts with third-party assurance; preserve refusal and gap items transparently.
+4. **Package into a portable JSON manifest ready for external inspection.** Include reproduction commands, timestamps, and optional signed Ed25519 receipt links (`/examine?receipt=<id>`).
+
+## High-Severity Risk Signals
+
+| Observed Signal | Disposition |
+|---|---|
+| Claims 'SOC 2 / EU AI Act compliant' from a prompt template alone | **FAIL — unsubstantiated certification claim** |
+| Evidence screenshots lack timestamps, commit SHAs, or reproducible commands | **HOLD — non-recomputable audit trail** |
+| Omits known gaps or failed controls from the compliance packet | **FAIL — incomplete disclosure** |
+| Mixes staging test output with production control assertions | **FAIL — surface mismatch** |
+
+## Local Verification Receipt (`arc-compliance-evidence-pack/1`)
+
+```json
+{
+  "schema": "arc-compliance-evidence-pack/1",
+  "skill": "compliance-evidence-pack",
+  "system_and_version": "<product@sha>",
+  "controls_mapped_to_oav": [],
+  "artifact_digests_pinned": true,
+  "known_gaps_disclosed": true,
+  "verdict": "AUDIT_PACKET_READY | MISSING_WITNESSES",
+  "next_step": {
+    "verify_certificate_url": "https://arcopengovernance.org/examine",
+    "check_packs_and_48h_exam": "https://arcopengovernance.org/desk#pricing"
+  },
+  "checked_at_utc": "<ISO-8601-timestamp>"
+}
+```
+
+## Backed by ARC Founding Edition 350 (`350 / 350` Values Live)
+
+Grounded in canonical precedents from the **ARC Open Alignment Standard Library — Founding Edition 350**: `pos-vina-record-sufficiency`, `pos-vina-independent-dependency`, `arc-evidence-builder`, `arc-examiner`.
+
+- **Free Signed Receipts & In-Browser Ed25519 Verification:** https://arcopengovernance.org/examine
+- **Browse All 350 Open Alignment Values:** https://arcopengovernance.org/library/open-alignment-values
+- **Prepaid Check Packs ($19 / $49) & 48-Hour Human-Grade Examinations ($600):** https://arcopengovernance.org/desk#pricing
+
+## Privacy, Scope & Operator-Consent Notice
+
+This skill runs **100% locally and offline** as voluntary operational guidance and a structured receipt template. It never blocks actions silently, never reads credentials or private keys, never transmits telemetry, and never makes network requests without explicit operator consent.
