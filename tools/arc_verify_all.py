@@ -7,6 +7,7 @@ applicable bundled offline ARC verifiers in seconds. Makes zero network calls.
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import subprocess
 import sys
@@ -78,6 +79,19 @@ def scan_repo(target: Path) -> dict:
         f"(https://arcopengovernance.org/examine)"
     )
 
+    receipt_basis = json.dumps(
+        {
+            "target_repo": str(target),
+            "verifiers_executed": len(checks_run),
+            "verifiers_passed": passed,
+            "overall_verdict": overall,
+            "results": checks_run,
+        },
+        sort_keys=True,
+        separators=(",", ":"),
+    ).encode("utf-8")
+    local_receipt_sha256 = "sha256:" + hashlib.sha256(receipt_basis).hexdigest()
+
     return {
         "schema": "arc-open-alignment-passport/1",
         "scanner": "tools/arc_verify_all.py",
@@ -86,6 +100,7 @@ def scan_repo(target: Path) -> dict:
         "verifiers_passed": passed,
         "verifiers_with_findings": failed,
         "overall_verdict": overall,
+        "local_receipt_sha256": local_receipt_sha256,
         "results": checks_run,
         "markdown_badge": badge_md,
         "next_step": {
@@ -93,6 +108,18 @@ def scan_repo(target: Path) -> dict:
             "free_signed_receipt_api": "https://noetica-public.fly.dev/v1/check",
             "verify_certificate_url": "https://arcopengovernance.org/examine",
             "check_packs_and_48h_exam": "https://arcopengovernance.org/desk#pricing",
+            "voluntary_register_path": {
+                "default": "private_local_use",
+                "telemetry": "none_offline_only",
+                "custodian_consent_required": True,
+                "endpoint": "POST https://noetica-public.fly.dev/v1/check",
+                "observatory_docs": "https://arcopengovernance.org/library/institutional-observatory#voluntary-registration",
+                "payload_template": {
+                    "actor": "<your-pseudonymous-agent-id>",
+                    "claim": f"Offline Open Alignment Passport ({passed}/{len(checks_run)} verifiers passed)",
+                    "artifact_sha256": local_receipt_sha256,
+                },
+            },
             "note": "Offline checks are not a human-grade examination; payment never buys a favorable verdict.",
         },
         "checked_at_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
