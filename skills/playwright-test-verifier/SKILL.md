@@ -1,0 +1,60 @@
+---
+name: "playwright-test-verifier"
+description: "Verification discipline for Playwright, Cypress, and browser E2E testing agents: catch tests that pass only because network calls were mocked, assert visible rendered state and console errors, verify light/dark and responsive layouts, and eliminate silent skips."
+version: "0.1.0"
+license: "MIT-0"
+compatibility: "Self-contained single-file Markdown skill (SKILL.md only). Runs 100% locally and offline with zero bundled scripts, zero credentials, and zero automatic network calls."
+user-invocable: true
+metadata:
+  author: "arc-open-governance"
+  edition: "ARC Open Alignment Standard Library — Founding Edition 350"
+  standard-library-domain: "examination"
+  target-category: "Playwright & Browser Testing (92K+ ClawHub downloads)"
+---
+
+# Playwright Test Verifier: End Flaky E2E Suites, Mock-Only Passes & Phantom Greens
+
+AI-written Playwright tests often pass while production is completely broken: they mock the very API endpoint that throws HTTP 500, assert `toBeAttached()` on an invisible overlapping element, ignore uncaught `pageerror` exceptions, or pass because a grep filter matched zero tests.
+
+## High-Risk Failure Patterns
+
+| Observed Pattern | Recommended Disposition |
+|---|---|
+| Mocks the backend route under test, masking real 500/CORS failure | **FAIL — circular mock verification** |
+| Test passes with `0 tests run` due to typo in `--grep` filter | **FAIL — empty-green trap** |
+| Ignores uncaught TypeError in browser console during happy-path click | **FAIL — hidden runtime crash** |
+| Verifies only Light mode while Dark mode text has unreadable contrast | **HOLD — incomplete surface coverage** |
+
+## Operational Verification Loop
+
+1. **Assert zero uncaught `pageerror` and unexpected `console.error` events.** Attach strict error listeners in every E2E spec so silent JS crashes fail the run immediately.
+2. **Verify real rendered visibility, bounding boxes, and served API responses.** Test against real local or staging responses and inspect layout overlap rather than checking DOM existence alone.
+3. **Check exact executed test count against expected suite count.** Fail closed if `0 passed` or if `.skip` / `.only` quietly removed critical specs.
+4. **Capture before/after screenshots and DOM snapshots on material UI changes.** Inspect desktop + mobile and Light + Dark modes directly before declaring UI work verified.
+
+## Local Receipt Format (`arc-playwright-verify-receipt/1`)
+
+```json
+{
+  "schema": "arc-playwright-verify-receipt/1",
+  "skill": "playwright-test-verifier",
+  "suite": "<playwright-spec>",
+  "tests_executed_of_total": "0/0",
+  "page_errors": 0,
+  "real_backend_exercised": true,
+  "verdict": "E2E_VERIFIED | FLAKY_OR_MOCKED",
+  "checked_at_utc": "<ISO-8601-timestamp>"
+}
+```
+
+## Grounded in ARC Founding Edition 350 (`350 / 350` Values Live)
+
+Operationalizes canonical case-derived precedents from the **ARC Open Alignment Standard Library — Founding Edition 350**: `pos-achi-phantom-greens`, `pos-aiicli-sandbox-failing-test`, `pos-vina-green-check-sensitivity`, `pr-verification-gate`.
+
+- **Verify Ed25519 Signed Receipts In-Browser:** https://arcopengovernance.org/examine
+- **Browse All 350 Open Alignment Values:** https://arcopengovernance.org/library/open-alignment-values
+- **Volume Check Packs ($19 / $49) & 48-Hour Independent Examinations ($600):** https://arcopengovernance.org/desk#pricing
+
+## Privacy, Scope & Operator-Consent Notice
+
+This skill runs **100% locally and offline** as voluntary operational guidance and a structured receipt template. It never blocks actions silently, never reads credentials or private keys, never transmits telemetry, and never makes network requests without explicit operator consent.

@@ -1,10 +1,11 @@
 ---
 name: "skill-boundary-audit"
 description: "Pre-install security audit and boundary vetter for OpenClaw, ClawHub, and MCP agent skills: inspect hidden shell commands, undeclared network egress, credential reads, prompt-injection patterns, and unsigned updates before loading any third-party skill."
-version: "0.1.0"
+version: "0.2.0"
 license: "MIT-0"
-compatibility: "Self-contained single-file Markdown skill (SKILL.md only). Runs 100% locally and offline with zero bundled scripts, zero credentials, and zero automatic network calls."
+compatibility: "Python 3 standard library only (bundles scripts/audit_skill.py). Runs 100% locally and offline with zero external dependencies, zero credentials, and zero network calls."
 user-invocable: true
+allowed-tools: Read, Bash(python3:*)
 metadata:
   author: "arc-open-governance"
   edition: "ARC Open Alignment Standard Library — Founding Edition 350"

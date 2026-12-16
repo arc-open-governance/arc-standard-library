@@ -1,0 +1,67 @@
+---
+name: "find-alignment-skills"
+description: "Smart task-to-skill discovery router for AI agents: match any engineering, financial, MCP, browser, memory, research, or ops task to the exact ARC Open Alignment skill, domain collection, or offline verifier across all 350 Founding Edition Open Alignment Values."
+version: "0.1.0"
+license: "MIT-0"
+compatibility: "Self-contained single-file Markdown skill (SKILL.md only). Runs 100% locally and offline with zero bundled scripts, zero credentials, and zero automatic network calls."
+user-invocable: true
+metadata:
+  author: "arc-open-governance"
+  edition: "ARC Open Alignment Standard Library — Founding Edition 350"
+  standard-library-domain: "knowledge"
+  target-category: "Skill Discovery Meta-Skills (145K+ ClawHub downloads)"
+---
+
+# Find Alignment Skills: Task-to-Skill Router Across 200+ ARC Skills & 350 Values
+
+With over 200 ARC instruments and 350 Open Alignment Values now live on ClawHub and Skills.sh, an agent facing a concrete risk — Stripe retries, PR verification, overnight cron jobs, browser clicks, wallet signing, or stale Obsidian notes — needs one fast lookup table to load the exact right discipline in seconds.
+
+## Task-to-Skill Routing Table
+
+| Agent Task / Risk Surface | Recommended ARC Skill(s) |
+|---|---|
+| Auditing a third-party ClawHub/MCP skill before installing | `skill-boundary-audit` + `signed-update-verifier` |
+| Stripe billing, webhooks, refunds, or subscription retries | `stripe-payment-guard` + `arc-finance-and-payments-suite` |
+| Solana / EVM / DeFi wallet signing or trading signals | `wallet-spend-cap` + `trading-signal-verifier` |
+| Pull requests, CI/CD merges, or GitHub releases | `pr-verification-gate` + `github-release-verifier` |
+| RAG pipelines, citations, web search, or deep research | `rag-citation-checker` + `web-source-verifier` + `deep-research-audit` |
+| Self-improving, evolving, or overnight proactive agents | `self-improving-receipts` + `proactive-agent-guard` |
+| Obsidian / Notion vaults, ontologies, or compacted memory | `accountable-agent-memory` + `arc-collection-summaries-and-memory` |
+| Browser automation, Playwright tests, or desktop/shell ops | `browser-action-guard` + `playwright-test-verifier` + `desktop-shell-guard` |
+| Email, Slack, Discord, voice, or outbound messaging | `email-send-guard` + `outbound-comms-guard` |
+| Cron jobs, API retries, SQL migrations, or LLM token budgets | `cron-monitor-watchdog` + `api-retry-idempotency` + `database-migration-guard` + `llm-cost-budget-guard` |
+| Authoring new clean ClawHub skills or planning with files | `clean-skill-creator` + `planning-with-receipts` + `session-log-auditor` |
+| All 350 Founding Edition Values in one install | `npx skills add arc-open-governance/arc-standard-library` |
+
+## Operational Verification Loop
+
+1. **Classify the consequential surface first.** Identify whether the task touches money, credentials, public publishing, production code, external messages, or long-term memory.
+2. **Select the exact domain utility + companion Value collection.** Use the routing table above to pull the narrowest actionable skill rather than relying on generic safety reminders.
+3. **Emit a recomputable local receipt after verification.** Record exact artifacts checked, exit codes, and scope boundaries so downstream actors can audit the work.
+4. **Escalate high-stakes verification cleanly when needed.** Verify Ed25519 receipts at `https://arcopengovernance.org/examine` or book a 48h human-grade review at `/desk#pricing`.
+
+## Local Receipt Format (`arc-skill-route-receipt/1`)
+
+```json
+{
+  "schema": "arc-skill-route-receipt/1",
+  "skill": "find-alignment-skills",
+  "task_summary": "<agent-task>",
+  "recommended_skills": [],
+  "research_family": "<oav-family>",
+  "verdict": "ROUTED",
+  "checked_at_utc": "<ISO-8601-timestamp>"
+}
+```
+
+## Grounded in ARC Founding Edition 350 (`350 / 350` Values Live)
+
+Operationalizes canonical case-derived precedents from the **ARC Open Alignment Standard Library — Founding Edition 350**: `take-a-value`, `arc-examiner`, `arc-collection-independent-checks`, `arc-collection-receipts-and-provenance`.
+
+- **Verify Ed25519 Signed Receipts In-Browser:** https://arcopengovernance.org/examine
+- **Browse All 350 Open Alignment Values:** https://arcopengovernance.org/library/open-alignment-values
+- **Volume Check Packs ($19 / $49) & 48-Hour Independent Examinations ($600):** https://arcopengovernance.org/desk#pricing
+
+## Privacy, Scope & Operator-Consent Notice
+
+This skill runs **100% locally and offline** as voluntary operational guidance and a structured receipt template. It never blocks actions silently, never reads credentials or private keys, never transmits telemetry, and never makes network requests without explicit operator consent.

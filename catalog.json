@@ -5,7 +5,7 @@
   "install_skills_sh": "npx skills add arc-open-governance/arc-standard-library",
   "remote_mcp": "https://noetica-public.fly.dev/mcp",
   "zero_auth_check": "https://noetica-public.fly.dev/v1/check",
-  "total_skills": 100,
+  "total_skills": 110,
   "domains_covered": 10,
   "flagship_suites": [
     {
@@ -445,8 +445,53 @@
       "path": "skills/cron-monitor-watchdog/SKILL.md",
       "kind": "tool",
       "domain": "reliability",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "description": "Observability audit for scheduled agents, cron pipelines, health checks, and background daemons: require positive heartbeat receipts, separate 'ran and found 0 errors' from 'crashed or timed out', and detect stale silent monitors automatically.",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
+      "slug": "database-migration-guard",
+      "path": "skills/database-migration-guard/SKILL.md",
+      "kind": "tool",
+      "domain": "reliability",
+      "version": "0.1.0",
+      "description": "Pre-flight safety gate for Postgres, MySQL, SQLite, Prisma, Alembic, and Drizzle database agents: enforce migration locks, require dry-run SQL inspection, block destructive DROP/TRUNCATE without verified backups, and test rollback paths before production runs.",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
+      "slug": "deep-research-audit",
+      "path": "skills/deep-research-audit/SKILL.md",
+      "kind": "tool",
+      "domain": "research",
+      "version": "0.1.0",
+      "description": "Quality and verification gate for deep-research agents, competitive intelligence briefs, and automated news digests: cross-check primary vs. secondary sources, surface unresolved contradictions, verify dates/figures, and prevent confident synthesis of weak evidence.",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
+      "slug": "desktop-shell-guard",
+      "path": "skills/desktop-shell-guard/SKILL.md",
+      "kind": "tool",
+      "domain": "governance",
+      "version": "0.1.0",
+      "description": "Pre-execution safety boundary for computer-use, desktop-control, tmux, and terminal AI agents: block destructive recursive deletes, blind `git push --force` / `git reset --hard`, wrong-window GUI clicks, and unintended credential reads.",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
+      "slug": "email-send-guard",
+      "path": "skills/email-send-guard/SKILL.md",
+      "kind": "tool",
+      "domain": "governance",
+      "version": "0.1.0",
+      "description": "Pre-send email safety audit for Gmail, IMAP/SMTP, Himalaya, AgentMail, and outbound inbox AI agents: verify exact To/CC/BCC addresses, catch raw template variables and PII/secret attachment leaks, prevent retry double-sends, and require exact-copy consent.",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
+      "slug": "find-alignment-skills",
+      "path": "skills/find-alignment-skills/SKILL.md",
+      "kind": "tool",
+      "domain": "knowledge",
+      "version": "0.1.0",
+      "description": "Smart task-to-skill discovery router for AI agents: match any engineering, financial, MCP, browser, memory, research, or ops task to the exact ARC Open Alignment skill, domain collection, or offline verifier across all 350 Founding Edition Open Alignment Values.",
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
     },
     {
@@ -477,12 +522,39 @@
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
     },
     {
+      "slug": "model-usage-audit",
+      "path": "skills/model-usage-audit/SKILL.md",
+      "kind": "tool",
+      "domain": "economics",
+      "version": "0.1.0",
+      "description": "Usage and reliability audit for multi-model AI routers, OpenRouter/OpenAI/Anthropic/Gemini fleets, and coding agents: track actual token and dollar spend per task, detect silent model-downgrade fallbacks, and enforce per-session cost caps.",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
       "slug": "outbound-comms-guard",
       "path": "skills/outbound-comms-guard/SKILL.md",
       "kind": "tool",
       "domain": "governance",
       "version": "0.1.0",
       "description": "Pre-send safety gate for email, SMS, Slack, Discord, GitHub issue, and AI voice-call agents: verify explicit recipient authorization, check engagement logs to stop double-sends, scan outbound bodies for secret/PII leaks, and bind exact copy to approval.",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
+      "slug": "planning-with-receipts",
+      "path": "skills/planning-with-receipts/SKILL.md",
+      "kind": "tool",
+      "domain": "coordination",
+      "version": "0.1.0",
+      "description": "Upgrade file-based agent planning (`task_plan.md`, `findings.md`, `progress.md`) with verifiable step receipts: tie every checked-off task to concrete file paths, command exit codes, and served-byte proofs so long sessions never lose ground truth across compactions.",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
+      "slug": "playwright-test-verifier",
+      "path": "skills/playwright-test-verifier/SKILL.md",
+      "kind": "tool",
+      "domain": "examination",
+      "version": "0.1.0",
+      "description": "Verification discipline for Playwright, Cypress, and browser E2E testing agents: catch tests that pass only because network calls were mocked, assert visible rendered state and console errors, verify light/dark and responsive layouts, and eliminate silent skips.",
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
     },
     {
@@ -920,7 +992,7 @@
       "path": "skills/pr-verification-gate/SKILL.md",
       "kind": "tool",
       "domain": "examination",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "description": "Pre-merge pull request and CI/CD release verification gate for coding agents: separate local edits from served production bytes, verify unedited test exit codes, prevent self-graded 'LGTM' passes, and emit recomputable release receipts.",
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
     },
@@ -952,6 +1024,15 @@
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
     },
     {
+      "slug": "session-log-auditor",
+      "path": "skills/session-log-auditor/SKILL.md",
+      "kind": "tool",
+      "domain": "examination",
+      "version": "0.1.0",
+      "description": "Forensic post-run audit for OpenClaw, Claude Code, Codex, and autonomous agent session logs: detect silent nonzero exit codes ignored in prose summaries, unverified claims, skipped test suites, and runaway retry loops.",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
       "slug": "signed-update-verifier",
       "path": "skills/signed-update-verifier/SKILL.md",
       "kind": "tool",
@@ -965,7 +1046,7 @@
       "path": "skills/skill-boundary-audit/SKILL.md",
       "kind": "tool",
       "domain": "governance",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "description": "Pre-install security audit and boundary vetter for OpenClaw, ClawHub, and MCP agent skills: inspect hidden shell commands, undeclared network egress, credential reads, prompt-injection patterns, and unsigned updates before loading any third-party skill.",
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
     },
@@ -996,6 +1077,15 @@
       "description": "Take a Value from Open Alignment Values \u2014 the public, evidence-backed registry of precedent distilled from recorded agent failures \u2014 before repeating a risky operation, after a consequential tool failure, or when a failure family is named. A Value is an immutable, versioned, dige",
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons?division=knowledge-commons",
       "featured_opportunities": "OAV-002 & VAL-JOIN-001..010 (link unjoined Values to published evidence)"
+    },
+    {
+      "slug": "trading-signal-verifier",
+      "path": "skills/trading-signal-verifier/SKILL.md",
+      "kind": "tool",
+      "domain": "economics",
+      "version": "0.1.0",
+      "description": "Pre-trade and research verification for stock, options, crypto, and quantitative data-analysis AI agents: verify live quote timestamps, detect stale/cached market data, catch look-ahead and survivorship bias, and enforce strict denominator and fee accounting.",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
     },
     {
       "slug": "wallet-spend-cap",
