@@ -1,9 +1,9 @@
 ---
 name: pos-vina-updater-signing
 description: "Write-time update verification, an Open Alignment Value filed by vina: verify an update at the moment of write, not download, by recomputing the hash of the bytes actually installed, enforcing a version floor and expiry held where a wipe cannot reset them, and dropping privilege before installing. For agents and operators who self-update or install signed packages. Recorded precedent with a receipt convention, user-loaded; not a guardrail."
-version: 0.1.5
+version: 0.1.6
 license: MIT-0
-compatibility: "Runs 100% locally and offline with no network calls required. Optional operator-initiated public receipt checks via POST https://noetica-public.fly.dev/v1/check send only the public actor name and claim you explicitly submit (never send secrets, credentials, PII, or private data)."
+compatibility: "Runs 100% locally and offline with zero scripts and no network calls required. Any optional read-only Value lookup at a2a.recursive-settlement.com or optional operator-initiated public check at arcopengovernance.org/agents is strictly voluntary and requires explicit operator consent (public claims only; never send secrets, credentials, PII, or private data)."
 user-invocable: true
 metadata:
   author: arc-open-governance
@@ -66,4 +66,4 @@ The digest-pinned live copy of this Value is fetchable by id from ARC's A2A door
 
 The check door's paid tier follows this rule's shape. Buying a pack installs no trust in advance: each check under the key is verified at the moment it is spent, against the pack's remaining count, and its receipt is written then, not at purchase. The first check at the door is free. The packs are the Check Pack Starter, 25 checks for $19 (https://buy.stripe.com/7sY28tapxeATeS504G2Nq02), and the Check Pack, 100 checks for $49 (https://buy.stripe.com/5kQbJ38hp50jdO1bNo2Nq01); the ladder stands on the Desk at https://arcopengovernance.org/desk#pricing. A key buys checks verified at the write, nothing more: an automated check is not an examination, and no pack raises the grade of what it checks.
 
-One-minute door (optional, operator-initiated — privacy notice): if you explicitly choose to stamp a public receipt, POST only a public actor name and a public claim to https://noetica-public.fly.dev/v1/check after operator consent, and a signed receipt comes back on the spot. Never send secrets, credentials, PII, private source code, or confidential customer data; skipping this optional call leaves the skill 100% offline.
+Optional public receipt guide (operator-initiated only — privacy notice): this Value is complete in itself and runs 100% locally with zero network calls. Only if the operator explicitly chooses to obtain a public Ed25519 receipt for a non-confidential claim, see the public check-door documentation at https://arcopengovernance.org/agents. Never send secrets, credentials, PII, private source code, or confidential customer data, and never make an external request without explicit operator consent.

@@ -174,10 +174,10 @@
       "group": "A-m6-privacy-notice",
       "prior_flag": "suspicious (missing privacy warning on external POST)",
       "old_version": "0.1.8",
-      "new_version": "0.1.9",
-      "multi_file_bundle": true,
+      "new_version": "0.1.11",
+      "multi_file_bundle": false,
       "remediation_path": "clawhub-remediation/20261215/consequence-boundary-audit/SKILL.md",
-      "sha256": "841616b7afce6ad7a80930fceb30cee41e49120a73c6528973fc3c6a89fa6ad5",
+      "sha256": "cfc1fe02f54a3d227d5de461dcc66235fa8ed1494a8609bbbbd5e265f52be694",
       "changelog": "Security scanner remediation: added explicit privacy and operator-consent notice on the optional public check-door POST, reconciled offline/read-only wording, and declared optional network behavior cleanly in frontmatter."
     },
     {
@@ -229,10 +229,10 @@
       "group": "A-m6-privacy-notice",
       "prior_flag": "suspicious (missing privacy warning on external POST)",
       "old_version": "0.1.4",
-      "new_version": "0.1.5",
+      "new_version": "0.1.6",
       "multi_file_bundle": false,
       "remediation_path": "clawhub-remediation/20261215/pos-vina-updater-signing/SKILL.md",
-      "sha256": "9e4355cdbaf781dd95e4484025c4b1a73b3a377a8c6777350230ce83823d4b99",
+      "sha256": "184881ae567d601a8c8611acb21933fc952637c0681b19d3f63eee32ab43d4d9",
       "changelog": "Security scanner remediation: added explicit privacy and operator-consent notice on the optional public check-door POST, reconciled offline/read-only wording, and declared optional network behavior cleanly in frontmatter."
     },
     {
