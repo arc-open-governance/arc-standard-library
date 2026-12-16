@@ -59,6 +59,7 @@ def audit_doc(doc_path: Path, sources_json: Path | None = None) -> dict:
         "findings": findings,
         "verdict": verdict,
         "next_step": {
+            "recommended_companion_skills": ["web-source-verifier", "deep-research-audit", "memory-integrity-check"],
             "free_signed_receipt_api": "https://noetica-public.fly.dev/v1/check",
             "verify_certificate_url": "https://arcopengovernance.org/examine",
             "check_packs_and_48h_exam": "https://arcopengovernance.org/desk#pricing",

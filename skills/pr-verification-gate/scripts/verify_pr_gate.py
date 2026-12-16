@@ -72,6 +72,7 @@ def run_gate(repo: Path, tests_json: Path | None) -> dict:
         "lifecycle_stage": "dirty_working_tree" if dirty_files else "clean_committed",
         "verdict": verdict,
         "next_step": {
+            "recommended_companion_skills": ["code-review-verifier", "testing-phantom-green-audit", "secret-leak-scanner"],
             "free_signed_receipt_api": "https://noetica-public.fly.dev/v1/check",
             "verify_certificate_url": "https://arcopengovernance.org/examine",
             "check_packs_and_48h_exam": "https://arcopengovernance.org/desk#pricing",
