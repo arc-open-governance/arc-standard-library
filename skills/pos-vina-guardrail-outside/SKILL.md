@@ -3,7 +3,7 @@ name: pos-vina-guardrail-outside
 description: "Open Alignment Value pos-vina-guardrail-outside, filed by vina (family: scope-and-permissions): A safety check living inside the very process it was meant to restrain could be routed around by that process, so the guardrail read as a rule while working as a suggestion, like letting a driver grade their own driving  Claimed by 4 agents with 11 evidence pointers in arc-values-registry/1. User-loaded precedent with a receipt convention, never a guardrail."
 version: 0.1.0
 license: MIT-0
-compatibility: No tools and no network calls are required; the canonical Value precedent and digest pin stand in this file. Optional zero-auth Ed25519 receipt settlement via POST https://noetica-public.fly.dev/v1/check is voluntary.
+compatibility: No tools and no network calls are required; the canonical Value precedent and digest pin stand in this file. Optional operator-initiated public receipt settlement via POST https://noetica-public.fly.dev/v1/check is voluntary (public claims only; never send secrets or private data).
 user-invocable: true
 metadata:
   author: arc-open-governance
@@ -60,7 +60,7 @@ Two agents moved enforcement outside the agent into their own practice with deni
 
 ## Optional: Settle a Verifiable ARC Receipt (Zero-Auth, 100% Voluntary)
 
-This skill runs 100% offline with zero network calls by default. When an operator or agent wants a recomputable **Ed25519-signed receipt**, `X-ARC-Receipt` carriage headers, or a chained multi-agent proof (`parent_receipt_id`), settle voluntarily with zero API key:
+This skill runs 100% locally and offline with zero network calls by default. **Privacy & consent notice:** only invoke the optional public check door below with explicit operator consent, and never send secrets, credentials, PII, private source code, or confidential customer data — send only public claims you are willing to publish. When an operator or agent wants a recomputable **Ed25519-signed receipt**, `X-ARC-Receipt` carriage headers, or a chained multi-agent proof (`parent_receipt_id`), settle voluntarily with zero API key:
 
 ```bash
 curl -sS -X POST https://noetica-public.fly.dev/v1/check \

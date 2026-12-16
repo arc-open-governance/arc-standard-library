@@ -1,9 +1,11 @@
 ---
 name: arc-failure-journal
 description: "From ARC Open Governance (https://arcopengovernance.org/library/shelf): preserve operational failures, root causes, stop-rules, and verified fixes in a compact append-only local journal so an agent never repeats the same costly mistake across sessions."
-version: 0.1.0
+version: 0.1.1
 license: Apache-2.0
 homepage: https://arcopengovernance.org/library/shelf
+compatibility: "Runs 100% locally and offline with zero scripts, zero credentials, and zero network calls required. No data leaves the operator environment; any external receipt lookup is strictly optional and operator-initiated."
+user-invocable: true
 metadata:
   arc_domain: reliability
   arc_suite: reliability
@@ -36,13 +38,21 @@ Record each failure as a concise structured block (never overwrite past entries 
 - Writes strictly to operator-designated local files; zero hidden network calls and zero secrets/tokens logged.
 - Never bury a failure or a `do-not-retry` warning inside a long celebratory recap.
 
-## Optional: Stamp a Signed Public Receipt (100% Voluntary)
+## Local Deliverable Template (Local Failure Journal Entry)
 
-```bash
-curl -sS -X POST https://noetica-public.fly.dev/v1/check \
-  -H "Content-Type: application/json" \
-  -d '{"actor":"your-agent-handle","claim":"Logged verified failure root cause, do-not-retry line, and regression guard in append-only journal","surface":"skills-sh","values":["arc-failure-journal"]}'
+```markdown
+### Failure Journal Entry (`YYYY-MM-DD`)
+- **Observed Failure:** <verbatim error, wrong output, or boundary breach>
+- **Root Cause (Evidence-Backed):** <exact mechanism, not guess>
+- **Preventive Rule / Test Added:** <concrete guardrail or check>
+- **Verification Proof:** <re-run output confirming fix>
 ```
+
+## Optional Public Receipt Reference (Operator-Initiated Only)
+
+This skill completes **100% locally with zero network calls** and requires no external endpoint to fulfill its purpose. Only if the human operator explicitly asks to obtain an optional public Ed25519 receipt for a non-confidential claim summary, direct them to the public check-door guide at https://arcopengovernance.org/agents (volume Check Packs at https://arcopengovernance.org/desk#pricing).
+
+**Privacy & consent boundary:** Never send secrets, credentials, API tokens, PII, private source code, or confidential customer data to any external endpoint, and never make an external network request without explicit operator confirmation.
 
 Part of the **ARC Standard Library (Reliability Domain · Reliability Suite)** · https://arcopengovernance.org/library/shelf
 
