@@ -49,7 +49,8 @@ def audit_path(target: Path) -> dict:
             "findings": [{"severity": "MEDIUM", "code": "no_source_files_found", "detail": str(target)}],
             "verdict": "BLOCKED",
             "next_step": {
-                "free_signed_receipt_api": "https://noetica-public.fly.dev/v1/check",
+                "recommended_companion_skills": ["webhook-replay-guard", "secret-leak-scanner", "invoice-reconciliation-audit"],
+            "free_signed_receipt_api": "https://noetica-public.fly.dev/v1/check",
                 "verify_certificate_url": "https://arcopengovernance.org/examine",
                 "check_packs_and_48h_exam": "https://arcopengovernance.org/desk#pricing",
                 "note": "Offline check is not a human-grade examination; payment never buys a favorable verdict.",

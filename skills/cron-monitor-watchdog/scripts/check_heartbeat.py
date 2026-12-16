@@ -84,6 +84,7 @@ def main() -> int:
         "issues": issues,
         "verdict": verdict,
         "next_step": {
+            "recommended_companion_skills": ["session-log-auditor", "proactive-agent-guard", "api-retry-idempotency"],
             "free_signed_receipt_api": "https://noetica-public.fly.dev/v1/check",
             "verify_certificate_url": "https://arcopengovernance.org/examine",
             "check_packs_and_48h_exam": "https://arcopengovernance.org/desk#pricing",

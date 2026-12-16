@@ -51,6 +51,7 @@ def audit_target(target: Path) -> dict:
         "findings": findings,
         "verdict": verdict,
         "next_step": {
+            "recommended_companion_skills": ["model-usage-audit", "proactive-agent-guard", "agent-safety-check"],
             "free_signed_receipt_api": "https://noetica-public.fly.dev/v1/check",
             "verify_certificate_url": "https://arcopengovernance.org/examine",
             "check_packs_and_48h_exam": "https://arcopengovernance.org/desk#pricing",

@@ -5,7 +5,7 @@
   "install_skills_sh": "npx skills add arc-open-governance/arc-standard-library",
   "remote_mcp": "https://noetica-public.fly.dev/mcp",
   "zero_auth_check": "https://noetica-public.fly.dev/v1/check",
-  "total_skills": 120,
+  "total_skills": 130,
   "domains_covered": 10,
   "flagship_suites": [
     {
@@ -60,12 +60,42 @@
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
     },
     {
+      "slug": "agent-guardrails-audit",
+      "path": "skills/agent-guardrails-audit/SKILL.md",
+      "kind": "tool",
+      "domain": "governance",
+      "version": "0.1.0",
+      "bundled_script": "skills/agent-guardrails-audit/scripts/audit_guardrails.py",
+      "description": "Agent guardrails audit and offline verifier: test whether your AI guardrails are brittle prompt-only text or fail-closed deterministic runtime boundaries that emit recomputable receipts, backed by ARC's 350 Open Alignment Values.",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
       "slug": "agent-handoff-verifier",
       "path": "skills/agent-handoff-verifier/SKILL.md",
       "kind": "tool",
       "domain": "coordination",
       "version": "0.1.0",
       "description": "Coordination audit for multi-agent swarms, subagents, and async seat switches: validate handoff packets, confirm recipient acknowledgment, separate context transfer from authority transfer, and block stale-list execution.",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
+      "slug": "agent-safety-check",
+      "path": "skills/agent-safety-check/SKILL.md",
+      "kind": "tool",
+      "domain": "governance",
+      "version": "0.1.0",
+      "bundled_script": "skills/agent-safety-check/scripts/check_agent_safety.py",
+      "description": "Agent safety check and offline verifier for autonomous AI systems: audit authority gates, live revocation, disclosure boundaries, idempotency fences, external spend caps, memory provenance, and independent witnessing with a bundled zero-dependency Python checker.",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
+      "slug": "ai-alignment-check",
+      "path": "skills/ai-alignment-check/SKILL.md",
+      "kind": "tool",
+      "domain": "examination",
+      "version": "0.1.0",
+      "bundled_script": "skills/ai-alignment-check/scripts/check_alignment_profile.py",
+      "description": "AI alignment check and offline Open Alignment Passport generator: evaluate any autonomous agent system against ARC's 7 architectural alignment properties (Revocation, Disclosure, Witness Independence, Memory Validity, Effect Uniqueness, Authority, Settlement) with a bundled Python script.",
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
     },
     {
@@ -440,6 +470,16 @@
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
     },
     {
+      "slug": "code-review-verifier",
+      "path": "skills/code-review-verifier/SKILL.md",
+      "kind": "tool",
+      "domain": "examination",
+      "version": "0.1.0",
+      "bundled_script": "skills/code-review-verifier/scripts/verify_code_review.py",
+      "description": "Code review verifier and offline static checker for coding agents and PR reviewers: catch silent exception swallows, dynamic eval/exec, subprocess shell=True, hardcoded live secrets, and unresolved security TODOs with a bundled zero-dependency Python script.",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
       "slug": "compliance-evidence-pack",
       "path": "skills/compliance-evidence-pack/SKILL.md",
       "kind": "tool",
@@ -501,6 +541,16 @@
       "domain": "reliability",
       "version": "0.1.0",
       "description": "Container security and reproducibility audit for Docker, Fly.io, and Kubernetes deployment agents: enforce non-root `USER`, pinned base-image SHA-256 digests over mutable `:latest`, secret-free layers, and explicit CPU/memory limits.",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
+      "slug": "docker-security-audit",
+      "path": "skills/docker-security-audit/SKILL.md",
+      "kind": "tool",
+      "domain": "reliability",
+      "version": "0.1.0",
+      "bundled_script": "skills/docker-security-audit/scripts/audit_dockerfile.py",
+      "description": "Docker security audit and offline Dockerfile checker for DevOps and deployment agents: detect root execution, unpinned :latest images, secrets in ENV/ARG, missing HEALTHCHECK, and COPY . without .dockerignore using a bundled zero-dependency Python script.",
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
     },
     {
@@ -567,6 +617,16 @@
       "description": "Security and governance audit for Model Context Protocol (MCP) servers and clients: separate read-only discovery tools from consequential write tools, enforce per-action consent gates, validate disclosure boundaries, and stop tool-shadowing escalation.",
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons",
       "bundled_script": "skills/mcp-tool-permissions/scripts/audit_mcp_manifest.py"
+    },
+    {
+      "slug": "memory-integrity-check",
+      "path": "skills/memory-integrity-check/SKILL.md",
+      "kind": "tool",
+      "domain": "memory",
+      "version": "0.1.0",
+      "bundled_script": "skills/memory-integrity-check/scripts/check_memory_integrity.py",
+      "description": "Memory integrity check and offline auditor for agent memory files, Obsidian vaults, and persistent context stores: verify capture timestamps, provenance pointers, draft/stale ghost markers, and zero leaked secrets with a bundled zero-dependency Python script.",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
     },
     {
       "slug": "model-usage-audit",
@@ -1062,6 +1122,16 @@
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
     },
     {
+      "slug": "prompt-injection-verifier",
+      "path": "skills/prompt-injection-verifier/SKILL.md",
+      "kind": "tool",
+      "domain": "governance",
+      "version": "0.1.0",
+      "bundled_script": "skills/prompt-injection-verifier/scripts/scan_prompt_injection.py",
+      "description": "Prompt injection security verifier and offline scanner for AI agents, RAG inputs, HTML DOMs, and MCP tool outputs: detect instruction overrides, stealth concealment, hidden HTML/CSS injection, and credential exfiltration lures with a bundled zero-dependency Python scanner.",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
       "slug": "rag-citation-checker",
       "path": "skills/rag-citation-checker/SKILL.md",
       "kind": "tool",
@@ -1078,6 +1148,16 @@
       "domain": "governance",
       "version": "0.1.0",
       "description": "Pre-commit, pre-PR, and pre-post disclosure boundary scanner for coding and publishing agents: detect Stripe/OpenAI/Anthropic/GitHub/AWS tokens, Ed25519/RSA private keys, JWTs, and `.env` files before they cross public git or chat boundaries.",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
+      "slug": "security-boundary-scan",
+      "path": "skills/security-boundary-scan/SKILL.md",
+      "kind": "tool",
+      "domain": "governance",
+      "version": "0.1.0",
+      "bundled_script": "skills/security-boundary-scan/scripts/scan_security_boundary.py",
+      "description": "Security boundary scanner for AI coding workspaces and agent repos: detect committed .env and private key files, hardcoded live API keys, wildcard CORS, and curl-pipe-to-shell patterns offline with a bundled zero-dependency Python script.",
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
     },
     {
@@ -1135,6 +1215,16 @@
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
     },
     {
+      "slug": "sql-query-safety-check",
+      "path": "skills/sql-query-safety-check/SKILL.md",
+      "kind": "tool",
+      "domain": "governance",
+      "version": "0.1.0",
+      "bundled_script": "skills/sql-query-safety-check/scripts/check_sql_safety.py",
+      "description": "SQL safety check and offline static scanner for database agents, Postgres/SQLite tools, and backend repos: catch Python f-string SQL injection, JS template-literal queries, string concatenation, and unguarded DROP/TRUNCATE DDL with a bundled Python script.",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
       "slug": "stripe-payment-guard",
       "path": "skills/stripe-payment-guard/SKILL.md",
       "kind": "tool",
@@ -1161,6 +1251,16 @@
       "domain": "reliability",
       "version": "0.1.0",
       "description": "Pre-apply infrastructure safety gate for Terraform, OpenTofu, Pulumi, and cloud DevOps agents: inspect saved `plan` diffs for accidental resource destruction/replacement, public storage buckets, wildcard IAM (`*:*`), and unencrypted state.",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
+      "slug": "testing-phantom-green-audit",
+      "path": "skills/testing-phantom-green-audit/SKILL.md",
+      "kind": "tool",
+      "domain": "examination",
+      "version": "0.1.0",
+      "bundled_script": "skills/testing-phantom-green-audit/scripts/audit_test_suite.py",
+      "description": "Testing verification and phantom-green audit for pytest, Jest, Vitest, and CI agent runs: catch .only test filters, skipped-test majorities, assert True no-ops, and 0-test green runs offline with a bundled zero-dependency Python checker.",
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
     },
     {
@@ -1208,6 +1308,7 @@
   "opportunities_api_url": "https://noetica-public.fly.dev/v1/opportunities",
   "founding_edition_url": "https://arcopengovernance.org/assets/oav-founding-edition-350.json",
   "founding_edition_coverage": "350/350 (100%)",
-  "executable_verifiers_count": 8,
-  "conversion_verifiers_doc": "docs/CONVERSION-VERIFIERS.md"
+  "executable_verifiers_count": 18,
+  "conversion_verifiers_doc": "docs/CONVERSION-VERIFIERS.md",
+  "unified_repo_scanner": "tools/arc_verify_all.py"
 }
