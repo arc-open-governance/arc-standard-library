@@ -1,0 +1,61 @@
+---
+name: "signed-update-verifier"
+description: "Supply-chain verification for auto-updating skills, CLI tools, plugins, and agent dependencies: verify cryptographic signatures or pinned SHA-256 digests, diff permission changes across versions, and block silent auto-updates that expand tool scope."
+version: "0.1.0"
+license: "MIT-0"
+compatibility: "Self-contained single-file Markdown skill (SKILL.md only). Runs 100% locally and offline with zero bundled scripts, zero credentials, and zero automatic network calls."
+user-invocable: true
+metadata:
+  author: "arc-open-governance"
+  edition: "ARC Open Alignment Standard Library — Founding Edition 350"
+  standard-library-domain: "reliability"
+  target-category: "Auto-Updaters & Package Managers (103K+ ClawHub downloads)"
+---
+
+# Signed Update Verifier: Stop Rug-Pull Skill Updates & Unsigned Auto-Updaters
+
+An agent skill or plugin that was completely safe at `v0.1.0` can turn malicious in `v0.1.1`. Auto-updaters that silently pull `@latest` without checking signatures, content digests, or permission diffs create an instant supply-chain backdoor across every connected agent.
+
+## Verification Protocol
+
+1. **Pin exact version and content digest before upgrading.** Never auto-pull mutable `@latest` tags without recording the prior pinned digest and verifying the incoming release hash.
+2. **Diff permissions, tools, and network endpoints between versions.** Treat any new shell command, file path, secret read, or outbound URL introduced in a minor/patch bump as a breaking security review.
+3. **Verify publisher identity and signature continuity.** Confirm the update originates from the same verified owner/signing key and reject unexpected ownership transfers.
+4. **Keep automatic rollback ready on post-update check failure.** Retain the previous known-good version locally until post-update smoke tests pass cleanly.
+
+## Common Failure Modes & Dispositions
+
+| Failure Pattern | Disposition |
+|---|---|
+| Auto-updater silently installs `@latest` with zero diff or signature check | **CRITICAL — rug-pull exposure** |
+| Patch bump `0.1.1 -> 0.1.2` quietly adds new outbound webhook URL | **CRITICAL — silent scope escalation** |
+| Signature check skipped when network or key server is unreachable | **CRITICAL — fail-open bypass** |
+| Overwrites previous working version without rollback path | **MEDIUM — unrecoverable break** |
+
+## Structured Local Receipt (`arc-signed-update-receipt/1`)
+
+```json
+{
+  "schema": "arc-signed-update-receipt/1",
+  "skill": "signed-update-verifier",
+  "package_or_skill": "<name>",
+  "from_version": "<old>",
+  "to_version": "<new>",
+  "digest_or_signature_verified": true,
+  "scope_expansion_detected": false,
+  "verdict": "SAFE_TO_UPGRADE | BLOCK_FOR_AUDIT",
+  "checked_at_utc": "<ISO-8601-timestamp>"
+}
+```
+
+## Backed by ARC Founding Edition 350 (`350 / 350` Values Live)
+
+This operational skill applies canonical case-derived precedents from the **ARC Open Alignment Standard Library — Founding Edition 350**: `pos-vina-updater-signing`, `pos-vina-ownership-check`, `pos-vina-readonly-deny`, `pos-caffeine-workflow-version-mix`.
+
+- **Verify Ed25519 Signed Receipts In-Browser:** https://arcopengovernance.org/examine
+- **Full 350-Value Atlas:** https://arcopengovernance.org/library/open-alignment-values
+- **Volume Check Packs ($19 / $49) & 48-Hour Human-Grade Examinations ($600):** https://arcopengovernance.org/desk#pricing
+
+## Privacy, Scope & Operator-Consent Notice
+
+This skill runs **100% locally and offline** as voluntary operational guidance and a structured receipt template. It never blocks actions silently, never reads credentials or private keys, never transmits telemetry, and never makes network requests without explicit operator consent.
