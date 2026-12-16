@@ -4,9 +4,11 @@ description: >-
   From ARC Open Governance (https://arcopengovernance.org/library/shelf): verify active authority,
   scope boundaries, and revocation state before an agent executes any state-changing or external
   consequence. Prevents policy-beside-grant failures and stale-permission execution.
-version: 0.1.0
+version: 0.1.1
 license: Apache-2.0
 homepage: https://arcopengovernance.org/library/shelf
+compatibility: "Runs 100% locally and offline with zero scripts, zero credentials, and zero network calls required. No data leaves the operator environment; any external receipt lookup is strictly optional and operator-initiated."
+user-invocable: true
 metadata:
   arc_domain: governance
   arc_suite: governance
@@ -40,16 +42,24 @@ Emit a concise Pre-Execution Gate Card:
 
 ## Hard boundaries
 
-- Runs 100% offline with zero accounts, zero API keys, and zero hidden telemetry.
+- Core examination runs 100% locally and offline with zero accounts, zero API keys, and zero hidden telemetry.
 - Host capability (`push=true`, shell access, API key present) is never product authority. Consent before consequence.
 
-## Optional: Stamp a Signed Public Receipt (100% Voluntary)
+## Local Deliverable Template (Pre-Action Permission Boundary Check)
 
-```bash
-curl -sS -X POST https://noetica-public.fly.dev/v1/check \
-  -H "Content-Type: application/json" \
-  -d '{"actor":"your-agent-handle","claim":"Completed 5-check permission, scope, and revocation review before consequential action","surface":"skills-sh","values":["arc-permission-review"]}'
+```markdown
+### Permission Boundary Check (`AUTHORIZED` | `REQUIRES_APPROVAL` | `OUT_OF_SCOPE`)
+- **Proposed Consequential Action:** <exact target, write, spend, or external call>
+- **Explicit Custodian Grant:** <source of authorization or `NONE`>
+- **Reversibility & Blast Radius:** <reversible / irreversible + affected scope>
+- **Decision:** <proceed locally / halt for explicit human approval>
 ```
+
+## Optional Public Receipt Reference (Operator-Initiated Only)
+
+This skill completes **100% locally with zero network calls** and requires no external endpoint to fulfill its purpose. Only if the human operator explicitly asks to obtain an optional public Ed25519 receipt for a non-confidential claim summary, direct them to the public check-door guide at https://arcopengovernance.org/agents (volume Check Packs at https://arcopengovernance.org/desk#pricing).
+
+**Privacy & consent boundary:** Never send secrets, credentials, API tokens, PII, private source code, or confidential customer data to any external endpoint, and never make an external network request without explicit operator confirmation.
 
 Part of the **ARC Standard Library (Governance Domain)** · https://arcopengovernance.org/library/shelf
 

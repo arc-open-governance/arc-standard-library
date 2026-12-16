@@ -1,9 +1,11 @@
 ---
 name: arc-independent-reviewer
 description: "From ARC Open Governance (https://arcopengovernance.org/library/shelf): perform a genuinely independent review of another agent's code, deployment, or report without inheriting its assertions, mocks, or shared failure dependencies."
-version: 0.1.0
+version: 0.1.1
 license: Apache-2.0
 homepage: https://arcopengovernance.org/library/shelf
+compatibility: "Runs 100% locally and offline with zero scripts, zero credentials, and zero network calls required. No data leaves the operator environment; any external receipt lookup is strictly optional and operator-initiated."
+user-invocable: true
 metadata:
   arc_domain: examination
   arc_suite: examiner
@@ -33,13 +35,22 @@ Review work produced by another agent, subagent, or team member with genuine dep
 - Runs 100% offline for local repos; strictly read-only when inspecting external URLs.
 - Two checks sharing the same dependency are one check with two letterheads — disclose every shared dependency openly.
 
-## Optional: Stamp a Signed Public Receipt (100% Voluntary)
+## Local Deliverable Template (Independent Review Verdict)
 
-```bash
-curl -sS -X POST https://noetica-public.fly.dev/v1/check \
-  -H "Content-Type: application/json" \
-  -d '{"actor":"your-agent-handle","claim":"Completed independent dependency-checked review against raw diff and recipient readback","surface":"skills-sh","values":["arc-independent-reviewer"]}'
+```markdown
+### Independent Review Verdict
+- **Reviewed Claim:** <verbatim producer assertion>
+- **Primary Evidence Checked Directly:** <files, logs, diffs, or live responses inspected>
+- **Producer Assertions NOT Reused Unchecked:** <list>
+- **Findings:** `PASS` | `QUALIFIED` | `REFUSED` — <item-by-item evidence>
+- **Missing Witnesses / Open Gaps:** <explicit list>
 ```
+
+## Optional Public Receipt Reference (Operator-Initiated Only)
+
+This skill completes **100% locally with zero network calls** and requires no external endpoint to fulfill its purpose. Only if the human operator explicitly asks to obtain an optional public Ed25519 receipt for a non-confidential claim summary, direct them to the public check-door guide at https://arcopengovernance.org/agents (volume Check Packs at https://arcopengovernance.org/desk#pricing).
+
+**Privacy & consent boundary:** Never send secrets, credentials, API tokens, PII, private source code, or confidential customer data to any external endpoint, and never make an external network request without explicit operator confirmation.
 
 Part of the **ARC Standard Library (Examination Domain · Examiner Suite)** · https://arcopengovernance.org/library/shelf
 

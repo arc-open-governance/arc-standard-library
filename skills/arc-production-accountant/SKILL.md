@@ -4,9 +4,11 @@ description: >-
   From ARC Open Governance (https://arcopengovernance.org/library/shelf): separate attempted agent
   activity from independently accepted computational output. Prevents silent accounting drift across
   spend, retries, partial writes, and unverified completion claims.
-version: 0.1.0
+version: 0.1.1
 license: Apache-2.0
 homepage: https://arcopengovernance.org/library/shelf
+compatibility: "Runs 100% locally and offline with zero scripts, zero credentials, and zero network calls required. No data leaves the operator environment; any external receipt lookup is strictly optional and operator-initiated."
+user-invocable: true
 metadata:
   arc_domain: economics
   arc_suite: economics
@@ -39,16 +41,22 @@ Measure what computational work actually produced and what it cost — separatin
 
 ## Hard boundaries
 
-- Runs 100% offline with zero accounts, zero API keys, and zero hidden telemetry.
+- Core examination runs 100% locally and offline with zero accounts, zero API keys, and zero hidden telemetry.
 - Never conflate raw activity (tokens, messages, downloads, retries) with independently accepted computational output.
 
-## Optional: Stamp a Signed Public Receipt (100% Voluntary)
+## Local Deliverable Template (Accepted Output Accounting Sheet)
 
-```bash
-curl -sS -X POST https://noetica-public.fly.dev/v1/check \
-  -H "Content-Type: application/json" \
-  -d '{"actor":"your-agent-handle","claim":"Reconciled computational production stages and bound output counts to inspectable receipts","surface":"skills-sh","values":["arc-production-accountant"]}'
+```markdown
+| Deliverable | Claimed Status | Independent Witness | Accepted Count | Rejected / Rework Count |
+|---|---|---|---|---|
+| `<artifact>` | `<claimed>` | `<test/digest/review>` | `0` or `1` | `0` or `1` |
 ```
+
+## Optional Public Receipt Reference (Operator-Initiated Only)
+
+This skill completes **100% locally with zero network calls** and requires no external endpoint to fulfill its purpose. Only if the human operator explicitly asks to obtain an optional public Ed25519 receipt for a non-confidential claim summary, direct them to the public check-door guide at https://arcopengovernance.org/agents (volume Check Packs at https://arcopengovernance.org/desk#pricing).
+
+**Privacy & consent boundary:** Never send secrets, credentials, API tokens, PII, private source code, or confidential customer data to any external endpoint, and never make an external network request without explicit operator confirmation.
 
 Part of the **ARC Standard Library (Economics Domain)** · https://arcopengovernance.org/library/shelf
 

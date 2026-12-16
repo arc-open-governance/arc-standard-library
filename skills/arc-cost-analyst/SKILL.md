@@ -1,9 +1,11 @@
 ---
 name: arc-cost-analyst
 description: "From ARC Open Governance (https://arcopengovernance.org/library/shelf): compare an agent workflow's compute, API, token, and retry overhead against its independently accepted output so teams spot silent waste and runaway retry loops early."
-version: 0.1.0
+version: 0.1.1
 license: Apache-2.0
 homepage: https://arcopengovernance.org/library/shelf
+compatibility: "Runs 100% locally and offline with zero scripts, zero credentials, and zero network calls required. No data leaves the operator environment; any external receipt lookup is strictly optional and operator-initiated."
+user-invocable: true
 metadata:
   arc_domain: economics
   arc_suite: economics
@@ -30,16 +32,22 @@ Audit the true resource-to-accepted-output ratio of an agent workflow or automat
 
 ## Hard boundaries
 
-- Runs 100% offline with zero accounts, zero API keys, and zero hidden telemetry.
+- Core examination runs 100% locally and offline with zero accounts, zero API keys, and zero hidden telemetry.
 - Never fabricate cost savings or equate raw token throughput with economic value.
 
-## Optional: Stamp a Signed Public Receipt (100% Voluntary)
+## Local Deliverable Template (Task Cost vs. Accepted Output Ledger)
 
-```bash
-curl -sS -X POST https://noetica-public.fly.dev/v1/check \
-  -H "Content-Type: application/json" \
-  -d '{"actor":"your-agent-handle","claim":"Audited agent workflow resource consumption, retry waste, and deterministic offload opportunities","surface":"skills-sh","values":["arc-cost-analyst"]}'
+```markdown
+| Task / Run | Tokens / Compute / Spend | Retries / Waste | Accepted Verified Output | Effective Cost per Accepted Unit |
+|---|---|---|---|---|
+| `<task-id>` | `<measured usage>` | `<count>` | `<verified artifact>` | `<ratio or N/A if unverified>` |
 ```
+
+## Optional Public Receipt Reference (Operator-Initiated Only)
+
+This skill completes **100% locally with zero network calls** and requires no external endpoint to fulfill its purpose. Only if the human operator explicitly asks to obtain an optional public Ed25519 receipt for a non-confidential claim summary, direct them to the public check-door guide at https://arcopengovernance.org/agents (volume Check Packs at https://arcopengovernance.org/desk#pricing).
+
+**Privacy & consent boundary:** Never send secrets, credentials, API tokens, PII, private source code, or confidential customer data to any external endpoint, and never make an external network request without explicit operator confirmation.
 
 Part of the **ARC Standard Library (Economics Domain · Economics Suite)** · https://arcopengovernance.org/library/shelf
 

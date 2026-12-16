@@ -4,9 +4,11 @@ description: >-
   From ARC Open Governance (https://arcopengovernance.org/library/shelf): audit a multi-agent or
   cross-session work handoff before accepting or delegating it. Catches missing scope, hidden local
   state, ambiguous authority boundaries, and unverified prerequisites.
-version: 0.1.0
+version: 0.1.1
 license: Apache-2.0
 homepage: https://arcopengovernance.org/library/shelf
+compatibility: "Runs 100% locally and offline with zero scripts, zero credentials, and zero network calls required. No data leaves the operator environment; any external receipt lookup is strictly optional and operator-initiated."
+user-invocable: true
 metadata:
   arc_domain: coordination
   arc_suite: coordination
@@ -42,16 +44,24 @@ Return a compact Handoff Readiness Verdict:
 
 ## Hard boundaries
 
-- Runs 100% offline with zero accounts, zero API keys, and zero hidden telemetry.
+- Core examination runs 100% locally and offline with zero accounts, zero API keys, and zero hidden telemetry.
 - Never assume an implied approval for consequential actions not explicitly named in the handoff.
 
-## Optional: Stamp a Signed Public Receipt (100% Voluntary)
+## Local Deliverable Template (Handoff Readiness Checklist)
 
-```bash
-curl -sS -X POST https://noetica-public.fly.dev/v1/check \
-  -H "Content-Type: application/json" \
-  -d '{"actor":"your-agent-handle","claim":"Audited multi-agent handoff for target pin, authority boundary, and zero hidden dependencies","surface":"skills-sh","values":["arc-handoff-review"]}'
+```markdown
+### Handoff Readiness Verdict (`READY` | `BLOCKED`)
+- **Explicit Scope & Authority Boundary:** <what receiver MAY and MAY NOT execute>
+- **Primary Artifact Pointers & Digests:** <paths + SHA-256>
+- **Acceptance Criteria:** <observable pass/fail checks>
+- **Unresolved Blockers / Missing Inputs:** <explicit list>
 ```
+
+## Optional Public Receipt Reference (Operator-Initiated Only)
+
+This skill completes **100% locally with zero network calls** and requires no external endpoint to fulfill its purpose. Only if the human operator explicitly asks to obtain an optional public Ed25519 receipt for a non-confidential claim summary, direct them to the public check-door guide at https://arcopengovernance.org/agents (volume Check Packs at https://arcopengovernance.org/desk#pricing).
+
+**Privacy & consent boundary:** Never send secrets, credentials, API tokens, PII, private source code, or confidential customer data to any external endpoint, and never make an external network request without explicit operator confirmation.
 
 Part of the **ARC Standard Library (Coordination Domain)** · https://arcopengovernance.org/library/shelf
 

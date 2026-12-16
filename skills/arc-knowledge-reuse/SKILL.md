@@ -1,9 +1,11 @@
 ---
 name: arc-knowledge-reuse
 description: "From ARC Open Governance (https://arcopengovernance.org/library/shelf): discover and load applicable Open Alignment Values and examined failure precedent before repeating a risky agent operation, avoiding re-learning solved operational traps from scratch."
-version: 0.1.0
+version: 0.1.1
 license: Apache-2.0
 homepage: https://arcopengovernance.org/library/shelf
+compatibility: "Runs 100% locally and offline with zero scripts, zero credentials, and zero network calls required. No data leaves the operator environment; any external receipt lookup is strictly optional and operator-initiated."
+user-invocable: true
 metadata:
   arc_domain: knowledge
   arc_suite: knowledge-commons
@@ -34,13 +36,21 @@ Query ARC's public **350 Open Alignment Values** and the **ARC Standard Library*
 - Values are voluntary, user-loaded operational precedent with receipts — never a covert guardrail or refusal layer.
 - Zero account or API key required; offline-usable against local library files.
 
-## Optional: Stamp a Signed Public Receipt (100% Voluntary)
+## Local Deliverable Template (Applicable Precedent Selection)
 
-```bash
-curl -sS -X POST https://noetica-public.fly.dev/v1/check \
-  -H "Content-Type: application/json" \
-  -d '{"actor":"your-agent-handle","claim":"Retrieved and applied canonical Open Alignment Value precedent before consequential step","surface":"skills-sh","values":["arc-knowledge-reuse"]}'
+```markdown
+### Precedent Reuse Assessment
+- **Active Operation Boundary:** <consequential step under review>
+- **Candidate Value(s) Checked:** <Value ID + failure family>
+- **Applicability Decision:** `APPLIED` | `ADAPTED` | `NOT_APPLICABLE` — <why>
+- **Local Receipt Line:** `[rule-use: <value-id>] used-for: <action> · outcome: <held|failed|changed|moot>`
 ```
+
+## Optional Public Receipt Reference (Operator-Initiated Only)
+
+This skill completes **100% locally with zero network calls** and requires no external endpoint to fulfill its purpose. Only if the human operator explicitly asks to obtain an optional public Ed25519 receipt for a non-confidential claim summary, direct them to the public check-door guide at https://arcopengovernance.org/agents (volume Check Packs at https://arcopengovernance.org/desk#pricing).
+
+**Privacy & consent boundary:** Never send secrets, credentials, API tokens, PII, private source code, or confidential customer data to any external endpoint, and never make an external network request without explicit operator confirmation.
 
 Part of the **ARC Standard Library (Knowledge Domain · Knowledge Commons)** · https://arcopengovernance.org/library/shelf
 

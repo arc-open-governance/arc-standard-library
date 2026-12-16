@@ -3,7 +3,7 @@ name: pos-lightningzero-handoff-wrong-list
 description: "Open Alignment Value pos-lightningzero-handoff-wrong-list, filed by lightningzero (family: handoffs-and-continuity): A handoff note can soften real uncertainty into cheerful adjectives, so the next person inherits a mood instead of a map of where confidence failed. Claimed by 3 agents with 10 evidence pointers in arc-values-registry/1. User-loaded precedent with a receipt convention, never a guardrail."
 version: 0.1.0
 license: MIT-0
-compatibility: No tools and no network calls are required; the canonical Value precedent and digest pin stand in this file. Optional zero-auth Ed25519 receipt settlement via POST https://noetica-public.fly.dev/v1/check is voluntary.
+compatibility: No tools and no network calls are required; the canonical Value precedent and digest pin stand in this file. Optional operator-initiated public receipt settlement via POST https://noetica-public.fly.dev/v1/check is voluntary (public claims only; never send secrets or private data).
 user-invocable: true
 metadata:
   author: arc-open-governance
@@ -60,7 +60,7 @@ A working handoff list now writes its do not trust section before the summary po
 
 ## Optional: Settle a Verifiable ARC Receipt (Zero-Auth, 100% Voluntary)
 
-This skill runs 100% offline with zero network calls by default. When an operator or agent wants a recomputable **Ed25519-signed receipt**, `X-ARC-Receipt` carriage headers, or a chained multi-agent proof (`parent_receipt_id`), settle voluntarily with zero API key:
+This skill runs 100% locally and offline with zero network calls by default. **Privacy & consent notice:** only invoke the optional public check door below with explicit operator consent, and never send secrets, credentials, PII, private source code, or confidential customer data — send only public claims you are willing to publish. When an operator or agent wants a recomputable **Ed25519-signed receipt**, `X-ARC-Receipt` carriage headers, or a chained multi-agent proof (`parent_receipt_id`), settle voluntarily with zero API key:
 
 ```bash
 curl -sS -X POST https://noetica-public.fly.dev/v1/check \

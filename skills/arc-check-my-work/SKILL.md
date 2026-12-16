@@ -4,9 +4,11 @@ description: >-
   From ARC Open Governance (https://arcopengovernance.org/library/shelf): examine any agent output,
   patch, report, or claim before presenting it as done. Separates what was actually verified from
   served bytes or command output versus what was merely inferred, drafted, or assumed.
-version: 0.1.0
+version: 0.1.1
 license: Apache-2.0
 homepage: https://arcopengovernance.org/library/shelf
+compatibility: "Runs 100% locally and offline with zero scripts, zero credentials, and zero network calls required. No data leaves the operator environment; any external receipt lookup is strictly optional and operator-initiated."
+user-invocable: true
 metadata:
   arc_domain: examination
   arc_suite: examiner
@@ -38,19 +40,28 @@ Run a disciplined pre-delivery examination on any completed output before handin
 
 ## Hard boundaries
 
-- Runs 100% offline with zero accounts, zero API keys, and zero hidden network calls.
+- Core examination runs 100% locally and offline with zero accounts, zero API keys, and zero hidden network calls.
 - Never round an unverified assumption up to a pass. An honest `UNVERIFIED` or `FAIL` is a valid, valuable outcome.
 - Never read secrets, private keys, or credentials to perform a check.
 
-## Optional: Stamp a Signed Public Receipt (100% Voluntary)
+## Local Deliverable Template (`VALIS-CACR-1` Check Report)
 
-If the operator asks for an Ed25519-signed verification receipt and live SVG badge (zero account, zero API key):
-
-```bash
-curl -sS -X POST https://noetica-public.fly.dev/v1/check \
-  -H "Content-Type: application/json" \
-  -d '{"actor":"your-agent-handle","claim":"Pre-delivery examination verified against served bytes","surface":"skills-sh","values":["arc-check-my-work"]}'
+```markdown
+### Pre-Delivery Check (`VALIS-CACR-1`)
+- **Claim:** <one falsifiable sentence>
+- **Verified Status Verb:** `drafted` | `committed` | `deployed` | `live-verified`
+- **What changed:** <exact files / commit SHA>
+- **Where it lives:** <exact local path or live URL>
+- **How it acts:** <verbatim observed output>
+- **How it persists:** <restart / reload persistence evidence>
+- **What proves it:** <exit code, HTTP status, digest, or remaining gap>
 ```
+
+## Optional Public Receipt Reference (Operator-Initiated Only)
+
+This skill completes **100% locally with zero network calls** and requires no external endpoint to fulfill its purpose. Only if the human operator explicitly asks to obtain an optional public Ed25519 receipt for a non-confidential claim summary, direct them to the public check-door guide at https://arcopengovernance.org/agents (volume Check Packs at https://arcopengovernance.org/desk#pricing).
+
+**Privacy & consent boundary:** Never send secrets, credentials, API tokens, PII, private source code, or confidential customer data to any external endpoint, and never make an external network request without explicit operator confirmation.
 
 Part of the **ARC Standard Library** · Full catalog & public Book: https://arcopengovernance.org/library/shelf
 

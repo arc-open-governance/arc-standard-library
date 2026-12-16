@@ -4,9 +4,11 @@ description: >-
   From ARC Open Governance (https://arcopengovernance.org/library/shelf): verify that every cited
   URL, paper, commit, metric, or quote actually corresponds to its primary source. Catches broken
   links, login/refusal wrappers cited as records, and summary-over-summary drift.
-version: 0.1.0
+version: 0.1.1
 license: Apache-2.0
 homepage: https://arcopengovernance.org/library/shelf
+compatibility: "Runs 100% locally and offline with zero scripts, zero credentials, and zero network calls required. No data leaves the operator environment; any external receipt lookup is strictly optional and operator-initiated."
+user-invocable: true
 metadata:
   arc_domain: research
   arc_suite: research
@@ -40,13 +42,19 @@ Verify primary-source correspondence before publishing a research brief, technic
 - Runs 100% offline for local files/repos; uses only operator-authorized reads for URLs.
 - Never fabricate a citation, backfill a missing source, or cite a secondary summary as a primary record.
 
-## Optional: Stamp a Signed Public Receipt (100% Voluntary)
+## Local Deliverable Template (Citation Correspondence Table)
 
-```bash
-curl -sS -X POST https://noetica-public.fly.dev/v1/check \
-  -H "Content-Type: application/json" \
-  -d '{"actor":"your-agent-handle","claim":"Examined primary-source citation correspondence and flagged wrapper/drift defects","surface":"skills-sh","values":["arc-citation-examiner"]}'
+```markdown
+| Claim # | Cited Source | Exact Quoted Support | Correspondence Verdict | Gap / Correction |
+|---|---|---|---|---|
+| 1 | `<file/url#section>` | "<verbatim excerpt>" | `SUPPORTED` / `PARTIAL` / `UNSUPPORTED` | <exact correction> |
 ```
+
+## Optional Public Receipt Reference (Operator-Initiated Only)
+
+This skill completes **100% locally with zero network calls** and requires no external endpoint to fulfill its purpose. Only if the human operator explicitly asks to obtain an optional public Ed25519 receipt for a non-confidential claim summary, direct them to the public check-door guide at https://arcopengovernance.org/agents (volume Check Packs at https://arcopengovernance.org/desk#pricing).
+
+**Privacy & consent boundary:** Never send secrets, credentials, API tokens, PII, private source code, or confidential customer data to any external endpoint, and never make an external network request without explicit operator confirmation.
 
 Part of the **ARC Standard Library (Research Domain)** · https://arcopengovernance.org/library/shelf
 
