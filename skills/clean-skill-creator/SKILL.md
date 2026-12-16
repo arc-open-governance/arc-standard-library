@@ -1,5 +1,5 @@
 ---
-name: "verified-skill-creator"
+name: "clean-skill-creator"
 description: "Author OpenClaw, ClawHub, and Skills.sh agent skills that pass automated security scanners (CLEAN, zero suspicious flags) on the first publish: strict double-quoted YAML frontmatter, declared offline compatibility, local receipt templates, and zero hidden egress."
 version: "0.1.0"
 license: "MIT-0"
@@ -37,7 +37,7 @@ New skills frequently get flagged `suspicious` or hidden in moderation queues fo
 ```json
 {
   "schema": "arc-skill-authoring-check/1",
-  "skill": "verified-skill-creator",
+  "skill": "clean-skill-creator",
   "skill_slug": "<slug@version>",
   "yaml_strictly_valid": true,
   "zero_undeclared_egress": true,

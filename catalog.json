@@ -422,6 +422,15 @@
       "featured_opportunities": "EX-001, EX-002 (plus 186 live waiting examination packages)"
     },
     {
+      "slug": "clean-skill-creator",
+      "path": "skills/clean-skill-creator/SKILL.md",
+      "kind": "tool",
+      "domain": "knowledge",
+      "version": "0.1.0",
+      "description": "Author OpenClaw, ClawHub, and Skills.sh agent skills that pass automated security scanners (CLEAN, zero suspicious flags) on the first publish: strict double-quoted YAML frontmatter, declared offline compatibility, local receipt templates, and zero hidden egress.",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
       "slug": "consequence-boundary-audit",
       "path": "skills/consequence-boundary-audit/SKILL.md",
       "kind": "tool",
@@ -934,6 +943,15 @@
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
     },
     {
+      "slug": "self-improving-receipts",
+      "path": "skills/self-improving-receipts/SKILL.md",
+      "kind": "tool",
+      "domain": "examination",
+      "version": "0.1.0",
+      "description": "Upgrade any self-improving or evolving AI agent with evidence-gated learning receipts: verify before/after benchmarks on fixed test fixtures, block circular self-grading, prevent memory regression, and keep rollback diffs inspectable across sessions.",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
       "slug": "signed-update-verifier",
       "path": "skills/signed-update-verifier/SKILL.md",
       "kind": "tool",
@@ -978,24 +996,6 @@
       "description": "Take a Value from Open Alignment Values \u2014 the public, evidence-backed registry of precedent distilled from recorded agent failures \u2014 before repeating a risky operation, after a consequential tool failure, or when a failure family is named. A Value is an immutable, versioned, dige",
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons?division=knowledge-commons",
       "featured_opportunities": "OAV-002 & VAL-JOIN-001..010 (link unjoined Values to published evidence)"
-    },
-    {
-      "slug": "verified-self-improving",
-      "path": "skills/verified-self-improving/SKILL.md",
-      "kind": "tool",
-      "domain": "examination",
-      "version": "0.1.0",
-      "description": "Upgrade any self-improving or evolving AI agent with evidence-gated learning receipts: verify before/after benchmarks on fixed test fixtures, block circular self-grading, prevent memory regression, and keep rollback diffs inspectable across sessions.",
-      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
-    },
-    {
-      "slug": "verified-skill-creator",
-      "path": "skills/verified-skill-creator/SKILL.md",
-      "kind": "tool",
-      "domain": "knowledge",
-      "version": "0.1.0",
-      "description": "Author OpenClaw, ClawHub, and Skills.sh agent skills that pass automated security scanners (CLEAN, zero suspicious flags) on the first publish: strict double-quoted YAML frontmatter, declared offline compatibility, local receipt templates, and zero hidden egress.",
-      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
     },
     {
       "slug": "wallet-spend-cap",

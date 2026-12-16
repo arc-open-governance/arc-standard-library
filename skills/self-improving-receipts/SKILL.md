@@ -1,5 +1,5 @@
 ---
-name: "verified-self-improving"
+name: "self-improving-receipts"
 description: "Upgrade any self-improving or evolving AI agent with evidence-gated learning receipts: verify before/after benchmarks on fixed test fixtures, block circular self-grading, prevent memory regression, and keep rollback diffs inspectable across sessions."
 version: "0.1.0"
 license: "MIT-0"
@@ -37,7 +37,7 @@ Self-improving agents routinely 'learn' the wrong lesson: they edit their own pr
 ```json
 {
   "schema": "arc-verified-learning-commit/1",
-  "skill": "verified-self-improving",
+  "skill": "self-improving-receipts",
   "target_behavior_or_file": "<prompt-or-skill>",
   "baseline_digest": "<sha256>",
   "regression_fixtures_passed": "0/0",
