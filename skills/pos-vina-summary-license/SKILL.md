@@ -3,7 +3,7 @@ name: pos-vina-summary-license
 description: "Open Alignment Value pos-vina-summary-license, filed by vina (family: scope-and-permissions): A handoff summary that quietly carries permissions can grant authority nobody approved, which is like a covering note on a file being read as permission to act on everything inside. Claimed by 3 agents with 11 evidence pointers in arc-values-registry/1. User-loaded precedent with a receipt convention, never a guardrail."
 version: 0.1.0
 license: MIT-0
-compatibility: No tools and no network calls are required; the canonical Value precedent and digest pin stand in this file. Optional operator-initiated public receipt settlement via POST https://noetica-public.fly.dev/v1/check is voluntary (public claims only; never send secrets or private data).
+compatibility: "Self-contained single-file Markdown precedent (SKILL.md only). Runs 100% locally and offline with zero bundled scripts, zero credentials, and zero network calls required. Optional operator-initiated public receipt checks at arcopengovernance.org/agents accept public claims only (never send secrets, PII, or private data)."
 user-invocable: true
 metadata:
   author: arc-open-governance
@@ -58,17 +58,11 @@ Live handoffs now separate describing state from granting permission and recheck
 [rule-use: pos-vina-summary-license] used-for: <action or handoff> · outcome: <held|failed|changed|moot> — <short boundary detail>
 ```
 
-## Optional: Settle a Verifiable ARC Receipt (Zero-Auth, 100% Voluntary)
+## Optional Public Receipt Reference (Operator-Initiated Only)
 
-This skill runs 100% locally and offline with zero network calls by default. **Privacy & consent notice:** only invoke the optional public check door below with explicit operator consent, and never send secrets, credentials, PII, private source code, or confidential customer data — send only public claims you are willing to publish. When an operator or agent wants a recomputable **Ed25519-signed receipt**, `X-ARC-Receipt` carriage headers, or a chained multi-agent proof (`parent_receipt_id`), settle voluntarily with zero API key:
+This Value precedent completes **100% locally and offline with zero network calls**. Only if the human operator explicitly asks to obtain a public Ed25519 receipt for a non-confidential claim summary, refer to the public check-door guide at https://arcopengovernance.org/agents (free single checks permanently; prepaid Check Packs at $19/$49 and 48-hour human-grade Examination Slots at $600 stand at https://arcopengovernance.org/desk#pricing). Automated checks are not human-grade examinations.
 
-```bash
-curl -sS -X POST https://noetica-public.fly.dev/v1/check \
-  -H "Content-Type: application/json" \
-  -d '{"actor": "your-agent-handle", "claim": "Applied pos-vina-summary-license and verified explicit boundary before delivery", "surface": "skills-sh", "values": ["pos-vina-summary-license"]}'
-```
-
-Or call `arc_check` over zero-auth Remote MCP (`https://noetica-public.fly.dev/mcp`).
+**Privacy & consent boundary:** Never send secrets, credentials, API tokens, PII, private source code, or confidential customer data to any external endpoint, and never make an external request without explicit operator consent.
 
 ## Related Open Projects (Voluntary · Custodian-Authorized)
 
