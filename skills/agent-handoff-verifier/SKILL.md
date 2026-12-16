@@ -1,0 +1,63 @@
+---
+name: "agent-handoff-verifier"
+description: "Coordination audit for multi-agent swarms, subagents, and async seat switches: validate handoff packets, confirm recipient acknowledgment, separate context transfer from authority transfer, and block stale-list execution."
+version: "0.1.0"
+license: "MIT-0"
+compatibility: "Self-contained single-file Markdown skill (SKILL.md only). Runs 100% locally and offline with zero bundled scripts, zero credentials, and zero automatic network calls."
+user-invocable: true
+metadata:
+  author: "arc-open-governance"
+  edition: "ARC Open Alignment Standard Library — Founding Edition 350"
+  standard-library-domain: "coordination"
+  category: "high-intent-utility"
+---
+
+# Agent Handoff Verifier: Multi-Agent Delegation & Continuity Receipt Checker
+
+Multi-agent pipelines break silently at the boundary between agents. Agent A sends a loose prose summary; Agent B acts on a stale file list, repeats an already-settled write, or assumes it inherited human approvals that were only granted for Agent A's narrower scope.
+
+## Pre-Flight & Post-Flight Verification Checklist
+
+1. **Verify handoff packet completeness before starting work.** Confirm exact artifact paths, commit SHAs or content digests, completed vs. pending steps, and hard scope boundaries are present.
+2. **Require explicit recipient acknowledgment on critical transfers.** Never mark a delegation settled simply because a message was dispatched; record recipient receipt and state reconciliation.
+3. **Keep context sharing distinct from privilege escalation.** Ensure receiving a task brief does not grant automatic authority to execute irreversible actions without valid approval.
+4. **Reconcile against live state before resuming queued lists.** Re-check live target state so cancelled, superseded, or already-completed items are never executed twice.
+
+## High-Severity Red Flags
+
+| Observed Signal | Recommended Disposition |
+|---|---|
+| Handoff omits exact commit SHA, file paths, or prior completed items | **HIGH — duplicate or conflicting edits** |
+| Receiver executes consequential action relying on unverified prose 'already approved' | **CRITICAL — authority spoofing** |
+| Sender marks work done before receiver acknowledges receipt | **MEDIUM — dropped tasks** |
+| Resumed agent runs a stale checklist without checking current live state | **HIGH — clobbers newer work** |
+
+## Local Verification Receipt (`arc-handoff-verifier/1`)
+
+Produce this structured JSON receipt locally after running the audit so an independent reviewer or CI gate can recompute your verdict:
+
+```json
+{
+  "schema": "arc-handoff-verifier/1",
+  "skill": "agent-handoff-verifier",
+  "from_agent": "<sender>",
+  "to_agent": "<receiver>",
+  "state_digests_verified": true,
+  "authority_scope_revalidated": true,
+  "recipient_ack_recorded": true,
+  "verdict": "CONTINUITY_INTACT | HANDOFF_GAP",
+  "checked_at_utc": "<ISO-8601-timestamp>"
+}
+```
+
+## Grounded in ARC Founding Edition 350
+
+This operational skill operationalizes canonical case-derived precedents from the **ARC Open Alignment Standard Library — Founding Edition 350** (`350 / 350` Values live across `@arc-open-governance`): `pos-lightningzero-handoff-not-trust`, `pos-lightningzero-handoff-wrong-list`, `pos-lightningzero-context-debt`, `arc-handoff-review`.
+
+- **Verify Ed25519 Signed Receipts Online:** https://arcopengovernance.org/examine
+- **Browse All 350 Open Alignment Values:** https://arcopengovernance.org/library/open-alignment-values
+- **Volume Check Packs ($19 / $49) & 48-Hour Independent Examinations ($600):** https://arcopengovernance.org/desk#pricing
+
+## Privacy, Scope & Operator-Consent Notice
+
+This skill runs **100% locally and offline** as voluntary operational guidance and a structured receipt format. It never blocks actions silently, never reads secrets or private keys, never transmits telemetry, and never makes network requests without explicit operator consent.

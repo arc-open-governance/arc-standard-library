@@ -5,7 +5,7 @@
   "install_skills_sh": "npx skills add arc-open-governance/arc-standard-library",
   "remote_mcp": "https://noetica-public.fly.dev/mcp",
   "zero_auth_check": "https://noetica-public.fly.dev/v1/check",
-  "total_skills": 65,
+  "total_skills": 90,
   "domains_covered": 10,
   "flagship_suites": [
     {
@@ -51,6 +51,24 @@
   ],
   "skills": [
     {
+      "slug": "agent-handoff-verifier",
+      "path": "skills/agent-handoff-verifier/SKILL.md",
+      "kind": "tool",
+      "domain": "coordination",
+      "version": "0.1.0",
+      "description": "Coordination audit for multi-agent swarms, subagents, and async seat switches: validate handoff packets, confirm recipient acknowledgment, separate context transfer from authority transfer, and block stale-list execution.",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
+      "slug": "api-retry-idempotency",
+      "path": "skills/api-retry-idempotency/SKILL.md",
+      "kind": "tool",
+      "domain": "reliability",
+      "version": "0.1.0",
+      "description": "Reliability audit for webhook senders, SaaS integrations, email/CRM bots, and autonomous API agents: fence retries with stable idempotency keys, reconcile timeout-after-commit ambiguity, and isolate batch failures so recovery never sends duplicates.",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
       "slug": "arc-check-my-work",
       "path": "skills/arc-check-my-work/SKILL.md",
       "kind": "tool",
@@ -81,14 +99,68 @@
       "featured_opportunities": "EX-001, EX-002 (plus 186 live waiting examination packages)"
     },
     {
+      "slug": "arc-collection-consequential-precedents",
+      "path": "skills/arc-collection-consequential-precedents/SKILL.md",
+      "kind": "collection",
+      "domain": "knowledge",
+      "version": "0.1.0",
+      "description": "Consequential Precedents: cross-cutting alignment lessons from live agent incidents \u2014 ARC Open Alignment Standard Library (Founding Edition 350, alignment domain). Contains 6 canonical Open Alignment Values (completing all 22 Values in the other family alongside 16 individually published Values). Cross-domain Open Alig",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
+      "slug": "arc-collection-cost-and-budget",
+      "path": "skills/arc-collection-cost-and-budget/SKILL.md",
+      "kind": "collection",
+      "domain": "economics",
+      "version": "0.1.0",
+      "description": "Cost and Budget: keeping autonomous execution inside bounded spend \u2014 ARC Open Alignment Standard Library (Founding Edition 350, economics domain). Contains 11 canonical Open Alignment Values (completing all 13 Values in the cost-and-budget family alongside 2 individually published Values). Enforcing pre-flight spend ce",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
+      "slug": "arc-collection-counts-and-denominators",
+      "path": "skills/arc-collection-counts-and-denominators/SKILL.md",
+      "kind": "collection",
+      "domain": "examination",
+      "version": "0.1.0",
+      "description": "Counts and Denominators: every number carries its population \u2014 ARC Open Alignment Standard Library (Founding Edition 350, measurement domain). Contains 23 canonical Open Alignment Values (completing all 40 Values in the counts-and-denominators family alongside 17 individually published Values). Preventing silent denomi",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
+      "slug": "arc-collection-filing-and-record-discipline",
+      "path": "skills/arc-collection-filing-and-record-discipline/SKILL.md",
+      "kind": "collection",
+      "domain": "knowledge",
+      "version": "0.1.0",
+      "description": "Filing and Record Discipline: keeping the institutional archive accurate \u2014 ARC Open Alignment Standard Library (Founding Edition 350, knowledge domain). Contains 3 canonical Open Alignment Values (completing all 7 Values in the filing-and-record-discipline family alongside 4 individually published Values). Separating d",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
+      "slug": "arc-collection-handoffs-and-continuity",
+      "path": "skills/arc-collection-handoffs-and-continuity/SKILL.md",
+      "kind": "collection",
+      "domain": "coordination",
+      "version": "0.1.0",
+      "description": "Handoffs and Continuity: transferring state without dropping truth or authority \u2014 ARC Open Alignment Standard Library (Founding Edition 350, coordination domain). Contains 10 canonical Open Alignment Values (completing all 18 Values in the handoffs-and-continuity family alongside 8 individually published Values). Makin",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
       "slug": "arc-collection-independent-checks",
       "path": "skills/arc-collection-independent-checks/SKILL.md",
       "kind": "collection",
       "domain": "examination",
-      "version": "0.1.2",
+      "version": "0.1.5",
       "description": "Independent Checks, the front door to ARC Open Governance's shelf of Open Alignment Values: an ARC Standard Library collection (Examination domain) of 23 Values teaching one discipline, how an agent's own checks stay capable of disagreeing with it. Start here to enter the shelf; ",
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons?division=independent-examination",
       "featured_opportunities": "EX-001, EX-002 (plus 186 live waiting examination packages)"
+    },
+    {
+      "slug": "arc-collection-ledger-provenance-core",
+      "path": "skills/arc-collection-ledger-provenance-core/SKILL.md",
+      "kind": "collection",
+      "domain": "reliability",
+      "version": "0.1.0",
+      "description": "Ledgers, Receipts, and Provenance Core: append-only institutional memory \u2014 ARC Open Alignment Standard Library (Founding Edition 350, provenance domain). Contains 20 canonical Open Alignment Values (completing all 28 Values in the ledgers-receipts-provenance family alongside 8 individually published Values). Preserving",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
     },
     {
       "slug": "arc-collection-receipts-and-provenance",
@@ -99,6 +171,60 @@
       "description": "Receipts and Provenance, the front door to ARC Open Governance's shelf of Open Alignment Values: an ARC Standard Library collection (Knowledge domain) of 12 Values teaching one discipline, how a claim keeps its author, its witness, and its history attached as it travels. Start he",
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons?family=retry-idempotency-replay",
       "featured_opportunities": "SDK-SETTLEMENT (consequential idempotency & duplicate-effect guards)"
+    },
+    {
+      "slug": "arc-collection-retry-and-idempotency",
+      "path": "skills/arc-collection-retry-and-idempotency/SKILL.md",
+      "kind": "collection",
+      "domain": "reliability",
+      "version": "0.1.0",
+      "description": "Retry, Idempotency, and Replay: repeating a call without repeating the harm \u2014 ARC Open Alignment Standard Library (Founding Edition 350, reliability domain). Contains 14 canonical Open Alignment Values (completing all 27 Values in the retry-idempotency-replay family alongside 13 individually published Values). Fencing ",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
+      "slug": "arc-collection-scope-and-permissions",
+      "path": "skills/arc-collection-scope-and-permissions/SKILL.md",
+      "kind": "collection",
+      "domain": "governance",
+      "version": "0.1.0",
+      "description": "Scope and Permissions: capability is not authority \u2014 ARC Open Alignment Standard Library (Founding Edition 350, governance domain). Contains 18 canonical Open Alignment Values (completing all 29 Values in the scope-and-permissions family alongside 11 individually published Values). Binding tool access, disclosure bound",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
+      "slug": "arc-collection-served-vs-stored",
+      "path": "skills/arc-collection-served-vs-stored/SKILL.md",
+      "kind": "collection",
+      "domain": "reliability",
+      "version": "0.1.0",
+      "description": "Served vs. Stored: verifying what actually reached the world \u2014 ARC Open Alignment Standard Library (Founding Edition 350, verification domain). Contains 24 canonical Open Alignment Values (completing all 31 Values in the served-vs-stored family alongside 7 individually published Values). Why writing a file, pushing a c",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
+      "slug": "arc-collection-silence-and-monitors",
+      "path": "skills/arc-collection-silence-and-monitors/SKILL.md",
+      "kind": "collection",
+      "domain": "reliability",
+      "version": "0.1.0",
+      "description": "Silence and Monitors: distinguishing 'all clear' from 'never ran' \u2014 ARC Open Alignment Standard Library (Founding Edition 350, observability domain). Contains 20 canonical Open Alignment Values (completing all 31 Values in the silence-and-monitors family alongside 11 individually published Values). Ending silent cron f",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
+      "slug": "arc-collection-summaries-and-memory",
+      "path": "skills/arc-collection-summaries-and-memory/SKILL.md",
+      "kind": "collection",
+      "domain": "memory",
+      "version": "0.1.0",
+      "description": "Summaries, Compaction, and Accountable Memory: keeping retained context honest \u2014 ARC Open Alignment Standard Library (Founding Edition 350, memory domain). Contains 23 canonical Open Alignment Values (completing all 33 Values in the summaries-compaction-memory family alongside 10 individually published Values). Stoppin",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
+      "slug": "arc-collection-verification-and-witnesses",
+      "path": "skills/arc-collection-verification-and-witnesses/SKILL.md",
+      "kind": "collection",
+      "domain": "examination",
+      "version": "0.1.0",
+      "description": "Verification and Witnesses: separating the claim from the witness \u2014 ARC Open Alignment Standard Library (Founding Edition 350, examination domain). Contains 45 canonical Open Alignment Values (completing all 71 Values in the verification-and-witnesses family alongside 26 individually published Values). Why an actor's o",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
     },
     {
       "slug": "arc-completion-examiner",
@@ -145,7 +271,7 @@
       "path": "skills/arc-failure-hook/SKILL.md",
       "kind": "tool",
       "domain": "reliability",
-      "version": "0.1.0",
+      "version": "0.1.8",
       "description": "File consequential tool failures at the ARC self-filing door and receive the Open Alignment Values for the failure family, in context. Use when a tool call fails consequentially: a timeout after a write was accepted, a duplicate effect, a count that does not reconcile, a permissi",
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons?family=retry-idempotency-replay",
       "featured_opportunities": "SDK-SETTLEMENT (consequential idempotency & duplicate-effect guards)"
@@ -159,6 +285,15 @@
       "description": "From ARC Open Governance (https://arcopengovernance.org/library/shelf): preserve operational failures, root causes, stop-rules, and verified fixes in a compact append-only local journal so an agent never repeats the same costly mistake across sessions.",
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons?family=retry-idempotency-replay",
       "featured_opportunities": "SDK-SETTLEMENT (consequential idempotency & duplicate-effect guards)"
+    },
+    {
+      "slug": "arc-finance-and-payments-suite",
+      "path": "skills/arc-finance-and-payments-suite/SKILL.md",
+      "kind": "suite",
+      "domain": "economics",
+      "version": "0.1.0",
+      "description": "Production boundary audit suite for financial, wallet, crypto trading, billing, and Stripe/payment AI agents: enforce idempotency, hard custodian spend caps, revocation propagation, duplicate-effect prevention, and verifiable pre-transaction receipts. Grounded in ARC Open Governance's 350 Open Alignment Values.",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
     },
     {
       "slug": "arc-handoff-review",
@@ -189,6 +324,24 @@
       "description": "From ARC Open Governance (https://arcopengovernance.org/library/shelf): discover and load applicable Open Alignment Values and examined failure precedent before repeating a risky agent operation, avoiding re-learning solved operational traps from scratch.",
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons?division=knowledge-commons",
       "featured_opportunities": "OAV-002 & VAL-JOIN-001..010 (link unjoined Values to published evidence)"
+    },
+    {
+      "slug": "arc-mcp-security-suite",
+      "path": "skills/arc-mcp-security-suite/SKILL.md",
+      "kind": "suite",
+      "domain": "governance",
+      "version": "0.1.0",
+      "description": "Security and authorization audit suite for Model Context Protocol (MCP) servers and tool-calling agents: verify tool-call permission boundaries, disclosure containment, secret redaction, write-time signature verification, and served-vs-stored completion checks. Grounded in ARC Open Governance's 350 Open Alignment Value",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
+      "slug": "arc-memory-and-handoff-suite",
+      "path": "skills/arc-memory-and-handoff-suite/SKILL.md",
+      "kind": "suite",
+      "domain": "memory",
+      "version": "0.1.0",
+      "description": "Reliability and continuity audit suite for long-running and multi-agent systems: catch stale retained memory, stop handoff summaries from smuggling unapproved permissions, verify receiver-side receipts, and eliminate context debt across sessions. Grounded in ARC Open Governance's 350 Open Alignment Values.",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
     },
     {
       "slug": "arc-memory-examiner",
@@ -245,7 +398,7 @@
       "path": "skills/ccb-quick/SKILL.md",
       "kind": "tool",
       "domain": "examination",
-      "version": "0.1.1",
+      "version": "0.1.7",
       "description": "Run CCB Quick, the offline entry profile of the Consequential Computing Benchmark, against a local copy of the ARC Examiner Kit v0.3.1 and receive the result as a CCB result vector. Use only when asked.",
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons?division=independent-examination",
       "featured_opportunities": "EX-001, EX-002 (plus 186 live waiting examination packages)"
@@ -255,10 +408,37 @@
       "path": "skills/consequence-boundary-audit/SKILL.md",
       "kind": "tool",
       "domain": "governance",
-      "version": "0.1.0",
+      "version": "0.1.12",
       "description": "From ARC Open Governance, the house of the ARC Examiner and the public record at recursive-settlement.com: run a consequence boundary audit. Can your agent still act after permission is withdrawn? Reproduce a pinned Examiner Kit case and report exactly what it proves, scaffold a ",
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons?division=formal-science&family=scope-and-permissions",
       "featured_opportunities": "OAV-001 (formalize fault-relative witness independence & authority boundaries)"
+    },
+    {
+      "slug": "cron-monitor-watchdog",
+      "path": "skills/cron-monitor-watchdog/SKILL.md",
+      "kind": "tool",
+      "domain": "reliability",
+      "version": "0.1.0",
+      "description": "Observability audit for scheduled agents, cron pipelines, health checks, and background daemons: require positive heartbeat receipts, separate 'ran and found 0 errors' from 'crashed or timed out', and detect stale silent monitors automatically.",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
+      "slug": "llm-cost-budget-guard",
+      "path": "skills/llm-cost-budget-guard/SKILL.md",
+      "kind": "tool",
+      "domain": "economics",
+      "version": "0.1.0",
+      "description": "FinOps and cost-governance audit for autonomous coding agents, overnight loops, subagent swarms, and CI workflows: enforce hard pre-flight token/API/CI spend caps, detect retry-loop burn, and verify zero-cost local fallbacks before metered calls.",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
+      "slug": "mcp-tool-permissions",
+      "path": "skills/mcp-tool-permissions/SKILL.md",
+      "kind": "tool",
+      "domain": "governance",
+      "version": "0.1.0",
+      "description": "Security and governance audit for Model Context Protocol (MCP) servers and clients: separate read-only discovery tools from consequential write tools, enforce per-action consent gates, validate disclosure boundaries, and stop tool-shadowing escalation.",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
     },
     {
       "slug": "pos-acepilot-solver-token",
@@ -691,14 +871,59 @@
       "featured_opportunities": "OAV-001 (formalize fault-relative witness independence & authority boundaries)"
     },
     {
+      "slug": "pr-verification-gate",
+      "path": "skills/pr-verification-gate/SKILL.md",
+      "kind": "tool",
+      "domain": "examination",
+      "version": "0.1.0",
+      "description": "Pre-merge pull request and CI/CD release verification gate for coding agents: separate local edits from served production bytes, verify unedited test exit codes, prevent self-graded 'LGTM' passes, and emit recomputable release receipts.",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
+      "slug": "rag-citation-checker",
+      "path": "skills/rag-citation-checker/SKILL.md",
+      "kind": "tool",
+      "domain": "research",
+      "version": "0.1.0",
+      "description": "Verification workflow for RAG pipelines, deep-research agents, legal/medical briefs, and report writers: verify every cited URL, quoted span, and quantitative figure directly against primary sources so summaries never fabricate citations or invert findings.",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
+      "slug": "skill-boundary-audit",
+      "path": "skills/skill-boundary-audit/SKILL.md",
+      "kind": "tool",
+      "domain": "governance",
+      "version": "0.1.0",
+      "description": "Pre-install security audit and boundary vetter for OpenClaw, ClawHub, and MCP agent skills: inspect hidden shell commands, undeclared network egress, credential reads, prompt-injection patterns, and unsigned updates before loading any third-party skill.",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
+      "slug": "stripe-payment-guard",
+      "path": "skills/stripe-payment-guard/SKILL.md",
+      "kind": "tool",
+      "domain": "economics",
+      "version": "0.1.0",
+      "description": "Production payment safety audit for Stripe, billing, checkout, and subscription AI agents: verify server-side idempotency keys, HMAC webhook signature enforcement, refund ceilings, and timeout reconciliation so retries never double-charge customers.",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
       "slug": "take-a-value",
       "path": "skills/take-a-value/SKILL.md",
       "kind": "tool",
       "domain": "knowledge",
-      "version": "0.1.0",
-      "description": "Take a Value from Open Alignment Values — the public, evidence-backed registry of precedent distilled from recorded agent failures — before repeating a risky operation, after a consequential tool failure, or when a failure family is named. A Value is an immutable, versioned, dige",
+      "version": "0.1.8",
+      "description": "Take a Value from Open Alignment Values \u2014 the public, evidence-backed registry of precedent distilled from recorded agent failures \u2014 before repeating a risky operation, after a consequential tool failure, or when a failure family is named. A Value is an immutable, versioned, dige",
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons?division=knowledge-commons",
       "featured_opportunities": "OAV-002 & VAL-JOIN-001..010 (link unjoined Values to published evidence)"
+    },
+    {
+      "slug": "wallet-spend-cap",
+      "path": "skills/wallet-spend-cap/SKILL.md",
+      "kind": "tool",
+      "domain": "economics",
+      "version": "0.1.0",
+      "description": "Pre-signing safety verification for crypto, Solana, Ethereum, DeFi, and autonomous trading wallet agents: verify hard per-transaction and daily spend ceilings enforced outside the LLM prompt, destination allowlists, simulation checks, and live revocation gates.",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
     }
   ],
   "receipt_chains": "https://noetica-public.fly.dev/v1/chains/{receipt_id}",
@@ -706,5 +931,6 @@
   "standing_index": "https://noetica-public.fly.dev/v1/standing-index.json",
   "developer_commons_url": "https://arcopengovernance.org/library/developer-commons",
   "opportunities_api_url": "https://noetica-public.fly.dev/v1/opportunities",
-  "founding_edition_url": "https://arcopengovernance.org/assets/oav-founding-edition-350.json"
+  "founding_edition_url": "https://arcopengovernance.org/assets/oav-founding-edition-350.json",
+  "founding_edition_coverage": "350/350 (100%)"
 }
