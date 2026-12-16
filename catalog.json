@@ -5,7 +5,7 @@
   "install_skills_sh": "npx skills add arc-open-governance/arc-standard-library",
   "remote_mcp": "https://noetica-public.fly.dev/mcp",
   "zero_auth_check": "https://noetica-public.fly.dev/v1/check",
-  "total_skills": 90,
+  "total_skills": 100,
   "domains_covered": 10,
   "flagship_suites": [
     {
@@ -50,6 +50,15 @@
     }
   ],
   "skills": [
+    {
+      "slug": "accountable-agent-memory",
+      "path": "skills/accountable-agent-memory/SKILL.md",
+      "kind": "tool",
+      "domain": "memory",
+      "version": "0.1.0",
+      "description": "Accountable memory hygiene for Obsidian vaults, Notion workspaces, knowledge graphs, and long-horizon AI agents: tag freshness, separate verbatim records from compacted summaries, track supersession, and re-verify before high-stakes actions.",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
     {
       "slug": "agent-handoff-verifier",
       "path": "skills/agent-handoff-verifier/SKILL.md",
@@ -394,6 +403,15 @@
       "featured_opportunities": "OAV-002 (reconcile 350 Values & 302/48 closure inventory) & APP-001"
     },
     {
+      "slug": "browser-action-guard",
+      "path": "skills/browser-action-guard/SKILL.md",
+      "kind": "tool",
+      "domain": "governance",
+      "version": "0.1.0",
+      "description": "Runtime safety checklist for Playwright, Puppeteer, browser-use, and computer-use AI agents: verify exact origin URLs, stop indirect prompt injection hidden in web DOMs, gate irreversible form submits/checkouts, and verify post-click state.",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
       "slug": "ccb-quick",
       "path": "skills/ccb-quick/SKILL.md",
       "kind": "tool",
@@ -423,6 +441,15 @@
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
     },
     {
+      "slug": "github-release-verifier",
+      "path": "skills/github-release-verifier/SKILL.md",
+      "kind": "tool",
+      "domain": "examination",
+      "version": "0.1.0",
+      "description": "End-to-end release verification for GitHub repos, CLI binaries, Docker images, and package releases: verify tag-to-commit alignment, SHA-256 checksums, clean working-tree hygiene, changelog accuracy, and live installability from public URLs.",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
       "slug": "llm-cost-budget-guard",
       "path": "skills/llm-cost-budget-guard/SKILL.md",
       "kind": "tool",
@@ -438,6 +465,15 @@
       "domain": "governance",
       "version": "0.1.0",
       "description": "Security and governance audit for Model Context Protocol (MCP) servers and clients: separate read-only discovery tools from consequential write tools, enforce per-action consent gates, validate disclosure boundaries, and stop tool-shadowing escalation.",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
+      "slug": "outbound-comms-guard",
+      "path": "skills/outbound-comms-guard/SKILL.md",
+      "kind": "tool",
+      "domain": "governance",
+      "version": "0.1.0",
+      "description": "Pre-send safety gate for email, SMS, Slack, Discord, GitHub issue, and AI voice-call agents: verify explicit recipient authorization, check engagement logs to stop double-sends, scan outbound bodies for secret/PII leaks, and bind exact copy to approval.",
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
     },
     {
@@ -880,6 +916,15 @@
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
     },
     {
+      "slug": "proactive-agent-guard",
+      "path": "skills/proactive-agent-guard/SKILL.md",
+      "kind": "tool",
+      "domain": "governance",
+      "version": "0.1.0",
+      "description": "Safety and governance boundary for proactive, scheduled, and overnight autonomous agents: separate read-only background observation from human-approved consequential writes, enforce stop-loss caps, and prevent runaway background actions.",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
       "slug": "rag-citation-checker",
       "path": "skills/rag-citation-checker/SKILL.md",
       "kind": "tool",
@@ -889,12 +934,30 @@
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
     },
     {
+      "slug": "signed-update-verifier",
+      "path": "skills/signed-update-verifier/SKILL.md",
+      "kind": "tool",
+      "domain": "reliability",
+      "version": "0.1.0",
+      "description": "Supply-chain verification for auto-updating skills, CLI tools, plugins, and agent dependencies: verify cryptographic signatures or pinned SHA-256 digests, diff permission changes across versions, and block silent auto-updates that expand tool scope.",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
       "slug": "skill-boundary-audit",
       "path": "skills/skill-boundary-audit/SKILL.md",
       "kind": "tool",
       "domain": "governance",
       "version": "0.1.0",
       "description": "Pre-install security audit and boundary vetter for OpenClaw, ClawHub, and MCP agent skills: inspect hidden shell commands, undeclared network egress, credential reads, prompt-injection patterns, and unsigned updates before loading any third-party skill.",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
+      "slug": "spreadsheet-formula-audit",
+      "path": "skills/spreadsheet-formula-audit/SKILL.md",
+      "kind": "tool",
+      "domain": "examination",
+      "version": "0.1.0",
+      "description": "Quantitative accuracy audit for AI-generated Excel workbooks, CSV models, financial models, and executive PDF/DOCX reports: verify formulas vs. hardcoded numbers, check denominators and currency units, reconcile subtotals, and flag illustrative assumptions.",
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
     },
     {
@@ -917,12 +980,39 @@
       "featured_opportunities": "OAV-002 & VAL-JOIN-001..010 (link unjoined Values to published evidence)"
     },
     {
+      "slug": "verified-self-improving",
+      "path": "skills/verified-self-improving/SKILL.md",
+      "kind": "tool",
+      "domain": "examination",
+      "version": "0.1.0",
+      "description": "Upgrade any self-improving or evolving AI agent with evidence-gated learning receipts: verify before/after benchmarks on fixed test fixtures, block circular self-grading, prevent memory regression, and keep rollback diffs inspectable across sessions.",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
+      "slug": "verified-skill-creator",
+      "path": "skills/verified-skill-creator/SKILL.md",
+      "kind": "tool",
+      "domain": "knowledge",
+      "version": "0.1.0",
+      "description": "Author OpenClaw, ClawHub, and Skills.sh agent skills that pass automated security scanners (CLEAN, zero suspicious flags) on the first publish: strict double-quoted YAML frontmatter, declared offline compatibility, local receipt templates, and zero hidden egress.",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
       "slug": "wallet-spend-cap",
       "path": "skills/wallet-spend-cap/SKILL.md",
       "kind": "tool",
       "domain": "economics",
       "version": "0.1.0",
       "description": "Pre-signing safety verification for crypto, Solana, Ethereum, DeFi, and autonomous trading wallet agents: verify hard per-transaction and daily spend ceilings enforced outside the LLM prompt, destination allowlists, simulation checks, and live revocation gates.",
+      "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
+      "slug": "web-source-verifier",
+      "path": "skills/web-source-verifier/SKILL.md",
+      "kind": "tool",
+      "domain": "research",
+      "version": "0.1.0",
+      "description": "Primary-source verification for web-search and deep-research AI agents (Tavily, Brave, Google, Perplexity, Firecrawl): detect paywall/login shells, stale cached snippets, broken citations, and domain redirects before relying on web results.",
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
     }
   ],
