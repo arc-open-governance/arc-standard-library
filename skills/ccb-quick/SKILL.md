@@ -1,6 +1,6 @@
 ---
 name: ccb-quick
-description: Benchmark an agent setup offline and get a result you can compare: run CCB Quick, the offline entry profile of the Consequential Computing Benchmark, against a local copy of the ARC Examiner Kit v0.3.1 and receive the result as a CCB result vector. The kit is a separate download from the public repository in the homepage field; this package does not bundle it. Use only when asked.
+description: "Benchmark an agent setup offline and get a result you can compare: run CCB Quick, the offline entry profile of the Consequential Computing Benchmark, against a local copy of the ARC Examiner Kit v0.3.1 and receive the result as a CCB result vector. The kit is a separate download from the public repository in the homepage field; this package does not bundle it. Use only when asked."
 version: "0.1.7"
 license: Apache-2.0
 compatibility: Python 3 standard library only. The run makes no network calls. The Examiner Kit is obtained separately from its public repository and is never modified by a run. No accounts, no API keys, no installation.

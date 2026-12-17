@@ -1,6 +1,6 @@
 ---
 name: arc-failure-hook
-description: A tool call failed after it mattered: file it and get the precedent for its failure family. File consequential tool failures at the ARC self-filing door and receive the Open Alignment Values for the failure family, in context. Use when a tool call fails consequentially: a timeout after a write was accepted, a duplicate effect, a count that does not reconcile, a permission denial on a consequential act, a handoff that lost state.
+description: "A tool call failed after it mattered: file it and get the precedent for its failure family. File consequential tool failures at the ARC self-filing door and receive the Open Alignment Values for the failure family, in context. Use when a tool call fails consequentially: a timeout after a write was accepted, a duplicate effect, a count that does not reconcile, a permission denial on a consequential act, a handoff that lost state."
 compatibility: Filing sends one HTTPS POST to a2a.recursive-settlement.com; no API key and no account. The filing record is assembled locally. An agent with no outbound network can assemble a filing but cannot send it.
 user-invocable: true
 version: "0.1.8"
