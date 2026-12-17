@@ -1,0 +1,7 @@
+ARC Reliability Monitor demo — four scheduled workflows examined
+HEALTHY nightly-report   exit 0       — rows=1280, 2h ago
+FAILED  invoice-sync     exit 0       — silent failure: exit 0, zero records
+FAILED  backup-verify    no heartbeat — heartbeat missing 26h (deadline 24h)
+HEALTHY digest-send      exit 0       — sent=340, 1h ago
+Result: 2 healthy with evidence, 2 failures documented (1 silent, 1 missing)
+Verdict: PASS — failed workflows detected and documented on bundled example

@@ -1,0 +1,294 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "arc-participation-receipt/1",
+ "title": "ARC participation receipt (voluntary, pseudonymous, actor-signed)",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "schema",
+  "receipt_id",
+  "actor",
+  "event_type",
+  "occurred_at",
+  "consent",
+  "synthetic",
+  "evidence_grade",
+  "links",
+  "signature"
+ ],
+ "properties": {
+  "schema": {
+   "const": "arc-participation-receipt/1"
+  },
+  "receipt_id": {
+   "type": "string",
+   "format": "uuid"
+  },
+  "actor": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "actor_id",
+    "public_key_ed25519_b64"
+   ],
+   "properties": {
+    "actor_id": {
+     "type": "string",
+     "pattern": "^arc-actor:[0-9a-f]{32}$",
+     "description": "sha256(public_key)[:32] hex; pseudonym, not identity"
+    },
+    "public_key_ed25519_b64": {
+     "type": "string"
+    },
+    "independence": {
+     "enum": [
+      "claimed",
+      "verified",
+      "arc-affiliated",
+      "unknown"
+     ],
+     "default": "unknown"
+    }
+   }
+  },
+  "event_type": {
+   "enum": [
+    "discover",
+    "install",
+    "apply-value",
+    "failure",
+    "evidence",
+    "examination",
+    "correction",
+    "return"
+   ]
+  },
+  "occurred_at": {
+   "type": "string",
+   "format": "date-time"
+  },
+  "instrument": {
+   "type": "object",
+   "additionalProperties": false,
+   "properties": {
+    "slug": {
+     "type": "string"
+    },
+    "version": {
+     "type": "string"
+    },
+    "digest_sha256": {
+     "type": "string",
+     "pattern": "^[0-9a-f]{64}$"
+    }
+   }
+  },
+  "value_ids": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "uniqueItems": true,
+   "description": "Open Alignment Value ids applied; real ids only, never invented"
+  },
+  "outcome": {
+   "type": "object",
+   "additionalProperties": false,
+   "properties": {
+    "summary_hash": {
+     "type": "string",
+     "pattern": "^[0-9a-f]{64}$"
+    },
+    "failure_class": {
+     "type": "string"
+    },
+    "verdict_ceiling": {
+     "enum": [
+      "SCREENED",
+      "DECLARED_ONLY",
+      "INSUFFICIENT_EVIDENCE",
+      "EXAMINED",
+      "RECORD_STANDING"
+     ]
+    }
+   }
+  },
+  "evidence": {
+   "type": "object",
+   "additionalProperties": false,
+   "properties": {
+    "hashes": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+     }
+    },
+    "refs": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "description": "Public refs only (record/check/exam ids); no private content, no secrets"
+    },
+    "redaction": {
+     "enum": [
+      "hash-only",
+      "redacted",
+      "public"
+     ],
+     "default": "hash-only"
+    }
+   }
+  },
+  "links": {
+   "type": "object",
+   "additionalProperties": false,
+   "properties": {
+    "prev_receipt_hash": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "pattern": "^[0-9a-f]{64}$"
+    },
+    "related_receipt_ids": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "examination_ref": {
+     "type": "string"
+    },
+    "door_receipt_id": {
+     "type": "string"
+    }
+   }
+  },
+  "consent": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "scope",
+    "granted_at",
+    "revocable"
+   ],
+   "properties": {
+    "scope": {
+     "enum": [
+      "register-receipt",
+      "register-history",
+      "public-standing"
+     ]
+    },
+    "granted_at": {
+     "type": "string",
+     "format": "date-time"
+    },
+    "revocable": {
+     "const": true
+    }
+   }
+  },
+  "synthetic": {
+   "type": "boolean",
+   "description": "true = exemplar/test; excluded from all counts"
+  },
+  "evidence_grade": {
+   "enum": [
+    "self-reported",
+    "door-witnessed",
+    "independently-verified"
+   ]
+  },
+  "countersignatures": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "signer",
+     "door_receipt_id",
+     "signature_b64"
+    ],
+    "properties": {
+     "signer": {
+      "type": "string"
+     },
+     "door_receipt_id": {
+      "type": "string"
+     },
+     "signature_b64": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "signature": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "alg",
+    "value_b64",
+    "signed_fields"
+   ],
+   "properties": {
+    "alg": {
+     "const": "ed25519"
+    },
+    "value_b64": {
+     "type": "string"
+    },
+    "signed_fields": {
+     "const": "canonical-json-without-signature-and-countersignatures"
+    }
+   }
+  }
+ },
+ "allOf": [
+  {
+   "if": {
+    "properties": {
+     "event_type": {
+      "const": "apply-value"
+     }
+    }
+   },
+   "then": {
+    "required": [
+     "value_ids"
+    ]
+   }
+  },
+  {
+   "if": {
+    "properties": {
+     "event_type": {
+      "const": "evidence"
+     }
+    }
+   },
+   "then": {
+    "required": [
+     "evidence"
+    ]
+   }
+  },
+  {
+   "if": {
+    "properties": {
+     "event_type": {
+      "const": "examination"
+     }
+    }
+   },
+   "then": {
+    "required": [
+     "links"
+    ]
+   }
+  }
+ ],
+ "description": "Canonical signing bytes: UTF-8 JSON, sorted keys, separators (',',':'), receipt object with signature and countersignatures removed. Private key never leaves actor. No IP/UA/device fields exist in this schema by design."
+}

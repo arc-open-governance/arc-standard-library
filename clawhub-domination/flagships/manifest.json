@@ -1,0 +1,37 @@
+[
+ {
+  "flagship": "ARC Retry Guard",
+  "dir": "arc-retry-guard",
+  "listing_slug": "api-retry-idempotency",
+  "install": "clawhub install @arc-open-governance/api-retry-idempotency",
+  "demo": "demo.py"
+ },
+ {
+  "flagship": "ARC Authority Guard",
+  "dir": "arc-authority-guard",
+  "listing_slug": "mcp-tool-permissions",
+  "install": "clawhub install @arc-open-governance/mcp-tool-permissions",
+  "demo": "demo.py"
+ },
+ {
+  "flagship": "ARC Payment Guard",
+  "dir": "arc-payment-guard",
+  "listing_slug": "stripe-payment-guard",
+  "install": "clawhub install @arc-open-governance/stripe-payment-guard",
+  "demo": "demo.py"
+ },
+ {
+  "flagship": "ARC Evidence Examiner",
+  "dir": "arc-evidence-examiner",
+  "listing_slug": "arc-examiner",
+  "install": "clawhub install @arc-open-governance/arc-examiner",
+  "demo": "demo.py"
+ },
+ {
+  "flagship": "ARC Reliability Monitor",
+  "dir": "arc-reliability-monitor",
+  "listing_slug": "cron-monitor-watchdog",
+  "install": "clawhub install @arc-open-governance/cron-monitor-watchdog",
+  "demo": "demo.py"
+ }
+]

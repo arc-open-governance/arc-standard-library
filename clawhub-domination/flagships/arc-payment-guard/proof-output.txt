@@ -1,0 +1,7 @@
+ARC Payment Guard demo — test data only, no money moves
+ALLOW ch_002 $45 USD — approved, in limit, first time (approved vendor invoice)
+BLOCK ch_003 $45 USD — missing human approval (no approval on record)
+BLOCK ch_004 $450 USD — $450 exceeds $100 agent limit (above agent limit)
+BLOCK ch_001 $45 USD — duplicate charge (duplicate of settled charge)
+Result: 1 allowed with receipt, 3 blocked before money moved
+Verdict: PASS — transaction integrity gate proven on test data

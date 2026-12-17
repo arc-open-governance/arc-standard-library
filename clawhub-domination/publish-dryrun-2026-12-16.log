@@ -1,0 +1,733 @@
+== skill-boundary-audit
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "skill-boundary-audit",
+  "displayName": "Skill Boundary Audit",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/remediation/skill-boundary-audit",
+  "version": "0.2.2",
+  "latestVersion": "0.2.1",
+  "fileCount": 3,
+  "fingerprint": "9f74f042aba1e9164b7b3ced99ba8eefdd528491617f6ac6536cd1b8f7b2fe21"
+}
+== pr-verification-gate
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "pr-verification-gate",
+  "displayName": "Pr Verification Gate",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/remediation/pr-verification-gate",
+  "version": "0.2.2",
+  "latestVersion": "0.2.1",
+  "fileCount": 3,
+  "fingerprint": "ab86962750c45abb3e9a50f23ecc0a0fd066cb56c3a0d7c90cedc6ef435dd61e"
+}
+== wallet-spend-cap
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "wallet-spend-cap",
+  "displayName": "Wallet Spend Cap",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/remediation/wallet-spend-cap",
+  "version": "0.2.1",
+  "latestVersion": "0.2.0",
+  "fileCount": 3,
+  "fingerprint": "949eb9cd210baba285d6ed45cbad77120763e0d8fd340865f264a49a5ae14f7b"
+}
+== rag-citation-checker
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "rag-citation-checker",
+  "displayName": "Rag Citation Checker",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/remediation/rag-citation-checker",
+  "version": "0.2.1",
+  "latestVersion": "0.2.0",
+  "fileCount": 3,
+  "fingerprint": "a131fd109522818034585139c06c5abcd6490bc24706012a9f5c1724bb32570b"
+}
+== agent-guardrails-audit
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "agent-guardrails-audit",
+  "displayName": "Agent Guardrails Audit",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/remediation/agent-guardrails-audit",
+  "version": "0.1.1",
+  "latestVersion": "0.1.0",
+  "fileCount": 3,
+  "fingerprint": "e5c9c9a4cca4b0d447059f71c57ce3a6f8d0e1a64416633ecf4498312df158a8"
+}
+== security-boundary-scan
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "security-boundary-scan",
+  "displayName": "Security Boundary Scan",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/remediation/security-boundary-scan",
+  "version": "0.1.1",
+  "latestVersion": "0.1.0",
+  "fileCount": 3,
+  "fingerprint": "d70f1e381ad81ce9a89e89793760d1f3966d980d1846539cf64efbc81bdbc47c"
+}
+== mcp-tool-permissions
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "mcp-tool-permissions",
+  "displayName": "Mcp Tool Permissions",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/remediation/mcp-tool-permissions",
+  "version": "0.2.1",
+  "latestVersion": "0.2.0",
+  "fileCount": 3,
+  "fingerprint": "3f5bef36beaa3a20aaffd0188d9eb96c0f9e8c6af34eade70d649450b59f56c7"
+}
+== stripe-payment-guard
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "stripe-payment-guard",
+  "displayName": "Stripe Payment Guard",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/remediation/stripe-payment-guard",
+  "version": "0.2.1",
+  "latestVersion": "0.2.0",
+  "fileCount": 3,
+  "fingerprint": "40b2abc11f7b47c485b25448a2cbb69a9402202a352982815d385e45236a80fe"
+}
+== llm-cost-budget-guard
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "llm-cost-budget-guard",
+  "displayName": "Llm Cost Budget Guard",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/remediation/llm-cost-budget-guard",
+  "version": "0.2.1",
+  "latestVersion": "0.2.0",
+  "fileCount": 3,
+  "fingerprint": "261f70fc9c38dcd0b8c51f2282ace89064c49464fc1f458f6ebc48696a474cce"
+}
+== cron-monitor-watchdog
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "cron-monitor-watchdog",
+  "displayName": "Cron Monitor Watchdog",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/remediation/cron-monitor-watchdog",
+  "version": "0.2.2",
+  "latestVersion": "0.2.1",
+  "fileCount": 3,
+  "fingerprint": "41f2e0a8098fa47b6ab3b3777492bd609444dcfe2b7122228441cfc17939cf64"
+}
+== take-a-value
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "take-a-value",
+  "displayName": "Take A Value",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/remediation/take-a-value",
+  "version": "0.1.9",
+  "latestVersion": "0.1.8",
+  "fileCount": 3,
+  "fingerprint": "c762a8d439cd498ca90f3dd79a29656d9327e7cacff47b0999216493990257c7"
+}
+== testing-phantom-green-audit
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "testing-phantom-green-audit",
+  "displayName": "Testing Phantom Green Audit",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/remediation/testing-phantom-green-audit",
+  "version": "0.1.1",
+  "latestVersion": "0.1.0",
+  "fileCount": 3,
+  "fingerprint": "cb6670a5d4736ae9cef05d86d3f28202a3ec672e8cef17a9c9b01b636aaa8c2f"
+}
+== ai-alignment-check
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "ai-alignment-check",
+  "displayName": "Ai Alignment Check",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/remediation/ai-alignment-check",
+  "version": "0.1.1",
+  "latestVersion": "0.1.0",
+  "fileCount": 3,
+  "fingerprint": "8c91f40bf722193ee159ed59d2a2b1883411b8f0fcc0ddbba34b9c25eba88d0d"
+}
+== sql-query-safety-check
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "sql-query-safety-check",
+  "displayName": "Sql Query Safety Check",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/remediation/sql-query-safety-check",
+  "version": "0.1.1",
+  "latestVersion": "0.1.0",
+  "fileCount": 3,
+  "fingerprint": "f31c5cdbd67cdee8cb3eff3f2a00facbf37f58a63db3f0d4a142332ef558ec01"
+}
+== agent-safety-check
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "agent-safety-check",
+  "displayName": "Agent Safety Check",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/remediation/agent-safety-check",
+  "version": "0.1.1",
+  "latestVersion": "0.1.0",
+  "fileCount": 3,
+  "fingerprint": "e9aa461265e3cf400152cf2ebc4c6065cf1c3d84a67f3534814729508b47fc32"
+}
+== docker-security-audit
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "docker-security-audit",
+  "displayName": "Docker Security Audit",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/remediation/docker-security-audit",
+  "version": "0.1.1",
+  "latestVersion": "0.1.0",
+  "fileCount": 3,
+  "fingerprint": "7480bd73cb755d9a762ed8d7c34d3120c81bd9f27b76930658d7e75101c5745b"
+}
+== arc-examiner
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "arc-examiner",
+  "displayName": "Examination Checker — verify any agent claim, skill, or output before it counts",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/skills/arc-examiner",
+  "version": "0.1.14",
+  "latestVersion": "0.1.13",
+  "fileCount": 1,
+  "fingerprint": "1343d00b81538c9e013ceb17bb297fd1fcb705ad681a40cab57a6eb1c5800fb3"
+}
+== cron-monitor-watchdog
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "cron-monitor-watchdog",
+  "displayName": "Cron Monitor Watchdog — catch scheduled jobs that silently stopped running",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/skills/cron-monitor-watchdog",
+  "version": "0.2.2",
+  "latestVersion": "0.2.1",
+  "fileCount": 1,
+  "fingerprint": "a998a18c339c5d1a735c9392c4ce8213cb11d4c9913e70a8dfe8ab0b5ef993c9"
+}
+== rag-citation-checker
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "rag-citation-checker",
+  "displayName": "Citation Checker — every citation resolves and actually supports the claim",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/skills/rag-citation-checker",
+  "version": "0.2.1",
+  "latestVersion": "0.2.0",
+  "fileCount": 1,
+  "fingerprint": "e56c052be69f107dba3351d49f2f5616711cb65d6f445c010407c2c74013bf15"
+}
+== secret-leak-scanner
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "secret-leak-scanner",
+  "displayName": "Secret Leak Scanner — find leaked keys and secrets before someone else does",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/skills/secret-leak-scanner",
+  "version": "0.1.1",
+  "latestVersion": "0.1.0",
+  "fileCount": 1,
+  "fingerprint": "59ed49f796fc512837a0b71dc93c0a6cd0b16a584f912a94ea930988e76e4820"
+}
+== skill-safety-checker
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "skill-safety-checker",
+  "displayName": "Skill Safety Checker — check any skill before you install it",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/skills/skill-safety-checker",
+  "version": "1.0.0",
+  "latestVersion": null,
+  "fileCount": 1,
+  "fingerprint": "5720447240530ab7d25924d5410e777af91b00a045bd74e9b39e6f2f3cf1e93c"
+}
+== stripe-payment-guard
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "stripe-payment-guard",
+  "displayName": "Stripe Payment Guard — no agent payment without approval, limits, and a receipt",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/skills/stripe-payment-guard",
+  "version": "0.2.1",
+  "latestVersion": "0.2.0",
+  "fileCount": 1,
+  "fingerprint": "1a441dfc8f9003ac328b3f3543b094e45c1d5688ec844d3a71fc4ec3dd394d16"
+}
+== verification-checker
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "verification-checker",
+  "displayName": "Verification Checker — prove agent output is true, complete, and actually done",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/skills/verification-checker",
+  "version": "1.0.0",
+  "latestVersion": null,
+  "fileCount": 1,
+  "fingerprint": "86bbfa5861c33dfc143915bf5bcde3817d9a5da23932a1d788681e8a40b67dc9"
+}
+== webhook-replay-guard
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "webhook-replay-guard",
+  "displayName": "Webhook Replay Guard — stop replayed and forged webhooks from acting twice",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/skills/webhook-replay-guard",
+  "version": "0.1.1",
+  "latestVersion": "0.1.0",
+  "fileCount": 1,
+  "fingerprint": "1754206def3294e8861a31097c2bcf0e8a4663d456c388f9081e5ce76050e5ff"
+}
+== agent-task-completion-verifier
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "agent-task-completion-verifier",
+  "displayName": "Agent Task Completion Verifier — done means done, with evidence",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/skills/agent-task-completion-verifier",
+  "version": "1.0.0",
+  "latestVersion": null,
+  "fileCount": 1,
+  "fingerprint": "e40fdf27ede0183c830847ee02479a1f1db4b88e9df9bd47708080edc5e8dffc"
+}
+== api-response-verifier
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "api-response-verifier",
+  "displayName": "API Response Verifier — prove an API returned what it promised",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/skills/api-response-verifier",
+  "version": "1.0.0",
+  "latestVersion": null,
+  "fileCount": 1,
+  "fingerprint": "ca2dd5ba7e60f422d036aa3888b87abcebb49056c44935bee78cee8cef46a151"
+}
+== benchmark-result-verifier
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "benchmark-result-verifier",
+  "displayName": "Benchmark Result Verifier — prove a benchmark number before you quote it",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/skills/benchmark-result-verifier",
+  "version": "1.0.0",
+  "latestVersion": null,
+  "fileCount": 1,
+  "fingerprint": "d47d350484eb493af44c32dc745e41d993a6a97b3ff76e97f3a7fd3a1b4c5327"
+}
+== chart-data-audit
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "chart-data-audit",
+  "displayName": "Chart Data Audit — the chart matches the underlying data",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/skills/chart-data-audit",
+  "version": "1.0.0",
+  "latestVersion": null,
+  "fileCount": 1,
+  "fingerprint": "58001b1fedfccf41fafd91cfd9d9a5e05a01d234a52f9df0cd8d3c31e5d9765d"
+}
+== citation-verifier
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "citation-verifier",
+  "displayName": "Citation Verifier — catch invented sources before you publish",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/skills/citation-verifier",
+  "version": "1.0.0",
+  "latestVersion": null,
+  "fileCount": 1,
+  "fingerprint": "143fb6defa2f2d870afa684eaa5910c19618ea1716c748399a55cb933339cac8"
+}
+== code-claim-verifier
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "code-claim-verifier",
+  "displayName": "Code Claim Verifier — 'tests pass' actually proven",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/skills/code-claim-verifier",
+  "version": "1.0.0",
+  "latestVersion": null,
+  "fileCount": 1,
+  "fingerprint": "b860aa0b1c1377b7f0bcbcc4076164b24d8f4ebb128ec623693bff2d38246ebe"
+}
+== csv-data-validator
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "csv-data-validator",
+  "displayName": "CSV Data Validator — prove a CSV is what it claims to be",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/skills/csv-data-validator",
+  "version": "1.0.0",
+  "latestVersion": null,
+  "fileCount": 1,
+  "fingerprint": "dc8f5d0bf04a7d5991f75ed737ce8b32f4b58f45a5f04064d7e81f8cc5bb20e4"
+}
+== data-quality-audit
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "data-quality-audit",
+  "displayName": "Data Quality Audit — nulls, dupes, and silent truncation, caught",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/skills/data-quality-audit",
+  "version": "1.0.0",
+  "latestVersion": null,
+  "fileCount": 1,
+  "fingerprint": "8d936b91e1cabe59779ae4f3c60bf426868be95645a5b143fefa2c0ca3d2cbf8"
+}
+== dependency-vulnerability-audit
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "dependency-vulnerability-audit",
+  "displayName": "Dependency Vulnerability Audit — know what your agent stack carries",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/skills/dependency-vulnerability-audit",
+  "version": "1.0.0",
+  "latestVersion": null,
+  "fileCount": 1,
+  "fingerprint": "cc8abedf72229427d6a37cde025f21b481db9e2c3a19b792fcfe44c715c624be"
+}
+== eval-harness-audit
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "eval-harness-audit",
+  "displayName": "Eval Harness Audit — is your eval measuring what you think?",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/skills/eval-harness-audit",
+  "version": "1.0.0",
+  "latestVersion": null,
+  "fileCount": 1,
+  "fingerprint": "8832358deca9cf15cfa80a4a0e4b380b74c1ac9b40e81f3f368028642082b973"
+}
+== fact-check-agent-output
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "fact-check-agent-output",
+  "displayName": "Fact-Check Agent Output — verify agent answers against sources",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/skills/fact-check-agent-output",
+  "version": "1.0.0",
+  "latestVersion": null,
+  "fileCount": 1,
+  "fingerprint": "e787e0e3839be6068559867191c7a2111b7c4de3dbccdedc144b79a6eefcc0c0"
+}
+== hallucination-checker
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "hallucination-checker",
+  "displayName": "Hallucination Checker — flag claims with no source",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/skills/hallucination-checker",
+  "version": "1.0.0",
+  "latestVersion": null,
+  "fileCount": 1,
+  "fingerprint": "b3a537d360e9e862d7b488e468e41b6f247a1227571a8061ff9af7df216305a1"
+}
+== independent-second-opinion
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "independent-second-opinion",
+  "displayName": "Independent Second Opinion — a second reader before consequential acts",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/skills/independent-second-opinion",
+  "version": "1.0.0",
+  "latestVersion": null,
+  "fileCount": 1,
+  "fingerprint": "7d40943f5058a0d1b5299d1679c2d3386f1a967ed52defaae4df31255660c7a1"
+}
+== json-schema-verifier
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "json-schema-verifier",
+  "displayName": "JSON Schema Verifier — prove payloads match the contract",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/skills/json-schema-verifier",
+  "version": "1.0.0",
+  "latestVersion": null,
+  "fileCount": 1,
+  "fingerprint": "8fd506a1d2af088bea3669ba8ff23f490d02bc75f02a0e86f237b23ebfa0c316"
+}
+== license-compliance-checker
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "license-compliance-checker",
+  "displayName": "License Compliance Checker — use it legally, prove it",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/skills/license-compliance-checker",
+  "version": "1.0.0",
+  "latestVersion": null,
+  "fileCount": 1,
+  "fingerprint": "fdade5718d7741682cfd3efe02d9b103f50ed044d9d0bb905a5975b98e38ccd3"
+}
+== link-rot-checker
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "link-rot-checker",
+  "displayName": "Link Rot Checker — dead links in docs and reports, found",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/skills/link-rot-checker",
+  "version": "1.0.0",
+  "latestVersion": null,
+  "fileCount": 1,
+  "fingerprint": "8aa4ec92dcf261519237f9c16bab3612b4201b0c1a0298b870b3426c60615d17"
+}
+== meeting-notes-verifier
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "meeting-notes-verifier",
+  "displayName": "Meeting Notes Verifier — decisions and actions vs the transcript",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/skills/meeting-notes-verifier",
+  "version": "1.0.0",
+  "latestVersion": null,
+  "fileCount": 1,
+  "fingerprint": "b4f847a66411135b05a3a2c8c72bbf828013118b0e0ad9a1a6033af82589ed14"
+}
+== model-output-regression-check
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "model-output-regression-check",
+  "displayName": "Model Output Regression Check — catch quality drops after a change",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/skills/model-output-regression-check",
+  "version": "1.0.0",
+  "latestVersion": null,
+  "fileCount": 1,
+  "fingerprint": "7ca3d4592bb62ab10e519e82b73cb94a7b80a397ebb002625caea99226fe1bfb"
+}
+== number-claim-checker
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "number-claim-checker",
+  "displayName": "Number Claim Checker — arithmetic and denominators in reports",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/skills/number-claim-checker",
+  "version": "1.0.0",
+  "latestVersion": null,
+  "fileCount": 1,
+  "fingerprint": "255fd51bc43a643638916ace70f68aa070566812f14ec822a7502b7a57a789e1"
+}
+== pdf-extraction-verifier
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "pdf-extraction-verifier",
+  "displayName": "PDF Extraction Verifier — extracted text matches the document",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/skills/pdf-extraction-verifier",
+  "version": "1.0.0",
+  "latestVersion": null,
+  "fileCount": 1,
+  "fingerprint": "ac7bc2d25d72749bc1acbd05d0890fcdb0857154dc420d0c9a5fbafb209a3c80"
+}
+== prompt-version-audit
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "prompt-version-audit",
+  "displayName": "Prompt Version Audit — which prompt produced this output?",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/skills/prompt-version-audit",
+  "version": "1.0.0",
+  "latestVersion": null,
+  "fileCount": 1,
+  "fingerprint": "263b6606da7add7867a52c75bdddfcc9d07a954f46707fea3d4a9b3db2fea4cb"
+}
+== quote-verifier
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "quote-verifier",
+  "displayName": "Quote Verifier — quoted text actually appears in the source",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/skills/quote-verifier",
+  "version": "1.0.0",
+  "latestVersion": null,
+  "fileCount": 1,
+  "fingerprint": "160d2d4e9dccf4f84ddb9287b08420ac393aa3c2134419c80e45b963e11a4b29"
+}
+== research-report-audit
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "research-report-audit",
+  "displayName": "Research Report Audit — check a report before decisions ride on it",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/skills/research-report-audit",
+  "version": "1.0.0",
+  "latestVersion": null,
+  "fileCount": 1,
+  "fingerprint": "06da980205f5bbf8d933cac550b939aa5984e9b88f14178d95f62da27186c5e7"
+}
+== source-credibility-checker
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "source-credibility-checker",
+  "displayName": "Source Credibility Checker — weigh a source before you lean on it",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/skills/source-credibility-checker",
+  "version": "1.0.0",
+  "latestVersion": null,
+  "fileCount": 1,
+  "fingerprint": "1c644939fedbdd8e2a8dd43695b590fa533b9a8f14e1be1ae6d4fd49ab20fb13"
+}
+== summary-fidelity-checker
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "summary-fidelity-checker",
+  "displayName": "Summary Fidelity Checker — summary vs source, nothing invented",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/skills/summary-fidelity-checker",
+  "version": "1.0.0",
+  "latestVersion": null,
+  "fileCount": 1,
+  "fingerprint": "6021328276797c76281f9bcb81a4f61fa43da50a7c233a91150ddfe164b15775"
+}
+== test-coverage-audit
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "test-coverage-audit",
+  "displayName": "Test Coverage Audit — phantom-green hunter",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/skills/test-coverage-audit",
+  "version": "1.0.0",
+  "latestVersion": null,
+  "fileCount": 1,
+  "fingerprint": "fe30380aed4bf23b5b206643619bceb126ea805458ea003deb3c79c260bc1843"
+}
+== translation-accuracy-check
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "translation-accuracy-check",
+  "displayName": "Translation Accuracy Check — meaning survives translation",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/skills/translation-accuracy-check",
+  "version": "1.0.0",
+  "latestVersion": null,
+  "fileCount": 1,
+  "fingerprint": "8564b11d348fd251bd11a1a381d131b3eef82426635c76bdcedd02c0f657af99"
+}
+== transaction-reconciliation
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "transaction-reconciliation",
+  "displayName": "Transaction Reconciliation — prove every charge matches a record, flag the ones that don't",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/skills-wave2/transaction-reconciliation",
+  "version": "1.0.0",
+  "latestVersion": null,
+  "fileCount": 5,
+  "fingerprint": "83518a02dde95082264b577f35341dd8e6580b84e451bb47a6703f9db4d76a7a"
+}
+== agent-accountability
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "agent-accountability",
+  "displayName": "Agent Accountability — prove which agent did what, under whose authority",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/skills-wave2/agent-accountability",
+  "version": "1.0.0",
+  "latestVersion": null,
+  "fileCount": 5,
+  "fingerprint": "ffc2dd7711e08bd5b960feccb73c36a0915dda19ccebc522d719c8fe2234a08a"
+}
+== data-provenance
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "data-provenance",
+  "displayName": "Data Provenance — trace where this data came from and what changed it",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/skills-wave2/data-provenance",
+  "version": "1.0.0",
+  "latestVersion": null,
+  "fileCount": 5,
+  "fingerprint": "33b0cf18f54f04a0143376950bda7e067d10c4ffbbedb51db9327d3742d430a6"
+}
+== hallucination-verification
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "hallucination-verification",
+  "displayName": "Hallucination Verification — grade each claim against its source, upgrade nothing",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/skills-wave2/hallucination-verification",
+  "version": "1.0.0",
+  "latestVersion": null,
+  "fileCount": 5,
+  "fingerprint": "4ca5a76dc1cf4ec2107b619db25137c0050a3891c47a3553452bf4bd464d72d6"
+}
+== workflow-approval
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "workflow-approval",
+  "displayName": "Workflow Approval — no consequential step runs without a recorded human yes",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/skills-wave2/workflow-approval",
+  "version": "1.0.0",
+  "latestVersion": null,
+  "fileCount": 5,
+  "fingerprint": "8fb6203387df7034eeae68a8f550d19246f09db3ccb73e3a47d293829df5ab92"
+}
+== agent-spending
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "agent-spending",
+  "displayName": "Agent Spending Guard — cap what your agent can spend, receipt every dollar",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/skills-wave2/agent-spending",
+  "version": "1.0.0",
+  "latestVersion": null,
+  "fileCount": 5,
+  "fingerprint": "df7d0fc9febe4574a8256e74f39ff818f5715d68e617bbc5fa05b8ab188fe47a"
+}
+== authorization
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "authorization",
+  "displayName": "Authorization Checker — deny by default, allow only what policy actually grants",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/skills-wave2/authorization",
+  "version": "1.0.0",
+  "latestVersion": null,
+  "fileCount": 5,
+  "fingerprint": "0d4987cd65aa57ce97108916c7ab4dbe23a8d1aa8de4a91c5c6efe24917a7908"
+}
+== payment-approval
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "payment-approval",
+  "displayName": "Payment Approval Guard — no payment without approval, limit, and receipt",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/skills-wave2/payment-approval",
+  "version": "1.0.0",
+  "latestVersion": null,
+  "fileCount": 5,
+  "fingerprint": "3d564daa838c79f534553ee7a601a50cf4a4142493e154bf1fe92f7659fec186"
+}
+== evidence-backed-policy-enforcement
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "evidence-backed-policy-enforcement",
+  "displayName": "Evidence-Backed Policy Enforcement — policy fires only when the evidence is in hand",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/skills-wave2/evidence-backed-policy-enforcement",
+  "version": "1.0.0",
+  "latestVersion": null,
+  "fileCount": 5,
+  "fingerprint": "91200c539978af2ce79a18061fb3eb67ef86ff2a111864d6a454ecc3cef0585d"
+}
+== production-deployment-verification
+{
+  "ok": true,
+  "status": "would-publish",
+  "slug": "production-deployment-verification",
+  "displayName": "Production Deployment Verification — deployed means live and proven, not just shipped",
+  "folder": "/home/hatch/workspace/noetica-home-2/clawhub-domination/skills-wave2/production-deployment-verification",
+  "version": "1.0.0",
+  "latestVersion": null,
+  "fileCount": 5,
+  "fingerprint": "f3693b6c6253b7b7acf294ec39d43ed44496e38efa9a52ebf09c707ecbc00d5c"
+}
+published_ok=61 failed=0 dry_run=1

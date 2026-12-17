@@ -1,0 +1,123 @@
+{
+ "schema": "arc-participation-events/1",
+ "completeness": {
+  "required_event_types": [
+   "discover",
+   "install",
+   "apply-value",
+   "failure",
+   "evidence",
+   "examination",
+   "correction",
+   "return"
+  ],
+  "order": "causal, non-decreasing occurred_at",
+  "same_actor": true,
+  "valid_signatures": true,
+  "hash_chain_unbroken": true,
+  "synthetic_excluded": true,
+  "exemplar_strength": "apply-value receipts naming >=3 distinct value_ids (tracked, not required)"
+ },
+ "event_types": [
+  {
+   "type": "discover",
+   "meaning": "Actor found an ARC instrument (search, shelf, referral).",
+   "required": [
+    "instrument.slug"
+   ],
+   "optional": [
+    "discovery_channel_coarse"
+   ],
+   "counter_link": "none \u2014 downloads/search ranks are aggregate, never joined retroactively",
+   "grade_ceiling": "self-reported"
+  },
+  {
+   "type": "install",
+   "meaning": "Actor installed the instrument (logged-in install counts for trending).",
+   "required": [
+    "instrument.slug",
+    "instrument.version"
+   ],
+   "optional": [
+    "install_method"
+   ],
+   "counter_link": "209 reported installs: platform counter, no actor join; forward join only if actor registers",
+   "grade_ceiling": "self-reported"
+  },
+  {
+   "type": "apply-value",
+   "meaning": "Actor applied one or more Open Alignment Values in real work.",
+   "required": [
+    "value_ids"
+   ],
+   "optional": [
+    "instrument.slug",
+    "outcome.summary_hash"
+   ],
+   "counter_link": "none today; this is the scientific-adoption join",
+   "grade_ceiling": "door-witnessed if check door countersigns"
+  },
+  {
+   "type": "failure",
+   "meaning": "A failure/defect was identified (by instrument, actor, or examination).",
+   "required": [
+    "outcome.failure_class"
+   ],
+   "optional": [
+    "instrument.slug",
+    "evidence.hashes"
+   ],
+   "counter_link": "none; failure receipts are evidence, not blame",
+   "grade_ceiling": "door-witnessed"
+  },
+  {
+   "type": "evidence",
+   "meaning": "Evidence was submitted (hashes/refs; content stays with actor unless filed).",
+   "required": [
+    "evidence.hashes"
+   ],
+   "optional": [
+    "evidence.refs"
+   ],
+   "counter_link": "28 free checks / 13 door actors when check door issues receipt id",
+   "grade_ceiling": "door-witnessed"
+  },
+  {
+   "type": "examination",
+   "meaning": "Independent examination received (free bench or named exam).",
+   "required": [
+    "links.examination_ref"
+   ],
+   "optional": [
+    "outcome.verdict_ceiling"
+   ],
+   "counter_link": "306 examination calls, 2 filings \u2014 door may countersign",
+   "grade_ceiling": "door-witnessed"
+  },
+  {
+   "type": "correction",
+   "meaning": "Correction incorporated in response to examination/failure.",
+   "required": [
+    "links.related_receipt_ids"
+   ],
+   "optional": [
+    "instrument.version",
+    "evidence.hashes"
+   ],
+   "counter_link": "13 verified downstream implementations when independently verified",
+   "grade_ceiling": "independently-verified"
+  },
+  {
+   "type": "return",
+   "meaning": "Actor returned to use the instrument again after correction.",
+   "required": [
+    "instrument.slug"
+   ],
+   "optional": [
+    "outcome.summary_hash"
+   ],
+   "counter_link": "none; return is the sustained-verified-use signal",
+   "grade_ceiling": "door-witnessed"
+  }
+ ]
+}

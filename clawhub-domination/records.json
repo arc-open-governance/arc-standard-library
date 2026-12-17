@@ -1,0 +1,819 @@
+{
+ "schema": "arc-four-records/1",
+ "generated_at_utc": "2026-12-17T03:11:31Z",
+ "baseline_date": "2026-12-16",
+ "day30_date": "2027-01-15",
+ "day90_date": "2027-03-16",
+ "discipline": "Stretch objectives, not projections/forecasts. Unknown=null, never zero. Downloads=retrieval events, never users. Thin vs contested firsts separate. Sustained verified use governs over download growth.",
+ "inputs": {
+  "rank_ledger_ts": "2026-12-17T02:56:17Z",
+  "trust_audit_ts": "2026-12-17T02:53:34Z",
+  "census_ts": "2026-12-17T02:28:29Z"
+ },
+ "baseline_dec16": {
+  "listings": 221,
+  "downloads": 19294,
+  "installs": 209,
+  "clean": 205,
+  "suspicious": 16,
+  "clean_pct": 92.8,
+  "queries": 150,
+  "firsts": 24,
+  "top5_slots": 80,
+  "top5_queries": 52,
+  "benchmark_top5_coverage_pct": 54.8,
+  "trending_placements": 0,
+  "pos_listings": 133,
+  "pos_downloads": 11216,
+  "pos_installs": 148,
+  "pos_clean": 133,
+  "buyer_listings": 88,
+  "buyer_downloads": 8078,
+  "buyer_installs": 61,
+  "buyer_clean": 72,
+  "alignment_verification_consecutive": 18
+ },
+ "current": {
+  "listings": 221,
+  "downloads": 19294,
+  "installs": 209,
+  "clean": 205,
+  "suspicious": 16,
+  "clean_pct": 92.8,
+  "queries": 150,
+  "firsts": 24,
+  "top5_slots": 80,
+  "top5_queries": 52,
+  "trending_placements": 0,
+  "pos_downloads": 11216,
+  "pos_installs": 148,
+  "buyer_downloads": 8078,
+  "buyer_installs": 61,
+  "alignment_verification_consecutive": 18
+ },
+ "firsts_by_class": {
+  "thin_emerging": {
+   "count": 16,
+   "queries": [
+    {
+     "query": "secret leak scanner",
+     "result_count": 2,
+     "territory": "autonomous-authority",
+     "cohort": "benchmark-31"
+    },
+    {
+     "query": "payment guard",
+     "result_count": 5,
+     "territory": "transaction-integrity",
+     "cohort": "expansion-119"
+    },
+    {
+     "query": "duplicate payment",
+     "result_count": 2,
+     "territory": "transaction-integrity",
+     "cohort": "expansion-119"
+    },
+    {
+     "query": "double charge",
+     "result_count": 2,
+     "territory": "transaction-integrity",
+     "cohort": "expansion-119"
+    },
+    {
+     "query": "settlement verification",
+     "result_count": 1,
+     "territory": "transaction-integrity",
+     "cohort": "expansion-119"
+    },
+    {
+     "query": "invoice audit",
+     "result_count": 3,
+     "territory": "transaction-integrity",
+     "cohort": "expansion-119"
+    },
+    {
+     "query": "billing audit",
+     "result_count": 4,
+     "territory": "transaction-integrity",
+     "cohort": "expansion-119"
+    },
+    {
+     "query": "payment idempotency",
+     "result_count": 2,
+     "territory": "transaction-integrity",
+     "cohort": "expansion-119"
+    },
+    {
+     "query": "transaction audit",
+     "result_count": 3,
+     "territory": "transaction-integrity",
+     "cohort": "expansion-119"
+    },
+    {
+     "query": "permission boundary",
+     "result_count": 2,
+     "territory": "autonomous-authority",
+     "cohort": "expansion-119"
+    },
+    {
+     "query": "mcp permissions",
+     "result_count": 1,
+     "territory": "autonomous-authority",
+     "cohort": "expansion-119"
+    },
+    {
+     "query": "memory integrity",
+     "result_count": 5,
+     "territory": "operational-reliability",
+     "cohort": "expansion-119"
+    },
+    {
+     "query": "database migration guard",
+     "result_count": 1,
+     "territory": "operational-reliability",
+     "cohort": "expansion-119"
+    },
+    {
+     "query": "api reliability",
+     "result_count": 5,
+     "territory": "operational-reliability",
+     "cohort": "expansion-119"
+    },
+    {
+     "query": "webhook reliability",
+     "result_count": 3,
+     "territory": "operational-reliability",
+     "cohort": "expansion-119"
+    },
+    {
+     "query": "ai alignment",
+     "result_count": 4,
+     "territory": "agent-governance",
+     "cohort": "expansion-119"
+    }
+   ]
+  },
+  "developing": {
+   "count": 5,
+   "queries": [
+    {
+     "query": "tool permissions",
+     "result_count": 8,
+     "territory": "autonomous-authority",
+     "cohort": "expansion-119"
+    },
+    {
+     "query": "agent authority",
+     "result_count": 9,
+     "territory": "autonomous-authority",
+     "cohort": "expansion-119"
+    },
+    {
+     "query": "compliance evidence",
+     "result_count": 12,
+     "territory": "agent-governance",
+     "cohort": "expansion-119"
+    },
+    {
+     "query": "alignment verification",
+     "result_count": 18,
+     "territory": "agent-governance",
+     "cohort": "expansion-119"
+    },
+    {
+     "query": "model governance",
+     "result_count": 9,
+     "territory": "agent-governance",
+     "cohort": "expansion-119"
+    }
+   ]
+  },
+  "contested": {
+   "count": 3,
+   "queries": [
+    {
+     "query": "permissions",
+     "result_count": 20,
+     "territory": "autonomous-authority",
+     "cohort": "benchmark-31"
+    },
+    {
+     "query": "retry",
+     "result_count": 20,
+     "territory": "transaction-integrity",
+     "cohort": "benchmark-31"
+    },
+    {
+     "query": "governance audit",
+     "result_count": 20,
+     "territory": "agent-governance",
+     "cohort": "expansion-119"
+    }
+   ]
+  },
+  "unknown": {
+   "count": 0,
+   "queries": []
+  }
+ },
+ "first_class_definition": {
+  "thin_emerging": "result_count<=5 (category to develop)",
+  "developing": "6-19 results",
+  "contested": "20 results (API return cap; e.g. retry, permissions, governance audit)"
+ },
+ "territories_baseline": {
+  "transaction-integrity": {
+   "queries": 29,
+   "top5_coverage_pct": 51.7,
+   "top5_slots": 23,
+   "firsts": 9
+  },
+  "agent-governance": {
+   "queries": 29,
+   "top5_coverage_pct": 34.5,
+   "top5_slots": 15,
+   "firsts": 5
+  },
+  "autonomous-authority": {
+   "queries": 30,
+   "top5_coverage_pct": 33.3,
+   "top5_slots": 16,
+   "firsts": 6
+  },
+  "evidence-integrity": {
+   "queries": 32,
+   "top5_coverage_pct": 31.2,
+   "top5_slots": 18,
+   "firsts": 0
+  },
+  "operational-reliability": {
+   "queries": 30,
+   "top5_coverage_pct": 23.3,
+   "top5_slots": 8,
+   "firsts": 4
+  }
+ },
+ "records": {
+  "distribution": [
+   {
+    "id": "downloads",
+    "record": "distribution",
+    "label": "Gross downloads (retrieval events, never users)",
+    "unit": "events",
+    "baseline_dec16": 19294,
+    "current": 19294,
+    "targets_stretch_objectives_not_projections": {
+     "day30": 100000,
+     "day90": 500000
+    },
+    "source": "trust audit row sum / census",
+    "evidence_grade": "Observed",
+    "note": null,
+    "progress_pct_of_day30_objective": 19.29,
+    "progress_pct_of_day90_objective": 3.86
+   },
+   {
+    "id": "installs",
+    "record": "distribution",
+    "label": "Reported installs (best-effort telemetry)",
+    "unit": "installs",
+    "baseline_dec16": 209,
+    "current": 209,
+    "targets_stretch_objectives_not_projections": {
+     "day30": 2000,
+     "day90": 10000
+    },
+    "source": "trust audit row sum / census",
+    "evidence_grade": "Observed",
+    "note": null,
+    "progress_pct_of_day30_objective": 10.45,
+    "progress_pct_of_day90_objective": 2.09
+   },
+   {
+    "id": "firsts_of_150",
+    "record": "distribution",
+    "label": "First-place queries of 150",
+    "unit": "queries",
+    "baseline_dec16": 24,
+    "current": 24,
+    "targets_stretch_objectives_not_projections": {
+     "day30": 45,
+     "day90": 75
+    },
+    "source": "rank ledger",
+    "evidence_grade": "Observed",
+    "note": "Thin/developing/contested split in firsts_by_class; never blended.",
+    "progress_pct_of_day30_objective": 53.33,
+    "progress_pct_of_day90_objective": 32.0
+   },
+   {
+    "id": "top5_queries_of_150",
+    "record": "distribution",
+    "label": "Queries with ARC in top 5, of 150",
+    "unit": "queries",
+    "baseline_dec16": 52,
+    "current": 52,
+    "targets_stretch_objectives_not_projections": {
+     "day30": 85,
+     "day90": 120
+    },
+    "source": "rank ledger",
+    "evidence_grade": "Observed",
+    "note": null,
+    "progress_pct_of_day30_objective": 61.18,
+    "progress_pct_of_day90_objective": 43.33
+   },
+   {
+    "id": "top5_slots",
+    "record": "distribution",
+    "label": "Top-five positions held",
+    "unit": "slots",
+    "baseline_dec16": 80,
+    "current": 80,
+    "targets_stretch_objectives_not_projections": null,
+    "source": "rank ledger",
+    "evidence_grade": "Observed",
+    "note": null
+   },
+   {
+    "id": "clean_pct",
+    "record": "distribution",
+    "label": "Clean scanner verdicts",
+    "unit": "% of catalog",
+    "baseline_dec16": 92.8,
+    "current": 92.8,
+    "targets_stretch_objectives_not_projections": {
+     "day30": 100.0,
+     "day90": 100.0
+    },
+    "source": "trust audit",
+    "evidence_grade": "Observed",
+    "note": null,
+    "progress_pct_of_day30_objective": 92.8,
+    "progress_pct_of_day90_objective": 92.8
+   },
+   {
+    "id": "listings",
+    "record": "distribution",
+    "label": "Published instruments",
+    "unit": "listings",
+    "baseline_dec16": 221,
+    "current": 221,
+    "targets_stretch_objectives_not_projections": null,
+    "source": "trust audit",
+    "evidence_grade": "Observed",
+    "note": "Catalog size is not the growth metric; distinct-needs publishing only."
+   },
+   {
+    "id": "trending_placements",
+    "record": "distribution",
+    "label": "Trending placements",
+    "unit": "slots",
+    "baseline_dec16": 0,
+    "current": 0,
+    "targets_stretch_objectives_not_projections": null,
+    "source": "rank ledger trending",
+    "evidence_grade": "Observed",
+    "note": null
+   },
+   {
+    "id": "alignment_verification_consecutive",
+    "record": "distribution",
+    "label": "Consecutive positions, 'alignment verification'",
+    "unit": "positions",
+    "baseline_dec16": 18,
+    "current": 18,
+    "targets_stretch_objectives_not_projections": null,
+    "source": "rank ledger",
+    "evidence_grade": "Observed",
+    "note": "Category-association asset; defend hourly."
+   },
+   {
+    "id": "pos_downloads",
+    "record": "distribution",
+    "label": "Open Alignment precedent (pos-) downloads",
+    "unit": "events",
+    "baseline_dec16": 11216,
+    "current": 11216,
+    "targets_stretch_objectives_not_projections": null,
+    "source": "trust audit",
+    "evidence_grade": "Observed",
+    "note": "58.1% of baseline downloads; 70.8% of installs; 133/133 clean."
+   },
+   {
+    "id": "pos_installs",
+    "record": "distribution",
+    "label": "Open Alignment precedent (pos-) installs",
+    "unit": "installs",
+    "baseline_dec16": 148,
+    "current": 148,
+    "targets_stretch_objectives_not_projections": null,
+    "source": "trust audit",
+    "evidence_grade": "Observed",
+    "note": "1.32 installs/100 downloads vs 0.76 buyer instruments; investigate age/telemetry before attributing to preference."
+   },
+   {
+    "id": "sustained_firsts_7d_30d",
+    "record": "distribution",
+    "label": "Sustained first-place coverage (7d / 30d)",
+    "unit": "queries",
+    "baseline_dec16": null,
+    "current": null,
+    "targets_stretch_objectives_not_projections": null,
+    "source": "rank-ledger-history.jsonl",
+    "evidence_grade": "Unknown",
+    "note": "Needs 7/30 days of hourly history; unknown until then, never zero."
+   },
+   {
+    "id": "time_to_milestones",
+    "record": "distribution",
+    "label": "Time to 100 listings / 10K / 25K / 100K downloads",
+    "unit": "date",
+    "baseline_dec16": {
+     "listings_100": "between 2026-12-15 (91) and 2026-12-16 (221), exact unknown",
+     "downloads_10k": "2026-12-16",
+     "downloads_25k": null,
+     "downloads_100k": null
+    },
+    "current": null,
+    "targets_stretch_objectives_not_projections": null,
+    "source": "census distribution_days",
+    "evidence_grade": "Derived",
+    "note": null
+   }
+  ],
+  "scientific_adoption": [
+   {
+    "id": "verified_outside_operators_new",
+    "record": "scientific_adoption",
+    "label": "Verified outside operators (new)",
+    "unit": "operators",
+    "baseline_dec16": null,
+    "current": null,
+    "targets_stretch_objectives_not_projections": {
+     "day30": 250,
+     "day90": 2000
+    },
+    "source": "identity loop (not yet joined)",
+    "evidence_grade": "Unknown",
+    "note": "Baseline unknown, not zero. Door actors baseline 13 (census), installer join unknown."
+   },
+   {
+    "id": "independent_implementations_new",
+    "record": "scientific_adoption",
+    "label": "Independent implementations (new)",
+    "unit": "implementations",
+    "baseline_dec16": null,
+    "current": null,
+    "targets_stretch_objectives_not_projections": {
+     "day30": 50,
+     "day90": 250
+    },
+    "source": "alignment-distribution report",
+    "evidence_grade": "Unknown",
+    "note": "Existing verified downstream implementations baseline: 13 (census, Verified). New-count starts at baseline date."
+   },
+   {
+    "id": "values_independently_implemented",
+    "record": "scientific_adoption",
+    "label": "Open Alignment Values independently implemented",
+    "unit": "values",
+    "baseline_dec16": 285,
+    "current": 285,
+    "targets_stretch_objectives_not_projections": null,
+    "source": "census adoption.values_joined",
+    "evidence_grade": "Observed",
+    "note": null
+   },
+   {
+    "id": "external_reproductions",
+    "record": "scientific_adoption",
+    "label": "External reproductions",
+    "unit": "reproductions",
+    "baseline_dec16": null,
+    "current": null,
+    "targets_stretch_objectives_not_projections": null,
+    "source": "examination/receipt doors",
+    "evidence_grade": "Unknown",
+    "note": null
+   },
+   {
+    "id": "new_cases_external_use",
+    "record": "scientific_adoption",
+    "label": "New cases generated through external use",
+    "unit": "cases",
+    "baseline_dec16": null,
+    "current": null,
+    "targets_stretch_objectives_not_projections": null,
+    "source": "register (7,005 cases baseline)",
+    "evidence_grade": "Unknown",
+    "note": "External-use attribution not yet instrumented."
+   },
+   {
+    "id": "outside_contributions",
+    "record": "scientific_adoption",
+    "label": "Improvements contributed by outside actors",
+    "unit": "contributions",
+    "baseline_dec16": null,
+    "current": null,
+    "targets_stretch_objectives_not_projections": null,
+    "source": "commons/GitHub",
+    "evidence_grade": "Unknown",
+    "note": null
+   },
+   {
+    "id": "sustained_verified_use",
+    "record": "scientific_adoption",
+    "label": "Sustained verified use (governing metric)",
+    "unit": "verified executions / active actors",
+    "baseline_dec16": null,
+    "current": null,
+    "targets_stretch_objectives_not_projections": null,
+    "source": "identity loop + receipt doors",
+    "evidence_grade": "Unknown",
+    "note": "GOVERNS whenever download growth conflicts with utility growth.",
+    "governing_metric": true
+   }
+  ],
+  "economic": [
+   {
+    "id": "paying_customers_new",
+    "record": "economic",
+    "label": "Paying customers (new)",
+    "unit": "customers",
+    "baseline_dec16": null,
+    "current": null,
+    "targets_stretch_objectives_not_projections": {
+     "day30": 100,
+     "day90": 1000
+    },
+    "source": "money doors",
+    "evidence_grade": "Unknown",
+    "note": "Baseline revenue $0 / paid checks 0 observed (census); customer count itself unknown, not assumed zero."
+   },
+   {
+    "id": "revenue_usd_cumulative",
+    "record": "economic",
+    "label": "Revenue cumulative",
+    "unit": "USD",
+    "baseline_dec16": 0,
+    "current": 0,
+    "targets_stretch_objectives_not_projections": null,
+    "source": "census economy",
+    "evidence_grade": "Observed",
+    "note": null
+   },
+   {
+    "id": "verified_consequential_operations",
+    "record": "economic",
+    "label": "Verified consequential operations",
+    "unit": "operations",
+    "baseline_dec16": null,
+    "current": null,
+    "targets_stretch_objectives_not_projections": null,
+    "source": "receipt doors",
+    "evidence_grade": "Unknown",
+    "note": "Proxies observed, not blended: 28 free checks, 306 examination MCP calls, 2 filings."
+   },
+   {
+    "id": "repeat_paying_customers",
+    "record": "economic",
+    "label": "Repeat paying customers",
+    "unit": "customers",
+    "baseline_dec16": null,
+    "current": null,
+    "targets_stretch_objectives_not_projections": null,
+    "source": "money doors",
+    "evidence_grade": "Unknown",
+    "note": null
+   },
+   {
+    "id": "gross_governed_value_usd",
+    "record": "economic",
+    "label": "Gross Governed Value",
+    "unit": "USD",
+    "baseline_dec16": null,
+    "current": null,
+    "targets_stretch_objectives_not_projections": null,
+    "source": "census computation",
+    "evidence_grade": "Unknown",
+    "note": "Measurable only via joined receipts (GGV v1)."
+   },
+   {
+    "id": "verified_economic_benefit_usd",
+    "record": "economic",
+    "label": "Independently demonstrated economic benefit",
+    "unit": "USD",
+    "baseline_dec16": null,
+    "current": null,
+    "targets_stretch_objectives_not_projections": null,
+    "source": "census economy",
+    "evidence_grade": "Unknown",
+    "note": null
+   },
+   {
+    "id": "revenue_per_instrument",
+    "record": "economic",
+    "label": "Revenue per instrument",
+    "unit": "USD/listing",
+    "baseline_dec16": 0.0,
+    "current": 0.0,
+    "targets_stretch_objectives_not_projections": null,
+    "source": "derived revenue/listings",
+    "evidence_grade": "Derived",
+    "note": null
+   },
+   {
+    "id": "revenue_per_validated_property",
+    "record": "economic",
+    "label": "Revenue per validated property",
+    "unit": "USD/property",
+    "baseline_dec16": null,
+    "current": null,
+    "targets_stretch_objectives_not_projections": null,
+    "source": "derived, denominator unvalidated",
+    "evidence_grade": "Unknown",
+    "note": null
+   }
+  ],
+  "institutional_productivity": [
+   {
+    "id": "failure_to_instrument_time",
+    "record": "institutional_productivity",
+    "label": "Time from observed failure to published instrument",
+    "unit": "hours (median)",
+    "baseline_dec16": null,
+    "current": null,
+    "targets_stretch_objectives_not_projections": null,
+    "source": "case/instrument timestamps (not yet joined)",
+    "evidence_grade": "Unknown",
+    "note": "Research velocity. Needs failure-observed and publish timestamps per instrument; publish cadence alone (91->221 listings Dec 15-16) is not this metric."
+   },
+   {
+    "id": "validated_properties_per_100_cases",
+    "record": "institutional_productivity",
+    "label": "Validated properties per 100 examined cases",
+    "unit": "properties/100 cases",
+    "baseline_dec16": null,
+    "current": null,
+    "targets_stretch_objectives_not_projections": null,
+    "source": "examination record + register (7,005 cases baseline)",
+    "evidence_grade": "Unknown",
+    "note": "Knowledge production. 350 OAV values and 556 record entries are stocks, not a validated-per-examined rate; denominator definition required."
+   },
+   {
+    "id": "instruments_per_validated_property",
+    "record": "institutional_productivity",
+    "label": "Instruments produced per validated property",
+    "unit": "instruments/property",
+    "baseline_dec16": null,
+    "current": null,
+    "targets_stretch_objectives_not_projections": null,
+    "source": "catalog 221 / validated-property count",
+    "evidence_grade": "Unknown",
+    "note": "Research reuse. Denominator unvalidated; 221 listings / 350 values is a stock ratio, not reuse evidence."
+   },
+   {
+    "id": "independent_implementations_per_property",
+    "record": "institutional_productivity",
+    "label": "Independent implementations per property",
+    "unit": "implementations/property",
+    "baseline_dec16": null,
+    "current": null,
+    "targets_stretch_objectives_not_projections": null,
+    "source": "alignment-distribution report",
+    "evidence_grade": "Unknown",
+    "note": "External utility. 13 verified downstream implementations exist (census); per-property attribution not yet joined."
+   },
+   {
+    "id": "verified_outputs_per_1000_usd",
+    "record": "institutional_productivity",
+    "label": "Verified outputs per $1,000 of expenditure",
+    "unit": "outputs/$1,000",
+    "baseline_dec16": null,
+    "current": null,
+    "targets_stretch_objectives_not_projections": null,
+    "source": "expenditure ledger (not in records inputs)",
+    "evidence_grade": "Unknown",
+    "note": "Capital efficiency. No expenditure series in current inputs; do not infer from revenue $0."
+   },
+   {
+    "id": "human_hours_per_accepted_contribution",
+    "record": "institutional_productivity",
+    "label": "Human hours per accepted contribution",
+    "unit": "hours/contribution",
+    "baseline_dec16": null,
+    "current": null,
+    "targets_stretch_objectives_not_projections": null,
+    "source": "operator time log (not yet kept)",
+    "evidence_grade": "Unknown",
+    "note": "Autonomous leverage. Requires honest human-hours accounting incl. Ricky + seats' human direction; agent compute is not human hours."
+   },
+   {
+    "id": "examined_case_reuse",
+    "record": "institutional_productivity",
+    "label": "Previously examined cases reused in new work",
+    "unit": "cases reused / %",
+    "baseline_dec16": null,
+    "current": null,
+    "targets_stretch_objectives_not_projections": null,
+    "source": "record citation/reuse join",
+    "evidence_grade": "Unknown",
+    "note": "Institutional memory. 133 pos- precedents distributed (11,216 dl) is distribution, not measured reuse in new work."
+   },
+   {
+    "id": "recursive_capabilities_from_experience",
+    "record": "institutional_productivity",
+    "label": "New capabilities attributable to prior experience",
+    "unit": "capabilities",
+    "baseline_dec16": null,
+    "current": null,
+    "targets_stretch_objectives_not_projections": null,
+    "source": "self-examination / correction records",
+    "evidence_grade": "Unknown",
+    "note": "Recursive improvement. Candidate properties from self-examination are candidates only until examined; attribution standard required."
+   },
+   {
+    "id": "revenue_per_research_cohort",
+    "record": "institutional_productivity",
+    "label": "Revenue generated per research cohort",
+    "unit": "USD/cohort",
+    "baseline_dec16": null,
+    "current": null,
+    "targets_stretch_objectives_not_projections": null,
+    "source": "money doors + cohort attribution",
+    "evidence_grade": "Unknown",
+    "note": "Economic productivity. Revenue $0 observed baseline; cohort attribution unbuilt. Never double-count economic-record revenue."
+   }
+  ]
+ },
+ "daily_requirements": {
+  "note": "Required average daily gain if stretch objectives are to be met; Days 31-90 assumes Day-30 objective achieved. Objectives, not projections.",
+  "through_day30": {
+   "downloads_per_day": 2690,
+   "installs_per_day": 59.7,
+   "new_verified_operators_per_day": 8.3,
+   "new_independent_implementations_per_day": 1.7,
+   "new_paying_customers_per_day": 3.3
+  },
+  "days31_to_90": {
+   "downloads_per_day": 6667,
+   "installs_per_day": 133.3,
+   "new_verified_operators_per_day": 29.2,
+   "new_independent_implementations_per_day": 3.3,
+   "new_paying_customers_per_day": 15
+  },
+  "install_efficiency_installs_per_100_downloads": {
+   "current_dec16": 1.08,
+   "day30_objective": 2.0,
+   "day90_objective": 2.0,
+   "required_cumulative_improvement_pct": 85,
+   "note": "209/19,294 = 1.08; 2,000/100,000 and 10,000/500,000 = 2.00. Improving the post-discovery experience matters as much as expanding discovery. Ratio is reported installs per retrieval events (automation + incomplete telemetry inside), not a true conversion rate."
+  }
+ },
+ "plateau_protocol": {
+  "rule": "Every unexpected plateau triggers a same-day investigation. The cause remains unknown until evidence establishes it; flatness is never explained away and never pre-diagnosed.",
+  "trigger": "Any governing/KPI series flat or falling vs its required daily gain (downloads, installs, firsts/top5 coverage, clean %, verified use) on a daily records.py check, or hourly rank slip out of top 5 on a benchmark query.",
+  "same_day_checklist": [
+   {
+    "cause_candidate": "measurement_delay",
+    "check": "Input timestamps (rank ledger/trust audit/census) fresh? Sync lag vs platform counters? Re-pull before concluding."
+   },
+   {
+    "cause_candidate": "platform_behavior_change",
+    "check": "Search/trending/scan behavior shifted? Compare benchmark-31 vs expansion-119; check result_count and scan verdict flips."
+   },
+   {
+    "cause_candidate": "automated_retrieval_pattern",
+    "check": "Downloads move without installs/actors? Cohort split pos- vs buyer; automation share re-audit (~37% baseline)."
+   },
+   {
+    "cause_candidate": "insufficient_search_demand",
+    "check": "Ranks held but query volume thin? Thin vs contested firsts; low competition may mean limited demand, not emerging category."
+   },
+   {
+    "cause_candidate": "weak_product_relevance",
+    "check": "Face-block/trigger mismatch, wrong territory, duplicate listings? A/B cohort read; willingness to find insufficient demand is a competitive advantage \u2014 redirect resources."
+   },
+   {
+    "cause_candidate": "trust_barrier",
+    "check": "Suspicious scan verdicts, assurance exceeding evidence, missing transparency disclosures on the affected listings."
+   },
+   {
+    "cause_candidate": "installation_friction",
+    "check": "Install CTA, login requirement, setup/env prerequisites, zero-setup pass status; marginal install rate vs 1.18% baseline."
+   },
+   {
+    "cause_candidate": "limited_repeat_utility",
+    "check": "Installs without return executions/receipts; sustained verified use flat while downloads rise = governing-metric violation."
+   }
+  ],
+  "output": "Same-day plateau note: series, required vs observed gain, checklist evidence per candidate, cause established or explicitly still unknown, resource redirect decision."
+ },
+ "daily_wiring": [
+  "hourly: rank-ledger.py (cron clawhub-rank-ledger-1h) -> data/rank-ledger-latest.json",
+  "6h: census-gen2/census.py -> census.json (downloads/installs/actors/revenue)",
+  "on remediation + weekly: trust-audit.py -> trust-audit-*.json (clean %)",
+  "daily: records.py --check -> records.json; alert if benchmark top5 coverage or firsts fall, clean% falls, or downloads rise while sustained verified use is flat/unknown"
+ ]
+}

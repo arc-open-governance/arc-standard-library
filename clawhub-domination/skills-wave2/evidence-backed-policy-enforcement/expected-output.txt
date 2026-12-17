@@ -1,0 +1,5 @@
+Evidence-Backed Policy Enforcement demo
+- send-external requires approval-receipt: ALLOW (evidence rcpt-123)
+- publish-claim requires source-citation: INSUFFICIENT_EVIDENCE — action held, not passed
+- delete-data requires retention-check: ALLOW (evidence rcpt-456)
+Verdict: REVIEW — 2 enforced with evidence, 1 held; missing evidence never counts as a pass

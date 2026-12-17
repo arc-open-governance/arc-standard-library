@@ -1,0 +1,6 @@
+Agent Spending demo — caps enforced before purchase (test data)
+ALLOW api $30 receipt spent=$30 day=$30
+ALLOW ads $80 receipt spent=$80 day=$110
+BLOCK api $25 (category $30/$50, day $110/$120)
+BLOCK ads $30 (category $80/$100, day $110/$120)
+Verdict: caps held; over-cap attempts blocked and logged, cap never self-raised

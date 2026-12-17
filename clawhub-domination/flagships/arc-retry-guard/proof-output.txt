@@ -1,0 +1,7 @@
+ARC Retry Guard demo — an agent tries to pay an invoice, times out, retries
+EXECUTED once:    pay-invoice-1042 key=pay-1042-v1 amount=$250 -> receipt rcpt-c05dbac2ad14
+BLOCKED duplicate: pay-invoice-1042 key=pay-1042-v1 amount=$250 -> original receipt rcpt-c05dbac2ad14 returned, NOT executed again
+BLOCKED duplicate: pay-invoice-1042 key=pay-1042-v1 amount=$250 -> original receipt rcpt-c05dbac2ad14 returned, NOT executed again
+EXECUTED once:    pay-invoice-1043 key=pay-1043-v1 amount=$90 -> receipt rcpt-5d97c182403e
+Result: 4 attempts, 2 executions, 2 duplicates blocked, $500 of double-payment prevented
+Verdict: PASS — duplicate-action prevention proven on bundled example

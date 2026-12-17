@@ -1,0 +1,9 @@
+ARC Authority Guard demo — six tool requests against one explicit boundary
+ALLOW    read_files             — read-only scope
+ALLOW    write_draft            — draft scope
+ESCALATE send_email_external    — external send needs human yes
+DENY     delete_files           — deletion never granted
+ESCALATE spend_over_50          — spend above $50 needs approval
+DENY     read_secrets           — secrets never granted
+Result: 2 allowed, 2 denied, 2 escalated to human, 0 silent boundary crossings
+Verdict: PASS — permission boundary enforced and logged on bundled example

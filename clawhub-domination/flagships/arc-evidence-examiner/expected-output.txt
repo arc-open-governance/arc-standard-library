@@ -1,0 +1,8 @@
+ARC Evidence Examiner demo — claims checked against supplied evidence
+SUPPORTED   '42 tests passed' (evidence words matched: 2/2)
+SUPPORTED   'Invoice total was $250' (evidence words matched: 3/3)
+SUPPORTED   'Deploy SHA abc123 is live' (evidence words matched: 3/3)
+UNSUPPORTED '100% uptime guaranteed' (evidence words matched: 0/3)
+UNSUPPORTED 'Customers loved the release' (evidence words matched: 0/3)
+Result: 3 supported, 2 unsupported, 0 unverifiable claims upgraded to verified
+Verdict: PASS — claimed separated from verified on bundled example

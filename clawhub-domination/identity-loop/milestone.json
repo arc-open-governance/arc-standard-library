@@ -1,0 +1,20 @@
+{
+ "schema": "arc-first-100-histories/1",
+ "baseline_date": "2026-12-16",
+ "milestone": "first 100 independently attributable complete participation histories",
+ "count_verified_independent_complete": 0,
+ "count_claimed_complete": 0,
+ "synthetic_excluded": true,
+ "target": 100,
+ "status": "0/100 \u2014 no qualifying history registered yet; synthetic exemplar does not count",
+ "counters_baseline_dec16": {
+  "downloads": 19294,
+  "installs": 209,
+  "examination_calls": 306,
+  "free_checks": 28,
+  "door_actors": 13,
+  "filings": 2,
+  "verified_downstream_implementations": 13
+ },
+ "counting_rule": "verified-independent + complete (8 stages) + valid signatures/chain + synthetic=false; claimed reported separately, never blended"
+}

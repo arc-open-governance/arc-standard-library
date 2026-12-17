@@ -1,0 +1,97 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "description": "Unknown is null, never zero. Downloads are retrieval events, never users. Targets are stretch objectives, not projections. Sustained verified use is the governing metric.",
+ "properties": {
+  "baseline_date": {
+   "const": "2026-12-16"
+  },
+  "firsts_by_class": {
+   "description": "Thin (<=5 results) vs developing (6-19) vs contested (20, API cap) firsts; reported separately, never blended.",
+   "required": [
+    "thin_emerging",
+    "developing",
+    "contested"
+   ],
+   "type": "object"
+  },
+  "records": {
+   "additionalProperties": {
+    "items": {
+     "properties": {
+      "evidence_grade": {
+       "enum": [
+        "Observed",
+        "Verified",
+        "Derived",
+        "Estimated",
+        "Unknown"
+       ]
+      },
+      "targets_stretch_objectives_not_projections": {
+       "properties": {
+        "day30": {
+         "type": "number"
+        },
+        "day90": {
+         "type": "number"
+        }
+       },
+       "type": [
+        "object",
+        "null"
+       ]
+      }
+     },
+     "required": [
+      "id",
+      "record",
+      "label",
+      "unit",
+      "baseline_dec16",
+      "current",
+      "source",
+      "evidence_grade"
+     ],
+     "type": "object"
+    },
+    "type": "array"
+   },
+   "required": [
+    "distribution",
+    "scientific_adoption",
+    "economic",
+    "institutional_productivity"
+   ],
+   "type": "object"
+  },
+  "schema": {
+   "const": "arc-four-records/1"
+  },
+  "daily_requirements": {
+   "type": "object",
+   "description": "Required average daily gains implied by stretch objectives (objectives, not projections) + install efficiency 1.08->2.00 installs/100 downloads."
+  },
+  "plateau_protocol": {
+   "type": "object",
+   "description": "Same-day plateau investigation; cause unknown until evidence establishes it."
+  }
+ },
+ "required": [
+  "schema",
+  "generated_at_utc",
+  "baseline_date",
+  "day30_date",
+  "day90_date",
+  "discipline",
+  "inputs",
+  "baseline_dec16",
+  "current",
+  "firsts_by_class",
+  "records",
+  "daily_wiring",
+  "daily_requirements",
+  "plateau_protocol"
+ ],
+ "title": "arc-four-records/1",
+ "type": "object"
+}

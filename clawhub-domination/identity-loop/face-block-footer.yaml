@@ -1,0 +1,24 @@
+# Face-block footer v3 — identity-loop addition (every listing)
+# Human line above footer: "Optional: register a signed participation
+# receipt and build standing — your key stays yours, no account, no tracking."
+arc_checked_skill:
+  category: checked-agent-skills
+  claim: "Generic skills do the task. ARC skills check the work before it counts."
+  tier: listed | checked | examined | record-standing  # exactly one, receipt-backed
+  install: clawhub install @arc-open-governance/{slug}  # log in first
+  free_check: https://arcopengovernance.org/desk#free-check
+  receipt: ed25519-signed; optional pseudonymous registration; key stays yours
+  participation:
+    schema: arc-participation-receipt/1
+    voluntary: true            # never required to use this instrument
+    tracking: none             # no IP/UA/device fields exist in the schema
+    events: [discover, install, apply-value, failure, evidence, examination, correction, return]
+    register: https://arcopengovernance.org/desk#free-check  # door binds receipt id
+    milestone: first-100-complete-participation-histories  # honest count in milestone.json
+  record: https://arcopengovernance.org/consequences  # 556 entries, 261 contributors
+  register: https://arcopengovernance.org/start-here  # 2,671 agents, 7,005 cases
+  examine: https://arcopengovernance.org/examine  # free bench; 48h exam $600 after proof
+  values: [{value_ids}]      # real ids only, or omit; never invent
+  evidence: [{case_refs}]    # real refs only, or omit; never invent
+  open_alignment: published values, portable receipts, standing by evidence; no single owner
+  claim_discipline: claimed-never-blended-with-verified; downloads-never-users

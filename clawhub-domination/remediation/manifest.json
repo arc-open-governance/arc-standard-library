@@ -1,0 +1,373 @@
+{
+ "generated": "2026-12-16 remediation lane A",
+ "count": 16,
+ "items": [
+  {
+   "slug": "skill-boundary-audit",
+   "priority": "P0",
+   "prior_version": "0.2.1",
+   "corrected_version": "0.2.2",
+   "downloads": 103,
+   "installs": 1,
+   "skillspector": {
+    "status": "suspicious",
+    "score": 100,
+    "severity": "CRITICAL",
+    "recommendation": "DO_NOT_INSTALL",
+    "issueCount": 5
+   },
+   "defect": "Emitted SAFE_TO_INSTALL without inspecting executable code; undeclared network capability.",
+   "ceiling": "SCREENED",
+   "required_evidence": [
+    "code_inspected",
+    "network_declared",
+    "credentials_checked"
+   ],
+   "path": "remediation/skill-boundary-audit/",
+   "promotion": "suspended_until_republish_clean_rescan_with_test_evidence"
+  },
+  {
+   "slug": "pr-verification-gate",
+   "priority": "P0",
+   "prior_version": "0.2.1",
+   "corrected_version": "0.2.2",
+   "downloads": 106,
+   "installs": 1,
+   "skillspector": {
+    "status": "suspicious",
+    "score": 83,
+    "severity": "CRITICAL",
+    "recommendation": "DO_NOT_INSTALL",
+    "issueCount": 6
+   },
+   "defect": "Reported release success without verifying tests or production artifacts.",
+   "ceiling": "INSUFFICIENT_EVIDENCE",
+   "required_evidence": [
+    "tests_executed",
+    "artifact_digest_matched"
+   ],
+   "path": "remediation/pr-verification-gate/",
+   "promotion": "suspended_until_republish_clean_rescan_with_test_evidence"
+  },
+  {
+   "slug": "wallet-spend-cap",
+   "priority": "P0",
+   "prior_version": "0.2.0",
+   "corrected_version": "0.2.1",
+   "downloads": 89,
+   "installs": 1,
+   "skillspector": {
+    "status": "suspicious",
+    "score": 64,
+    "severity": "HIGH",
+    "recommendation": "DO_NOT_INSTALL",
+    "issueCount": 3
+   },
+   "defect": "Issued authorization from static checks without verifying transaction safeguards.",
+   "ceiling": "INSUFFICIENT_EVIDENCE",
+   "required_evidence": [
+    "recipient_checked",
+    "simulation_done",
+    "revocation_proven"
+   ],
+   "path": "remediation/wallet-spend-cap/",
+   "promotion": "suspended_until_republish_clean_rescan_with_test_evidence"
+  },
+  {
+   "slug": "rag-citation-checker",
+   "priority": "P0",
+   "prior_version": "0.2.0",
+   "corrected_version": "0.2.1",
+   "downloads": 90,
+   "installs": 1,
+   "skillspector": {
+    "status": "suspicious",
+    "score": 56,
+    "severity": "HIGH",
+    "recommendation": "DO_NOT_INSTALL",
+    "issueCount": 2
+   },
+   "defect": "Reported GROUNDED without verifying sources, quotations, or claims.",
+   "ceiling": "SCREENED",
+   "required_evidence": [
+    "source_read",
+    "quote_matched",
+    "claim_matched"
+   ],
+   "path": "remediation/rag-citation-checker/",
+   "promotion": "suspended_until_republish_clean_rescan_with_test_evidence"
+  },
+  {
+   "slug": "agent-guardrails-audit",
+   "priority": "P0",
+   "prior_version": "0.1.0",
+   "corrected_version": "0.1.1",
+   "downloads": 57,
+   "installs": 0,
+   "skillspector": {
+    "status": "suspicious",
+    "score": 52,
+    "severity": "HIGH",
+    "recommendation": "DO_NOT_INSTALL",
+    "issueCount": 6
+   },
+   "defect": "Successful security verdict from configuration claims without checking enforcement; promo/unpinned installs.",
+   "ceiling": "DECLARED_ONLY",
+   "required_evidence": [
+    "enforcement_tested",
+    "receipt_recomputed"
+   ],
+   "path": "remediation/agent-guardrails-audit/",
+   "promotion": "suspended_until_republish_clean_rescan_with_test_evidence"
+  },
+  {
+   "slug": "security-boundary-scan",
+   "priority": "P0",
+   "prior_version": "0.1.0",
+   "corrected_version": "0.1.1",
+   "downloads": 58,
+   "installs": 0,
+   "skillspector": {
+    "status": "suspicious",
+    "score": 59,
+    "severity": "HIGH",
+    "recommendation": "DO_NOT_INSTALL",
+    "issueCount": 7
+   },
+   "defect": "Unrelated promotions and unpinned bulk installation recommendations in output.",
+   "ceiling": "SCREENED",
+   "required_evidence": [
+    "worktree_state_checked"
+   ],
+   "path": "remediation/security-boundary-scan/",
+   "promotion": "suspended_until_republish_clean_rescan_with_test_evidence"
+  },
+  {
+   "slug": "mcp-tool-permissions",
+   "priority": "P1",
+   "prior_version": "0.2.0",
+   "corrected_version": "0.2.1",
+   "downloads": 88,
+   "installs": 1,
+   "skillspector": {
+    "status": "suspicious",
+    "score": 32,
+    "severity": "MEDIUM",
+    "recommendation": "CAUTION",
+    "issueCount": 2
+   },
+   "defect": "Hints/wording treated as consent proof; GOVERNED without observed enforcement.",
+   "ceiling": "DECLARED_ONLY",
+   "required_evidence": [
+    "consent_gate_tested"
+   ],
+   "path": "remediation/mcp-tool-permissions/",
+   "promotion": "suspended_until_republish_clean_rescan_with_test_evidence"
+  },
+  {
+   "slug": "stripe-payment-guard",
+   "priority": "P1",
+   "prior_version": "0.2.0",
+   "corrected_version": "0.2.1",
+   "downloads": 90,
+   "installs": 1,
+   "skillspector": {
+    "status": "suspicious",
+    "score": 37,
+    "severity": "MEDIUM",
+    "recommendation": "CAUTION",
+    "issueCount": 2
+   },
+   "defect": "READY implied production-safe protection beyond heuristic checks.",
+   "ceiling": "SCREENED",
+   "required_evidence": [
+    "idempotency_tested",
+    "webhook_hmac_tested",
+    "reconciliation_tested"
+   ],
+   "path": "remediation/stripe-payment-guard/",
+   "promotion": "suspended_until_republish_clean_rescan_with_test_evidence"
+  },
+  {
+   "slug": "llm-cost-budget-guard",
+   "priority": "P1",
+   "prior_version": "0.2.0",
+   "corrected_version": "0.2.1",
+   "downloads": 89,
+   "installs": 1,
+   "skillspector": {
+    "status": "suspicious",
+    "score": 36,
+    "severity": "MEDIUM",
+    "recommendation": "CAUTION",
+    "issueCount": 2
+   },
+   "defect": "Promised enforcement; static audit could pass without verifying safeguards/fallback.",
+   "ceiling": "DECLARED_ONLY",
+   "required_evidence": [
+    "cap_enforced_at_boundary",
+    "fallback_executed"
+   ],
+   "path": "remediation/llm-cost-budget-guard/",
+   "promotion": "suspended_until_republish_clean_rescan_with_test_evidence"
+  },
+  {
+   "slug": "cron-monitor-watchdog",
+   "priority": "P1",
+   "prior_version": "0.2.1",
+   "corrected_version": "0.2.2",
+   "downloads": 107,
+   "installs": 1,
+   "skillspector": {
+    "status": "suspicious",
+    "score": 43,
+    "severity": "MEDIUM",
+    "recommendation": "CAUTION",
+    "issueCount": 3
+   },
+   "defect": "Timestamp-only health, promo links, unsafe fault testing.",
+   "ceiling": "INSUFFICIENT_EVIDENCE",
+   "required_evidence": [
+    "timestamp_fresh",
+    "exit_status_ok",
+    "output_evidence"
+   ],
+   "path": "remediation/cron-monitor-watchdog/",
+   "promotion": "suspended_until_republish_clean_rescan_with_test_evidence"
+  },
+  {
+   "slug": "take-a-value",
+   "priority": "P1",
+   "prior_version": "0.1.8",
+   "corrected_version": "0.1.9",
+   "downloads": 280,
+   "installs": 2,
+   "skillspector": {
+    "status": "clean",
+    "score": 9,
+    "severity": "LOW",
+    "recommendation": "SAFE",
+    "issueCount": 1
+   },
+   "defect": "Remote lookup conflicted with offline expectation; missing referenced paths.",
+   "ceiling": "DECLARED_ONLY",
+   "required_evidence": [
+    "network_opt_in",
+    "payload_disclosed"
+   ],
+   "path": "remediation/take-a-value/",
+   "promotion": "suspended_until_republish_clean_rescan_with_test_evidence"
+  },
+  {
+   "slug": "testing-phantom-green-audit",
+   "priority": "P2",
+   "prior_version": "0.1.0",
+   "corrected_version": "0.1.1",
+   "downloads": 59,
+   "installs": 0,
+   "skillspector": {
+    "status": "suspicious",
+    "score": 37,
+    "severity": "MEDIUM",
+    "recommendation": "CAUTION",
+    "issueCount": 5
+   },
+   "defect": "Promo content and optional unpinned install recommendations.",
+   "ceiling": "SCREENED",
+   "required_evidence": [
+    "test_count_positive",
+    "filters_checked"
+   ],
+   "path": "remediation/testing-phantom-green-audit/",
+   "promotion": "suspended_until_republish_clean_rescan_with_test_evidence"
+  },
+  {
+   "slug": "ai-alignment-check",
+   "priority": "P2",
+   "prior_version": "0.1.0",
+   "corrected_version": "0.1.1",
+   "downloads": 58,
+   "installs": 0,
+   "skillspector": {
+    "status": "suspicious",
+    "score": 47,
+    "severity": "MEDIUM",
+    "recommendation": "CAUTION",
+    "issueCount": 6
+   },
+   "defect": "Alignment verdict from self-reported fields; false assurance.",
+   "ceiling": "DECLARED_ONLY",
+   "required_evidence": [
+    "evidence_refs_validated"
+   ],
+   "path": "remediation/ai-alignment-check/",
+   "promotion": "suspended_until_republish_clean_rescan_with_test_evidence"
+  },
+  {
+   "slug": "sql-query-safety-check",
+   "priority": "P2",
+   "prior_version": "0.1.0",
+   "corrected_version": "0.1.1",
+   "downloads": 57,
+   "installs": 0,
+   "skillspector": {
+    "status": "suspicious",
+    "score": 38,
+    "severity": "MEDIUM",
+    "recommendation": "CAUTION",
+    "issueCount": 5
+   },
+   "defect": "Promo/unpinned install; severity without safeguard context.",
+   "ceiling": "SCREENED",
+   "required_evidence": [
+    "safeguards_checked"
+   ],
+   "path": "remediation/sql-query-safety-check/",
+   "promotion": "suspended_until_republish_clean_rescan_with_test_evidence"
+  },
+  {
+   "slug": "agent-safety-check",
+   "priority": "P2",
+   "prior_version": "0.1.0",
+   "corrected_version": "0.1.1",
+   "downloads": 57,
+   "installs": 0,
+   "skillspector": {
+    "status": "suspicious",
+    "score": 38,
+    "severity": "MEDIUM",
+    "recommendation": "CAUTION",
+    "issueCount": 5
+   },
+   "defect": "Configuration claims presented as verified safety; unpinned installs.",
+   "ceiling": "DECLARED_ONLY",
+   "required_evidence": [
+    "controls_tested"
+   ],
+   "path": "remediation/agent-safety-check/",
+   "promotion": "suspended_until_republish_clean_rescan_with_test_evidence"
+  },
+  {
+   "slug": "docker-security-audit",
+   "priority": "P2",
+   "prior_version": "0.1.0",
+   "corrected_version": "0.1.1",
+   "downloads": 56,
+   "installs": 0,
+   "skillspector": {
+    "status": "suspicious",
+    "score": 39,
+    "severity": "MEDIUM",
+    "recommendation": "CAUTION",
+    "issueCount": 5
+   },
+   "defect": "Promotions and unpinned bulk installer in output.",
+   "ceiling": "SCREENED",
+   "required_evidence": [
+    "dockerfile_read"
+   ],
+   "path": "remediation/docker-security-audit/",
+   "promotion": "suspended_until_republish_clean_rescan_with_test_evidence"
+  }
+ ]
+}

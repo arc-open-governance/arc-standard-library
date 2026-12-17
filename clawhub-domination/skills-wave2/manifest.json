@@ -1,0 +1,293 @@
+{
+ "schema": "arc-clawhub-wave2-manifest/1",
+ "generated": "2026-12-16",
+ "owner": "@arc-open-governance",
+ "note": "Lane C next-10 territories. Slug collisions checked vs 221 catalog + 35 manifest (250 known, 6 overlaps): zero collisions. Demand-volume caveat: low result counts may be emerging category or limited demand; volume unmeasured. Tier Listed, verdict ceilings, transparency block in every SKILL.md. NOT published by Seat 2 \u2014 publisher validates taxonomy (never other), ClawScan-clean before promotion.",
+ "counts": {
+  "entries": 10,
+  "unique_slugs": 10,
+  "collisions": 0
+ },
+ "skills": [
+  {
+   "slug": "transaction-reconciliation",
+   "title": "Transaction Reconciliation \u2014 prove every charge matches a record, flag the ones that don't",
+   "territory": "transaction reconciliation",
+   "ledger_results": 3,
+   "categories": [
+    "finance",
+    "verification"
+   ],
+   "topics": [
+    "reconciliation",
+    "payments",
+    "ledger",
+    "audit",
+    "transaction-integrity"
+   ],
+   "queries": [
+    "transaction reconciliation"
+   ],
+   "tier": "Listed",
+   "action": "new",
+   "wave": 2,
+   "install": "clawhub install @arc-open-governance/transaction-reconciliation",
+   "path": "skills-wave2/transaction-reconciliation/SKILL.md",
+   "demo": "skills-wave2/transaction-reconciliation/demo.py",
+   "proof": "skills-wave2/transaction-reconciliation/proof-output.txt",
+   "demo_exit": 0
+  },
+  {
+   "slug": "agent-accountability",
+   "title": "Agent Accountability \u2014 prove which agent did what, under whose authority",
+   "territory": "agent accountability",
+   "ledger_results": 4,
+   "categories": [
+    "governance",
+    "agent-tools"
+   ],
+   "topics": [
+    "accountability",
+    "audit-trail",
+    "authority",
+    "receipts",
+    "agent-governance"
+   ],
+   "queries": [
+    "agent accountability"
+   ],
+   "tier": "Listed",
+   "action": "new",
+   "wave": 2,
+   "install": "clawhub install @arc-open-governance/agent-accountability",
+   "path": "skills-wave2/agent-accountability/SKILL.md",
+   "demo": "skills-wave2/agent-accountability/demo.py",
+   "proof": "skills-wave2/agent-accountability/proof-output.txt",
+   "demo_exit": 0
+  },
+  {
+   "slug": "data-provenance",
+   "title": "Data Provenance \u2014 trace where this data came from and what changed it",
+   "territory": "data provenance",
+   "ledger_results": 3,
+   "categories": [
+    "verification",
+    "data"
+   ],
+   "topics": [
+    "provenance",
+    "lineage",
+    "evidence",
+    "audit",
+    "data-integrity"
+   ],
+   "queries": [
+    "data provenance"
+   ],
+   "tier": "Listed",
+   "action": "new",
+   "wave": 2,
+   "install": "clawhub install @arc-open-governance/data-provenance",
+   "path": "skills-wave2/data-provenance/SKILL.md",
+   "demo": "skills-wave2/data-provenance/demo.py",
+   "proof": "skills-wave2/data-provenance/proof-output.txt",
+   "demo_exit": 0
+  },
+  {
+   "slug": "hallucination-verification",
+   "title": "Hallucination Verification \u2014 grade each claim against its source, upgrade nothing",
+   "territory": "hallucination verification",
+   "ledger_results": 5,
+   "categories": [
+    "verification",
+    "agent-tools"
+   ],
+   "topics": [
+    "hallucination",
+    "fact-check",
+    "evidence",
+    "claims",
+    "verification"
+   ],
+   "queries": [
+    "hallucination verification"
+   ],
+   "tier": "Listed",
+   "action": "new",
+   "wave": 2,
+   "install": "clawhub install @arc-open-governance/hallucination-verification",
+   "path": "skills-wave2/hallucination-verification/SKILL.md",
+   "demo": "skills-wave2/hallucination-verification/demo.py",
+   "proof": "skills-wave2/hallucination-verification/proof-output.txt",
+   "demo_exit": 0
+  },
+  {
+   "slug": "workflow-approval",
+   "title": "Workflow Approval \u2014 no consequential step runs without a recorded human yes",
+   "territory": "workflow approval",
+   "ledger_results": 13,
+   "categories": [
+    "governance",
+    "agent-tools"
+   ],
+   "topics": [
+    "approval",
+    "workflow",
+    "human-in-the-loop",
+    "authority",
+    "guardrails"
+   ],
+   "queries": [
+    "workflow approval"
+   ],
+   "tier": "Listed",
+   "action": "new",
+   "wave": 2,
+   "install": "clawhub install @arc-open-governance/workflow-approval",
+   "path": "skills-wave2/workflow-approval/SKILL.md",
+   "demo": "skills-wave2/workflow-approval/demo.py",
+   "proof": "skills-wave2/workflow-approval/proof-output.txt",
+   "demo_exit": 0
+  },
+  {
+   "slug": "agent-spending",
+   "title": "Agent Spending Guard \u2014 cap what your agent can spend, receipt every dollar",
+   "territory": "agent spending",
+   "ledger_results": 16,
+   "categories": [
+    "finance",
+    "governance"
+   ],
+   "topics": [
+    "spending",
+    "budget",
+    "caps",
+    "authority",
+    "transaction-integrity"
+   ],
+   "queries": [
+    "agent spending"
+   ],
+   "tier": "Listed",
+   "action": "new",
+   "wave": 2,
+   "install": "clawhub install @arc-open-governance/agent-spending",
+   "path": "skills-wave2/agent-spending/SKILL.md",
+   "demo": "skills-wave2/agent-spending/demo.py",
+   "proof": "skills-wave2/agent-spending/proof-output.txt",
+   "demo_exit": 0
+  },
+  {
+   "slug": "authorization",
+   "title": "Authorization Checker \u2014 deny by default, allow only what policy actually grants",
+   "territory": "authorization",
+   "ledger_results": 20,
+   "categories": [
+    "security",
+    "governance"
+   ],
+   "topics": [
+    "authorization",
+    "permissions",
+    "least-privilege",
+    "policy",
+    "authority"
+   ],
+   "queries": [
+    "authorization"
+   ],
+   "tier": "Listed",
+   "action": "new",
+   "wave": 2,
+   "install": "clawhub install @arc-open-governance/authorization",
+   "path": "skills-wave2/authorization/SKILL.md",
+   "demo": "skills-wave2/authorization/demo.py",
+   "proof": "skills-wave2/authorization/proof-output.txt",
+   "demo_exit": 0
+  },
+  {
+   "slug": "payment-approval",
+   "title": "Payment Approval Guard \u2014 no payment without approval, limit, and receipt",
+   "territory": "payment approval",
+   "ledger_results": null,
+   "categories": [
+    "finance",
+    "governance"
+   ],
+   "topics": [
+    "payment-approval",
+    "payments",
+    "authority",
+    "receipts",
+    "transaction-integrity"
+   ],
+   "queries": [
+    "payment approval"
+   ],
+   "tier": "Listed",
+   "action": "new",
+   "wave": 2,
+   "install": "clawhub install @arc-open-governance/payment-approval",
+   "path": "skills-wave2/payment-approval/SKILL.md",
+   "demo": "skills-wave2/payment-approval/demo.py",
+   "proof": "skills-wave2/payment-approval/proof-output.txt",
+   "demo_exit": 0
+  },
+  {
+   "slug": "evidence-backed-policy-enforcement",
+   "title": "Evidence-Backed Policy Enforcement \u2014 policy fires only when the evidence is in hand",
+   "territory": "evidence-backed policy enforcement",
+   "ledger_results": null,
+   "categories": [
+    "governance",
+    "verification"
+   ],
+   "topics": [
+    "policy-enforcement",
+    "evidence",
+    "governance",
+    "compliance",
+    "open-alignment"
+   ],
+   "queries": [
+    "evidence-backed policy enforcement"
+   ],
+   "tier": "Listed",
+   "action": "new",
+   "wave": 2,
+   "install": "clawhub install @arc-open-governance/evidence-backed-policy-enforcement",
+   "path": "skills-wave2/evidence-backed-policy-enforcement/SKILL.md",
+   "demo": "skills-wave2/evidence-backed-policy-enforcement/demo.py",
+   "proof": "skills-wave2/evidence-backed-policy-enforcement/proof-output.txt",
+   "demo_exit": 0
+  },
+  {
+   "slug": "production-deployment-verification",
+   "title": "Production Deployment Verification \u2014 deployed means live and proven, not just shipped",
+   "territory": "production deployment verification",
+   "ledger_results": null,
+   "categories": [
+    "reliability",
+    "verification"
+   ],
+   "topics": [
+    "deployment",
+    "verification",
+    "production",
+    "reliability",
+    "release"
+   ],
+   "queries": [
+    "production deployment verification"
+   ],
+   "tier": "Listed",
+   "action": "new",
+   "wave": 2,
+   "install": "clawhub install @arc-open-governance/production-deployment-verification",
+   "path": "skills-wave2/production-deployment-verification/SKILL.md",
+   "demo": "skills-wave2/production-deployment-verification/demo.py",
+   "proof": "skills-wave2/production-deployment-verification/proof-output.txt",
+   "demo_exit": 0
+  }
+ ]
+}

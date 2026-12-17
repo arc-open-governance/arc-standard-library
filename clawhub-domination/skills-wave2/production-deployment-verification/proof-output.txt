@@ -1,0 +1,7 @@
+Production Deployment Verification demo — evidence, not assertion
+- version matches release v2.4.1: v2.4.1 live [OK]
+- health endpoint 200: 200 in 84ms [OK]
+- smoke: checkout flow: passed [OK]
+- migration state recorded: NO EVIDENCE [MISSING]
+- rollback path named: revert to v2.4.0 [OK]
+Verdict: NOT_VERIFIED — migration evidence missing (ceiling: never 'deployed successfully' on partial evidence)

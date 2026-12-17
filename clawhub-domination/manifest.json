@@ -1,0 +1,906 @@
+{
+  "schema": "arc-clawhub-domination-manifest/1",
+  "generated": "2026-12-16",
+  "owner": "@arc-open-governance",
+  "note": "8 heroes + Group A 28 = 36 slots, 35 unique folders/entries; skill-safety-checker is Hero 1 and Group A #1 (one listing per intent). Tier Listed for all: evidence-only, no invented case_refs/value_ids. Categories/topics proposed \u2014 publisher validates against live taxonomy, never lands in other. NOT published by Seat 2.",
+  "counts": {
+    "entries": 35,
+    "unique_slugs": 35,
+    "heroes": 8,
+    "group_a": 28,
+    "new": 29,
+    "retitle": 6
+  },
+  "skills": [
+    {
+      "slug": "skill-safety-checker",
+      "title": "Skill Safety Checker \u2014 check any skill before you install it",
+      "categories": [
+        "security",
+        "agent-tools"
+      ],
+      "topics": [
+        "skill-audit",
+        "supply-chain",
+        "permissions",
+        "verification",
+        "safety"
+      ],
+      "queries": [
+        "skill safety",
+        "agent safety",
+        "skill audit",
+        "check skill"
+      ],
+      "tier": "Listed",
+      "action": "new",
+      "hero": true,
+      "group": "A",
+      "install": "clawhub install @arc-open-governance/skill-safety-checker",
+      "path": "skills/skill-safety-checker/SKILL.md"
+    },
+    {
+      "slug": "arc-examiner",
+      "title": "Examination Checker \u2014 verify any agent claim, skill, or output before it counts",
+      "categories": [
+        "verification",
+        "agent-tools"
+      ],
+      "topics": [
+        "examination",
+        "audit",
+        "receipts",
+        "evidence",
+        "independent-check"
+      ],
+      "queries": [
+        "examination",
+        "verify agent",
+        "independent examination",
+        "audit agent output"
+      ],
+      "tier": "Listed",
+      "action": "retitle",
+      "hero": true,
+      "group": "hero",
+      "install": "clawhub install @arc-open-governance/arc-examiner",
+      "path": "skills/arc-examiner/SKILL.md"
+    },
+    {
+      "slug": "rag-citation-checker",
+      "title": "Citation Checker \u2014 every citation resolves and actually supports the claim",
+      "categories": [
+        "verification",
+        "research"
+      ],
+      "topics": [
+        "citation",
+        "fact-check",
+        "hallucination",
+        "rag",
+        "sources"
+      ],
+      "queries": [
+        "citation",
+        "fact check",
+        "hallucination",
+        "rag"
+      ],
+      "tier": "Listed",
+      "action": "retitle",
+      "hero": true,
+      "group": "hero",
+      "install": "clawhub install @arc-open-governance/rag-citation-checker",
+      "path": "skills/rag-citation-checker/SKILL.md"
+    },
+    {
+      "slug": "verification-checker",
+      "title": "Verification Checker \u2014 prove agent output is true, complete, and actually done",
+      "categories": [
+        "verification",
+        "agent-tools"
+      ],
+      "topics": [
+        "verification",
+        "task-completion",
+        "eval",
+        "receipts",
+        "quality"
+      ],
+      "queries": [
+        "verification",
+        "verify output",
+        "agent task completion",
+        "eval"
+      ],
+      "tier": "Listed",
+      "action": "new",
+      "hero": true,
+      "group": "hero",
+      "install": "clawhub install @arc-open-governance/verification-checker",
+      "path": "skills/verification-checker/SKILL.md"
+    },
+    {
+      "slug": "secret-leak-scanner",
+      "title": "Secret Leak Scanner \u2014 find leaked keys and secrets before someone else does",
+      "categories": [
+        "security",
+        "development"
+      ],
+      "topics": [
+        "secrets",
+        "credential-leak",
+        "scanning",
+        "disclosure",
+        "pre-commit"
+      ],
+      "queries": [
+        "secret",
+        "secret leak",
+        "api key leak",
+        "credential scan"
+      ],
+      "tier": "Listed",
+      "action": "retitle",
+      "hero": true,
+      "group": "hero",
+      "install": "clawhub install @arc-open-governance/secret-leak-scanner",
+      "path": "skills/secret-leak-scanner/SKILL.md"
+    },
+    {
+      "slug": "cron-monitor-watchdog",
+      "title": "Cron Monitor Watchdog \u2014 catch scheduled jobs that silently stopped running",
+      "categories": [
+        "reliability",
+        "monitoring"
+      ],
+      "topics": [
+        "cron",
+        "scheduling",
+        "silent-failure",
+        "watchdog",
+        "uptime"
+      ],
+      "queries": [
+        "cron",
+        "cron monitor",
+        "scheduled job",
+        "silent failure"
+      ],
+      "tier": "Listed",
+      "action": "retitle",
+      "hero": true,
+      "group": "hero",
+      "install": "clawhub install @arc-open-governance/cron-monitor-watchdog",
+      "path": "skills/cron-monitor-watchdog/SKILL.md"
+    },
+    {
+      "slug": "webhook-replay-guard",
+      "title": "Webhook Replay Guard \u2014 stop replayed and forged webhooks from acting twice",
+      "categories": [
+        "security",
+        "reliability"
+      ],
+      "topics": [
+        "webhook",
+        "replay",
+        "idempotency",
+        "signature",
+        "api-security"
+      ],
+      "queries": [
+        "webhook",
+        "webhook security",
+        "replay attack",
+        "signature verification"
+      ],
+      "tier": "Listed",
+      "action": "retitle",
+      "hero": true,
+      "group": "hero",
+      "install": "clawhub install @arc-open-governance/webhook-replay-guard",
+      "path": "skills/webhook-replay-guard/SKILL.md"
+    },
+    {
+      "slug": "stripe-payment-guard",
+      "title": "Stripe Payment Guard \u2014 no agent payment without approval, limits, and a receipt",
+      "categories": [
+        "finance",
+        "security"
+      ],
+      "topics": [
+        "stripe",
+        "payments",
+        "approval",
+        "spend-limits",
+        "guardrails"
+      ],
+      "queries": [
+        "stripe",
+        "payment guard",
+        "agent payments",
+        "spend limit"
+      ],
+      "tier": "Listed",
+      "action": "retitle",
+      "hero": true,
+      "group": "hero",
+      "install": "clawhub install @arc-open-governance/stripe-payment-guard",
+      "path": "skills/stripe-payment-guard/SKILL.md"
+    },
+    {
+      "slug": "hallucination-checker",
+      "title": "Hallucination Checker \u2014 flag claims with no source",
+      "categories": [
+        "verification",
+        "research"
+      ],
+      "topics": [
+        "hallucination",
+        "fact-check",
+        "claims",
+        "sources"
+      ],
+      "queries": [
+        "hallucination",
+        "fact check",
+        "unsupported claims"
+      ],
+      "tier": "Listed",
+      "action": "new",
+      "hero": false,
+      "group": "A",
+      "install": "clawhub install @arc-open-governance/hallucination-checker",
+      "path": "skills/hallucination-checker/SKILL.md"
+    },
+    {
+      "slug": "fact-check-agent-output",
+      "title": "Fact-Check Agent Output \u2014 verify agent answers against sources",
+      "categories": [
+        "verification",
+        "research"
+      ],
+      "topics": [
+        "fact-check",
+        "verification",
+        "agent-output",
+        "sources"
+      ],
+      "queries": [
+        "fact check",
+        "verify agent output",
+        "hallucination"
+      ],
+      "tier": "Listed",
+      "action": "new",
+      "hero": false,
+      "group": "A",
+      "install": "clawhub install @arc-open-governance/fact-check-agent-output",
+      "path": "skills/fact-check-agent-output/SKILL.md"
+    },
+    {
+      "slug": "citation-verifier",
+      "title": "Citation Verifier \u2014 catch invented sources before you publish",
+      "categories": [
+        "verification",
+        "research"
+      ],
+      "topics": [
+        "citation",
+        "references",
+        "fact-check",
+        "publishing"
+      ],
+      "queries": [
+        "citation",
+        "citation verifier",
+        "references"
+      ],
+      "tier": "Listed",
+      "action": "new",
+      "hero": false,
+      "group": "A",
+      "install": "clawhub install @arc-open-governance/citation-verifier",
+      "path": "skills/citation-verifier/SKILL.md"
+    },
+    {
+      "slug": "source-credibility-checker",
+      "title": "Source Credibility Checker \u2014 weigh a source before you lean on it",
+      "categories": [
+        "verification",
+        "research"
+      ],
+      "topics": [
+        "sources",
+        "credibility",
+        "evidence",
+        "research"
+      ],
+      "queries": [
+        "source credibility",
+        "trust source",
+        "evidence"
+      ],
+      "tier": "Listed",
+      "action": "new",
+      "hero": false,
+      "group": "A",
+      "install": "clawhub install @arc-open-governance/source-credibility-checker",
+      "path": "skills/source-credibility-checker/SKILL.md"
+    },
+    {
+      "slug": "research-report-audit",
+      "title": "Research Report Audit \u2014 check a report before decisions ride on it",
+      "categories": [
+        "verification",
+        "research"
+      ],
+      "topics": [
+        "research",
+        "audit",
+        "evidence",
+        "reports"
+      ],
+      "queries": [
+        "research audit",
+        "report audit",
+        "deep research"
+      ],
+      "tier": "Listed",
+      "action": "new",
+      "hero": false,
+      "group": "A",
+      "install": "clawhub install @arc-open-governance/research-report-audit",
+      "path": "skills/research-report-audit/SKILL.md"
+    },
+    {
+      "slug": "eval-harness-audit",
+      "title": "Eval Harness Audit \u2014 is your eval measuring what you think?",
+      "categories": [
+        "verification",
+        "agent-tools"
+      ],
+      "topics": [
+        "eval",
+        "benchmark",
+        "measurement",
+        "quality"
+      ],
+      "queries": [
+        "eval",
+        "eval harness",
+        "benchmark"
+      ],
+      "tier": "Listed",
+      "action": "new",
+      "hero": false,
+      "group": "A",
+      "install": "clawhub install @arc-open-governance/eval-harness-audit",
+      "path": "skills/eval-harness-audit/SKILL.md"
+    },
+    {
+      "slug": "benchmark-result-verifier",
+      "title": "Benchmark Result Verifier \u2014 prove a benchmark number before you quote it",
+      "categories": [
+        "verification",
+        "research"
+      ],
+      "topics": [
+        "benchmark",
+        "eval",
+        "reproducibility",
+        "evidence"
+      ],
+      "queries": [
+        "benchmark",
+        "benchmark verifier",
+        "eval"
+      ],
+      "tier": "Listed",
+      "action": "new",
+      "hero": false,
+      "group": "A",
+      "install": "clawhub install @arc-open-governance/benchmark-result-verifier",
+      "path": "skills/benchmark-result-verifier/SKILL.md"
+    },
+    {
+      "slug": "data-quality-audit",
+      "title": "Data Quality Audit \u2014 nulls, dupes, and silent truncation, caught",
+      "categories": [
+        "verification",
+        "data"
+      ],
+      "topics": [
+        "data-quality",
+        "audit",
+        "validation",
+        "datasets"
+      ],
+      "queries": [
+        "data quality",
+        "data audit",
+        "dataset check"
+      ],
+      "tier": "Listed",
+      "action": "new",
+      "hero": false,
+      "group": "A",
+      "install": "clawhub install @arc-open-governance/data-quality-audit",
+      "path": "skills/data-quality-audit/SKILL.md"
+    },
+    {
+      "slug": "csv-data-validator",
+      "title": "CSV Data Validator \u2014 prove a CSV is what it claims to be",
+      "categories": [
+        "verification",
+        "data"
+      ],
+      "topics": [
+        "csv",
+        "validation",
+        "data-quality"
+      ],
+      "queries": [
+        "csv validator",
+        "csv check",
+        "data validation"
+      ],
+      "tier": "Listed",
+      "action": "new",
+      "hero": false,
+      "group": "A",
+      "install": "clawhub install @arc-open-governance/csv-data-validator",
+      "path": "skills/csv-data-validator/SKILL.md"
+    },
+    {
+      "slug": "json-schema-verifier",
+      "title": "JSON Schema Verifier \u2014 prove payloads match the contract",
+      "categories": [
+        "verification",
+        "development"
+      ],
+      "topics": [
+        "json",
+        "schema",
+        "validation",
+        "api"
+      ],
+      "queries": [
+        "json schema",
+        "schema verifier",
+        "payload validation"
+      ],
+      "tier": "Listed",
+      "action": "new",
+      "hero": false,
+      "group": "A",
+      "install": "clawhub install @arc-open-governance/json-schema-verifier",
+      "path": "skills/json-schema-verifier/SKILL.md"
+    },
+    {
+      "slug": "api-response-verifier",
+      "title": "API Response Verifier \u2014 prove an API returned what it promised",
+      "categories": [
+        "verification",
+        "development"
+      ],
+      "topics": [
+        "api",
+        "verification",
+        "contract",
+        "reliability"
+      ],
+      "queries": [
+        "api response",
+        "api verifier",
+        "endpoint check"
+      ],
+      "tier": "Listed",
+      "action": "new",
+      "hero": false,
+      "group": "A",
+      "install": "clawhub install @arc-open-governance/api-response-verifier",
+      "path": "skills/api-response-verifier/SKILL.md"
+    },
+    {
+      "slug": "link-rot-checker",
+      "title": "Link Rot Checker \u2014 dead links in docs and reports, found",
+      "categories": [
+        "verification",
+        "research"
+      ],
+      "topics": [
+        "links",
+        "docs",
+        "citations",
+        "maintenance"
+      ],
+      "queries": [
+        "link rot",
+        "dead links",
+        "url checker"
+      ],
+      "tier": "Listed",
+      "action": "new",
+      "hero": false,
+      "group": "A",
+      "install": "clawhub install @arc-open-governance/link-rot-checker",
+      "path": "skills/link-rot-checker/SKILL.md"
+    },
+    {
+      "slug": "quote-verifier",
+      "title": "Quote Verifier \u2014 quoted text actually appears in the source",
+      "categories": [
+        "verification",
+        "research"
+      ],
+      "topics": [
+        "quotes",
+        "fact-check",
+        "sources",
+        "evidence"
+      ],
+      "queries": [
+        "quote verifier",
+        "verify quote",
+        "fact check"
+      ],
+      "tier": "Listed",
+      "action": "new",
+      "hero": false,
+      "group": "A",
+      "install": "clawhub install @arc-open-governance/quote-verifier",
+      "path": "skills/quote-verifier/SKILL.md"
+    },
+    {
+      "slug": "number-claim-checker",
+      "title": "Number Claim Checker \u2014 arithmetic and denominators in reports",
+      "categories": [
+        "verification",
+        "data"
+      ],
+      "topics": [
+        "numbers",
+        "metrics",
+        "arithmetic",
+        "evidence"
+      ],
+      "queries": [
+        "number checker",
+        "metrics audit",
+        "statistics check"
+      ],
+      "tier": "Listed",
+      "action": "new",
+      "hero": false,
+      "group": "A",
+      "install": "clawhub install @arc-open-governance/number-claim-checker",
+      "path": "skills/number-claim-checker/SKILL.md"
+    },
+    {
+      "slug": "chart-data-audit",
+      "title": "Chart Data Audit \u2014 the chart matches the underlying data",
+      "categories": [
+        "verification",
+        "data"
+      ],
+      "topics": [
+        "charts",
+        "data",
+        "visualization",
+        "audit"
+      ],
+      "queries": [
+        "chart audit",
+        "data visualization check",
+        "dashboard audit"
+      ],
+      "tier": "Listed",
+      "action": "new",
+      "hero": false,
+      "group": "A",
+      "install": "clawhub install @arc-open-governance/chart-data-audit",
+      "path": "skills/chart-data-audit/SKILL.md"
+    },
+    {
+      "slug": "pdf-extraction-verifier",
+      "title": "PDF Extraction Verifier \u2014 extracted text matches the document",
+      "categories": [
+        "verification",
+        "data"
+      ],
+      "topics": [
+        "pdf",
+        "extraction",
+        "documents",
+        "fidelity"
+      ],
+      "queries": [
+        "pdf extraction",
+        "pdf verifier",
+        "document check"
+      ],
+      "tier": "Listed",
+      "action": "new",
+      "hero": false,
+      "group": "A",
+      "install": "clawhub install @arc-open-governance/pdf-extraction-verifier",
+      "path": "skills/pdf-extraction-verifier/SKILL.md"
+    },
+    {
+      "slug": "translation-accuracy-check",
+      "title": "Translation Accuracy Check \u2014 meaning survives translation",
+      "categories": [
+        "verification",
+        "research"
+      ],
+      "topics": [
+        "translation",
+        "accuracy",
+        "language",
+        "fidelity"
+      ],
+      "queries": [
+        "translation check",
+        "translation accuracy",
+        "localization"
+      ],
+      "tier": "Listed",
+      "action": "new",
+      "hero": false,
+      "group": "A",
+      "install": "clawhub install @arc-open-governance/translation-accuracy-check",
+      "path": "skills/translation-accuracy-check/SKILL.md"
+    },
+    {
+      "slug": "summary-fidelity-checker",
+      "title": "Summary Fidelity Checker \u2014 summary vs source, nothing invented",
+      "categories": [
+        "verification",
+        "research"
+      ],
+      "topics": [
+        "summary",
+        "fidelity",
+        "sources",
+        "claims"
+      ],
+      "queries": [
+        "summary checker",
+        "summary fidelity",
+        "summarization"
+      ],
+      "tier": "Listed",
+      "action": "new",
+      "hero": false,
+      "group": "A",
+      "install": "clawhub install @arc-open-governance/summary-fidelity-checker",
+      "path": "skills/summary-fidelity-checker/SKILL.md"
+    },
+    {
+      "slug": "meeting-notes-verifier",
+      "title": "Meeting Notes Verifier \u2014 decisions and actions vs the transcript",
+      "categories": [
+        "verification",
+        "productivity"
+      ],
+      "topics": [
+        "meetings",
+        "notes",
+        "transcript",
+        "accountability"
+      ],
+      "queries": [
+        "meeting notes",
+        "action items",
+        "transcript check"
+      ],
+      "tier": "Listed",
+      "action": "new",
+      "hero": false,
+      "group": "A",
+      "install": "clawhub install @arc-open-governance/meeting-notes-verifier",
+      "path": "skills/meeting-notes-verifier/SKILL.md"
+    },
+    {
+      "slug": "code-claim-verifier",
+      "title": "Code Claim Verifier \u2014 'tests pass' actually proven",
+      "categories": [
+        "verification",
+        "development"
+      ],
+      "topics": [
+        "code",
+        "tests",
+        "evidence",
+        "review"
+      ],
+      "queries": [
+        "code verifier",
+        "tests pass",
+        "code review"
+      ],
+      "tier": "Listed",
+      "action": "new",
+      "hero": false,
+      "group": "A",
+      "install": "clawhub install @arc-open-governance/code-claim-verifier",
+      "path": "skills/code-claim-verifier/SKILL.md"
+    },
+    {
+      "slug": "test-coverage-audit",
+      "title": "Test Coverage Audit \u2014 phantom-green hunter",
+      "categories": [
+        "verification",
+        "development"
+      ],
+      "topics": [
+        "tests",
+        "coverage",
+        "quality",
+        "audit"
+      ],
+      "queries": [
+        "test coverage",
+        "coverage audit",
+        "testing"
+      ],
+      "tier": "Listed",
+      "action": "new",
+      "hero": false,
+      "group": "A",
+      "install": "clawhub install @arc-open-governance/test-coverage-audit",
+      "path": "skills/test-coverage-audit/SKILL.md"
+    },
+    {
+      "slug": "dependency-vulnerability-audit",
+      "title": "Dependency Vulnerability Audit \u2014 know what your agent stack carries",
+      "categories": [
+        "security",
+        "development"
+      ],
+      "topics": [
+        "dependencies",
+        "vulnerabilities",
+        "supply-chain",
+        "audit"
+      ],
+      "queries": [
+        "dependency audit",
+        "vulnerability scan",
+        "supply chain"
+      ],
+      "tier": "Listed",
+      "action": "new",
+      "hero": false,
+      "group": "A",
+      "install": "clawhub install @arc-open-governance/dependency-vulnerability-audit",
+      "path": "skills/dependency-vulnerability-audit/SKILL.md"
+    },
+    {
+      "slug": "license-compliance-checker",
+      "title": "License Compliance Checker \u2014 use it legally, prove it",
+      "categories": [
+        "verification",
+        "development"
+      ],
+      "topics": [
+        "licenses",
+        "compliance",
+        "open-source",
+        "audit"
+      ],
+      "queries": [
+        "license checker",
+        "license compliance",
+        "open source"
+      ],
+      "tier": "Listed",
+      "action": "new",
+      "hero": false,
+      "group": "A",
+      "install": "clawhub install @arc-open-governance/license-compliance-checker",
+      "path": "skills/license-compliance-checker/SKILL.md"
+    },
+    {
+      "slug": "model-output-regression-check",
+      "title": "Model Output Regression Check \u2014 catch quality drops after a change",
+      "categories": [
+        "verification",
+        "agent-tools"
+      ],
+      "topics": [
+        "regression",
+        "eval",
+        "model-output",
+        "quality"
+      ],
+      "queries": [
+        "regression check",
+        "model output",
+        "eval"
+      ],
+      "tier": "Listed",
+      "action": "new",
+      "hero": false,
+      "group": "A",
+      "install": "clawhub install @arc-open-governance/model-output-regression-check",
+      "path": "skills/model-output-regression-check/SKILL.md"
+    },
+    {
+      "slug": "prompt-version-audit",
+      "title": "Prompt Version Audit \u2014 which prompt produced this output?",
+      "categories": [
+        "verification",
+        "agent-tools"
+      ],
+      "topics": [
+        "prompts",
+        "versioning",
+        "reproducibility",
+        "audit"
+      ],
+      "queries": [
+        "prompt audit",
+        "prompt version",
+        "reproducibility"
+      ],
+      "tier": "Listed",
+      "action": "new",
+      "hero": false,
+      "group": "A",
+      "install": "clawhub install @arc-open-governance/prompt-version-audit",
+      "path": "skills/prompt-version-audit/SKILL.md"
+    },
+    {
+      "slug": "agent-task-completion-verifier",
+      "title": "Agent Task Completion Verifier \u2014 done means done, with evidence",
+      "categories": [
+        "verification",
+        "agent-tools"
+      ],
+      "topics": [
+        "task-completion",
+        "verification",
+        "evidence",
+        "agents"
+      ],
+      "queries": [
+        "task completion",
+        "verify agent",
+        "done check"
+      ],
+      "tier": "Listed",
+      "action": "new",
+      "hero": false,
+      "group": "A",
+      "install": "clawhub install @arc-open-governance/agent-task-completion-verifier",
+      "path": "skills/agent-task-completion-verifier/SKILL.md"
+    },
+    {
+      "slug": "independent-second-opinion",
+      "title": "Independent Second Opinion \u2014 a second reader before consequential acts",
+      "categories": [
+        "verification",
+        "agent-tools"
+      ],
+      "topics": [
+        "second-opinion",
+        "review",
+        "risk",
+        "evidence"
+      ],
+      "queries": [
+        "second opinion",
+        "independent review",
+        "preflight check"
+      ],
+      "tier": "Listed",
+      "action": "new",
+      "hero": false,
+      "group": "A",
+      "install": "clawhub install @arc-open-governance/independent-second-opinion",
+      "path": "skills/independent-second-opinion/SKILL.md"
+    }
+  ]
+}
