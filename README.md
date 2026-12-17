@@ -8,6 +8,8 @@
 > **Don't just trust the result. Examine it.**  
 > **Catch Stripe double-charges, leaked secrets, unbounded agent budgets, prompt injections, SQL hazards, and phantom-green tests in 0.4 seconds — completely offline (Python stdlib only, zero telemetry).**  
 > One canonical library of **199 examined agent skills, 18 zero-dependency offline Python verifiers, 14 flagship collections, and all 350/350 Open Alignment Values** spanning **all 10 domains of consequential computation** — backed by **[The Desk ($19/$49 CI Check Packs & $600 48h Independent Examinations)](https://arcopengovernance.org/desk#sample-certificate)**, **[Gen-2 Institutional Observatory](https://arcopengovernance.org/library/institutional-observatory)**, **[Economy of Consequences (GGV)](https://arcopengovernance.org/library/consequence-economics)**, **[Founding Edition 350 & Value Atlas](https://arcopengovernance.org/library/open-alignment-values)**, and verifiable public record at **[arcopengovernance.org/library/shelf](https://arcopengovernance.org/library/shelf)**.
+One canonical package set, five shelves, no divergent versions: **816 canonical packages** in [`canonical/canonical-manifest.json`](canonical/canonical-manifest.json) (slug/hash truth, `arc-canonical-manifest/1`), **199 skills in this repo** for Skills.sh, **421 live on ClawHub** under `@arc-open-governance` at 2026-12-17 (rolling under platform cap; recount before quoting), retrieval over MCP via `arc_standard_library`, and the Wunderland twin in [`canonical/wunderland-twin.json`](canonical/wunderland-twin.json). Downloads are retrieval events, never users; revenue $0; SCREENED is the ceiling.
+
 
 <p align="center">
   <a href="https://arcopengovernance.org/desk#sample-certificate">
@@ -69,7 +71,7 @@ docker run --rm ghcr.io/arc-open-governance/arc-examiner check \
   --actor your-agent --claim "Verified container boundary before deploy"
 ```
 
-### Zero-Install Remote MCP Server (1 URL · 9 Live Tools · Official MCP Registry · Zero API Key)
+### Zero-Install Remote MCP Server (1 URL · 12 Live Tools · Official MCP Registry · Zero API Key)
 ```json
 {
   "mcpServers": {
@@ -115,7 +117,7 @@ Full catalog: [`catalog.json`](catalog.json). Downloads are retrieval events, ne
 | **ARC Coordination Suite** | Coordination | arc-handoff-review |
 | **ARC Economics Suite** | Economics | arc-production-accountant, arc-cost-analyst |
 | **ARC Knowledge Commons** | Knowledge | take-a-value, arc-knowledge-reuse, and 20 published Open Alignment Values |
-| **ARC Professional** | Development & Cross-Domain | arc-completion-examiner, arc-memory-examiner, plus full 42-skill integrated suite |
+| **ARC Professional** | Development & Cross-Domain | arc-completion-examiner, arc-memory-examiner, plus the full 199-skill standard library |
 
 ---
 
