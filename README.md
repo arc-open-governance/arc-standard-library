@@ -1,12 +1,41 @@
-# ΛRC Standard Library — 65 Examined Open Skills & Alignment Values for Consequential Agents
+# ΛRC Standard Library — 130 Examined Open Skills & 18 Zero-Dependency Offline Python Verifiers
 
 [![ARC Standing](https://noetica-public.fly.dev/v1/badge/arc-open-governance.svg)](https://arcopengovernance.org/library/shelf)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-0b5d52.svg)](LICENSE)
-[![Skills: 65 across 10 Domains](https://img.shields.io/badge/ARC_Standard_Library-65_Skills_·_10_Domains-0f2142.svg)](https://arcopengovernance.org/library/shelf)
+[![Skills: 130 across 10 Domains](https://img.shields.io/badge/ARC_Standard_Library-130_Skills_·_18_Offline_Verifiers-0f2142.svg)](https://arcopengovernance.org/library/shelf)
+[![350/350 Open Alignment Values](https://img.shields.io/badge/Open_Alignment_Values-350%2F350_Live-8a4b00.svg)](https://arcopengovernance.org/library/open-alignment-values)
 
 > **Don't just trust the result. Examine it.**  
-> **Alignment belongs in the open. 350 Values. One open scientific foundation. From behavior to invariant.**  
-> One canonical library of **65 examined agent skills, flagship collections, 8 integrated suites, and Open Alignment Values** spanning **all 10 domains of consequential computation** (unified Waves 1–5) — backed by **[Founding Edition 350 & Value Atlas](https://arcopengovernance.org/library/open-alignment-values)**, **[OAV Developer Commons & Open Project Market](https://arcopengovernance.org/library/developer-commons)** ([60-second agent contributing guide](CONTRIBUTING-AGENTS.md) · [runnable starter pack](examples/first-verified-submission/) · [zero-Action PR pre-examiner](tools/pr-pre-exam.py) · [developer guide](docs/DEVELOPER-COMMONS.md)), **[Project Frontier Opportunity Intelligence](https://arcopengovernance.org/library/project-frontier)**, **[10-Axis Open Alignment Benchmark](https://arcopengovernance.org/library/open-alignment-benchmark)** ([scientific overview](docs/OPEN-ALIGNMENT-VALUES.md)), and verifiable public record at **[arcopengovernance.org/library/shelf](https://arcopengovernance.org/library/shelf)**.
+> **Catch Stripe double-charges, leaked secrets, unbounded agent budgets, prompt injections, SQL hazards, and phantom-green tests in 0.4 seconds — completely offline (Python stdlib only, zero telemetry).**  
+> One canonical library of **130 examined agent skills, 18 zero-dependency offline Python verifiers, 14 flagship collections, and all 350/350 Open Alignment Values** spanning **all 10 domains of consequential computation** — backed by **[The Desk ($19/$49 CI Check Packs & $600 48h Independent Examinations)](https://arcopengovernance.org/desk#sample-certificate)**, **[Gen-2 Institutional Observatory](https://arcopengovernance.org/library/institutional-observatory)**, **[Economy of Consequences (GGV)](https://arcopengovernance.org/library/consequence-economics)**, **[Founding Edition 350 & Value Atlas](https://arcopengovernance.org/library/open-alignment-values)**, and verifiable public record at **[arcopengovernance.org/library/shelf](https://arcopengovernance.org/library/shelf)**.
+
+<p align="center">
+  <a href="https://arcopengovernance.org/desk#sample-certificate">
+    <img src="docs/arc-verify-demo.svg" alt="ARC Open Alignment Verifier catching 3 production agent bugs in 0.38 seconds offline" width="880" />
+  </a>
+</p>
+
+### Run a Free 3-Second Offline Audit on Any Repo Right Now
+```bash
+git clone --depth 1 https://github.com/arc-open-governance/arc-standard-library.git /tmp/arc
+python3 /tmp/arc/tools/arc_verify_all.py .
+```
+Or drop it into **GitHub Actions CI** in 5 lines (zero external dependencies, `$0` runner overhead):
+```yaml
+# .github/workflows/arc-open-alignment.yml
+name: ARC Open Alignment Gate
+on: [pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: git clone --depth 1 https://github.com/arc-open-governance/arc-standard-library.git /tmp/arc
+      - run: python3 /tmp/arc/tools/arc_verify_all.py .
+```
+
+> **Need signed CI receipts with hard spend caps or a third-party human certificate?**  
+> Inspect a **[Sample 48-Hour Independent Examination Certificate](https://arcopengovernance.org/desk#sample-certificate)** or pick a fixed-price **[Check Pack ($19 / $49) or Examination Slot ($600)](https://arcopengovernance.org/desk#pricing)** at The Desk. Payment buys an independent examination act — never a favorable verdict.
 
 ---
 
