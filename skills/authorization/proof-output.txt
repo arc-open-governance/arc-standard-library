@@ -1,0 +1,6 @@
+Authorization demo — deny by default
+agent-a read reports/q3: ALLOW (rule: {'subject': 'agent-a', 'action': 'read', 'resource': 'reports/*', 'expires': '2026-12-31'})
+agent-a delete reports/q3: DENY (no grant — deny by default)
+agent-b read reports/q3: DENY (grant expired)
+FLAGGED over-broad grant: agent-a write * with no expiry
+Verdict: REVIEW — least-privilege violation listed; no access granted by this check

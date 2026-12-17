@@ -1,0 +1,6 @@
+Transaction Reconciliation demo — ledger vs processor (bundled test data)
+MATCHED ['t1', 't2']
+AMOUNT MISMATCH [('t3', 40, 45)]
+ONLY IN LEDGER ['t4']  ONLY IN PROCESSOR ['t5']  DUPLICATES ['t5']
+Totals ledger=$500 processor(unique)=$460
+Verdict: REVIEW — 4 exceptions listed above, none dropped

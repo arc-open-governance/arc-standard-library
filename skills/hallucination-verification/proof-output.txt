@@ -1,0 +1,6 @@
+Hallucination Verification demo — claim-by-claim vs source
+- Revenue was $4.2M in Q3: SUPPORTED
+- Pilot ran in 12 cities: UNSUPPORTED/CONTRADICTED by source
+- Churn fell to 2%: SUPPORTED
+- CEO endorsed the rollout: INSUFFICIENT_EVIDENCE (no source)
+Verdict: REVIEW — 2 supported, 1 contradicted, 1 insufficient; nothing upgraded

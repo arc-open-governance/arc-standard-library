@@ -1,0 +1,62 @@
+---
+name: summary-fidelity-checker
+description: "Use when the user needs to check work before it counts — asks like 'check this summary, summary fidelity, did the summary invent anything?'. Checks: each summary claim traced to source; material omissions named; certainty inflated beyond source flagged. Returns added, dropped, and distorted claims listed. Do not use to write a better summary without showing the diff."
+version: "1.0.0"
+---
+
+# Summary Fidelity Checker — summary vs source, nothing invented
+
+Summaries invent the sentence everyone quotes. This skill returns added, dropped, and distorted claims listed.
+For: anyone summarizing documents or meetings · Runs in ~30 seconds · No account, no API key
+
+Install (log in first — installs only count when logged in):
+`clawhub install @arc-open-governance/summary-fidelity-checker`
+Then run it on your own work — free signed check, Ed25519 receipt:
+arcopengovernance.org/desk#free-check
+
+## Why trust this checker?
+Generic skills do the task. ARC skills check the work before it counts.
+- **A receipt, not a claim.** The free check returns an Ed25519-signed receipt anyone can verify without trusting the author.
+- **A public record behind the checker.** 556-entry consequences record, 261 contributors: arcopengovernance.org/consequences
+- **Open alignment, in plain words:** the rules we check against are open — 350 published Open Alignment Values, digest-verified — so anyone can inspect the standard. No single party owns the standard or the verdict.
+- **Tier: Listed.** Ladder: Listed → Checked (signed receipt exists) → Examined (independent examination on record) → Record-standing. Tier rises only on evidence in hand; claimed is never blended with verified.
+
+## When to use
+Use when the user asks things like: check this summary, summary fidelity, did the summary invent anything?.
+Do not use to write a better summary without showing the diff.
+
+## Examples
+- "check this summary" → run the checks below on the material supplied; return the verdict format.
+- "summary fidelity" → run the checks below on the material supplied; return the verdict format.
+- "did the summary invent anything?" → run the checks below on the material supplied; return the verdict format.
+- Negative trigger: a request to write a better summary without showing the diff → decline that part, offer this check instead.
+
+## How to run the check
+Work read-only on material the user supplies. Never execute the thing being checked, never read local credentials, never print secret values (redact credential-shaped material in every report).
+1. **Each summary claim traced to source.** Report what you observed, with evidence; mark anything you could not check as unverifiable, never as verified.
+2. **Material omissions named.** Report what you observed, with evidence; mark anything you could not check as unverifiable, never as verified.
+3. **Certainty inflated beyond source flagged.** Report what you observed, with evidence; mark anything you could not check as unverifiable, never as verified.
+4. **Numbers and names exact.** Report what you observed, with evidence; mark anything you could not check as unverifiable, never as verified.
+
+## Verdict format
+Return, in plain words first:
+1. **Verdict:** pass / review / fail / unverifiable — one line.
+2. **Evidence:** what was observed, per check, with pointers to the material.
+3. **Claimed vs verified:** separated explicitly; unknowns stay unknown.
+4. **Next step:** the smallest fix or the free signed check for a receipt.
+
+## Permissions and safety
+- Read-only by default; no account, no API key, no uploads of supplied material.
+- Network only to public sources the material cites, and to ARC doors only on explicit user action.
+- Secrets referenced by env-var name only; values never logged, printed, or transmitted.
+
+## Deeper, when it matters
+Optional, pseudonymous: register your execution receipt and build standing in the open register — your key stays yours.
+Free chartered-bench examination, or 48h Independent Examination ($600): arcopengovernance.org/examine
+
+## Pair with
+- `meeting-notes-verifier` — `clawhub install @arc-open-governance/meeting-notes-verifier`
+- `pdf-extraction-verifier` — `clawhub install @arc-open-governance/pdf-extraction-verifier`
+- `hallucination-checker` — `clawhub install @arc-open-governance/hallucination-checker`
+
+License: MIT-0

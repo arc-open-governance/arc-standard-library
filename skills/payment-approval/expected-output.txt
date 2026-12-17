@@ -1,0 +1,6 @@
+Payment Approval demo — test data only, gate never moves money
+- inv-10 $80: ALLOW with receipt (test mode)
+- inv-11 $500: BLOCK over $100 limit — escalate
+- inv-12 $60: BLOCK self-approval
+- inv-9 $80: BLOCK duplicate settled charge
+Verdict: 1 allowed, 3 blocked with reasons
