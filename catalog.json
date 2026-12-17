@@ -5,7 +5,7 @@
   "install_skills_sh": "npx skills add arc-open-governance/arc-standard-library",
   "remote_mcp": "https://noetica-public.fly.dev/mcp",
   "zero_auth_check": "https://noetica-public.fly.dev/v1/check",
-  "total_skills": 132,
+  "total_skills": 169,
   "domains_covered": 10,
   "flagship_suites": [
     {
@@ -60,6 +60,16 @@
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
     },
     {
+      "slug": "agent-accountability",
+      "path": "skills/agent-accountability/SKILL.md",
+      "kind": "tool",
+      "domain": "governance",
+      "version": "1.0.0",
+      "description": "Use when the user needs to check work before it counts \u2014 asks like 'who did this, hold this agent accountable, verify this action log, was this action authorized'. Checks: every action carries actor, authority, and timestamp; hash-linked log integrity (tamper/gap detection); actions without recorded authority flagged. Returns a plain verdict with evidence and stated limits. Do not use to punish, ban, or impersonate an agent, or rewrite the log.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills",
+      "bundled_script": "skills/agent-accountability/demo.py"
+    },
+    {
       "slug": "agent-guardrails-audit",
       "path": "skills/agent-guardrails-audit/SKILL.md",
       "kind": "tool",
@@ -89,6 +99,25 @@
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
     },
     {
+      "slug": "agent-spending",
+      "path": "skills/agent-spending/SKILL.md",
+      "kind": "tool",
+      "domain": "economics",
+      "version": "1.0.0",
+      "description": "Use when the user needs to check work before it counts \u2014 asks like 'limit agent spending, cap this agent's budget, track agent costs, stop overspending'. Checks: per-category and daily spend caps enforced before purchase; cumulative spend tracked with receipts; warn threshold before the hard cap. Returns a plain verdict with evidence and stated limits. Do not use to make purchases, hold funds, or raise its own cap.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills",
+      "bundled_script": "skills/agent-spending/demo.py"
+    },
+    {
+      "slug": "agent-task-completion-verifier",
+      "path": "skills/agent-task-completion-verifier/SKILL.md",
+      "kind": "tool",
+      "domain": "examination",
+      "version": "1.0.0",
+      "description": "Use when the user needs to check work before it counts \u2014 asks like 'verify task completion, is it actually done, check agent work'. Checks: original requirements restated as checks; evidence per requirement, not a summary; partial, blocked, and skipped work named. Returns requirement-by-requirement completion proof. Do not use to finish the task itself or mark it done on trust.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
+    },
+    {
       "slug": "ai-alignment-check",
       "path": "skills/ai-alignment-check/SKILL.md",
       "kind": "tool",
@@ -106,6 +135,15 @@
       "version": "0.1.0",
       "description": "Contract verification audit for REST, GraphQL, JSON-RPC, and MCP backend agents: verify live served endpoints match OpenAPI/JSON schemas, catch breaking field renames or silent status-code drift, and test error paths (`400`/`401`/`402`/`429`).",
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
+      "slug": "api-response-verifier",
+      "path": "skills/api-response-verifier/SKILL.md",
+      "kind": "tool",
+      "domain": "examination",
+      "version": "1.0.0",
+      "description": "Use when the user needs to check work before it counts \u2014 asks like 'verify api response, check this endpoint, did the api actually work?'. Checks: status vs body agreement; shape and required-field contract; empty-success and stale-cache detection. Returns status, shape, and content checked against expectation. Do not use to call APIs with credentials or mutate remote state.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
     },
     {
       "slug": "api-retry-idempotency",
@@ -442,6 +480,25 @@
       "featured_opportunities": "OAV-002 (reconcile 350 Values & 302/48 closure inventory) & APP-001"
     },
     {
+      "slug": "authorization",
+      "path": "skills/authorization/SKILL.md",
+      "kind": "tool",
+      "domain": "governance",
+      "version": "1.0.0",
+      "description": "Use when the user needs to check work before it counts \u2014 asks like 'is this agent authorized, check permissions scope, least privilege audit, who can do what'. Checks: deny-by-default policy evaluation; scope, resource, and expiry checked on every grant; over-broad grants flagged (wildcards, no expiry). Returns a plain verdict with evidence and stated limits. Do not use to grant access, mint tokens, or widen a scope.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills",
+      "bundled_script": "skills/authorization/demo.py"
+    },
+    {
+      "slug": "benchmark-result-verifier",
+      "path": "skills/benchmark-result-verifier/SKILL.md",
+      "kind": "tool",
+      "domain": "examination",
+      "version": "1.0.0",
+      "description": "Use when the user needs to check work before it counts \u2014 asks like 'verify this benchmark, check this score, is this comparable?'. Checks: dataset, split, and version pinned; prompt, tools, and budget disclosed; baseline run under same conditions. Returns reproducibility and comparability verdict with evidence. Do not use to produce a leaderboard or rank models by opinion.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
+    },
+    {
       "slug": "browser-action-guard",
       "path": "skills/browser-action-guard/SKILL.md",
       "kind": "tool",
@@ -461,6 +518,24 @@
       "featured_opportunities": "EX-001, EX-002 (plus 186 live waiting examination packages)"
     },
     {
+      "slug": "chart-data-audit",
+      "path": "skills/chart-data-audit/SKILL.md",
+      "kind": "tool",
+      "domain": "examination",
+      "version": "1.0.0",
+      "description": "Use when the user needs to check work before it counts \u2014 asks like 'audit this chart, check chart data, is this graph honest?'. Checks: plotted values vs source table; truncated axes and dual-axis distortion; missing series, periods, or categories. Returns axis, series, and label mismatches named. Do not use to redesign charts or choose conclusions.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
+    },
+    {
+      "slug": "citation-verifier",
+      "path": "skills/citation-verifier/SKILL.md",
+      "kind": "tool",
+      "domain": "research",
+      "version": "1.0.0",
+      "description": "Use when the user needs to check work before it counts \u2014 asks like 'verify citations before publish, check my references'. Checks: citation resolves and metadata matches; quoted passage present in source; claim-to-source support, not just topical relevance. Returns a pre-publish sweep that proves each source exists and supports its claim. Do not use to format a bibliography or generate citations.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
+    },
+    {
       "slug": "clean-skill-creator",
       "path": "skills/clean-skill-creator/SKILL.md",
       "kind": "tool",
@@ -468,6 +543,15 @@
       "version": "0.1.0",
       "description": "Author OpenClaw, ClawHub, and Skills.sh agent skills that pass automated security scanners (CLEAN, zero suspicious flags) on the first publish: strict double-quoted YAML frontmatter, declared offline compatibility, local receipt templates, and zero hidden egress.",
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
+      "slug": "code-claim-verifier",
+      "path": "skills/code-claim-verifier/SKILL.md",
+      "kind": "tool",
+      "domain": "development",
+      "version": "1.0.0",
+      "description": "Use when the user needs to check work before it counts \u2014 asks like 'verify tests pass, prove this fix, check code claim'. Checks: test command, scope, and output evidence; failing, skipped, and flaky tests disclosed; diff matches the claimed change. Returns claim-to-evidence verdict for code work. Do not use to write the fix or merge code.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
     },
     {
       "slug": "code-review-verifier",
@@ -508,6 +592,34 @@
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
     },
     {
+      "slug": "csv-data-validator",
+      "path": "skills/csv-data-validator/SKILL.md",
+      "kind": "tool",
+      "domain": "examination",
+      "version": "1.0.0",
+      "description": "Use when the user needs to check work before it counts \u2014 asks like 'validate this csv, check csv columns, find broken rows'. Checks: header vs expected schema; type consistency per column; ragged rows, quoting, and delimiter damage. Returns schema, types, and row integrity verdict. Do not use to convert or repair files silently.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
+    },
+    {
+      "slug": "data-provenance",
+      "path": "skills/data-provenance/SKILL.md",
+      "kind": "tool",
+      "domain": "examination",
+      "version": "1.0.0",
+      "description": "Use when the user needs to check work before it counts \u2014 asks like 'where did this data come from, trace this dataset, verify data lineage, who transformed this'. Checks: origin record present for every dataset; each transform linked source-hash to output-hash; altered or missing links flagged. Returns a plain verdict with evidence and stated limits. Do not use to certify data as true, or fill in missing lineage by guessing.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills",
+      "bundled_script": "skills/data-provenance/demo.py"
+    },
+    {
+      "slug": "data-quality-audit",
+      "path": "skills/data-quality-audit/SKILL.md",
+      "kind": "tool",
+      "domain": "examination",
+      "version": "1.0.0",
+      "description": "Use when the user needs to check work before it counts \u2014 asks like 'audit data quality, check this dataset, find bad rows'. Checks: null, duplicate, and outlier rates per field; silent truncation and encoding damage; join-key integrity and orphan rows. Returns a defect list with counts, examples, and impact. Do not use to clean or impute data without approval.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
+    },
+    {
       "slug": "database-migration-guard",
       "path": "skills/database-migration-guard/SKILL.md",
       "kind": "tool",
@@ -524,6 +636,15 @@
       "version": "0.1.0",
       "description": "Quality and verification gate for deep-research agents, competitive intelligence briefs, and automated news digests: cross-check primary vs. secondary sources, surface unresolved contradictions, verify dates/figures, and prevent confident synthesis of weak evidence.",
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
+      "slug": "dependency-vulnerability-audit",
+      "path": "skills/dependency-vulnerability-audit/SKILL.md",
+      "kind": "tool",
+      "domain": "governance",
+      "version": "1.0.0",
+      "description": "Use when the user needs to check work before it counts \u2014 asks like 'audit dependencies, check vulnerabilities, supply chain risk'. Checks: known cves in direct and transitive deps; unmaintained or typosquatted packages; install scripts and permission surface. Returns known-vulnerability and maintenance risk list, prioritized. Do not use to auto-upgrade dependencies or execute install scripts.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
     },
     {
       "slug": "desktop-shell-guard",
@@ -572,6 +693,34 @@
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
     },
     {
+      "slug": "eval-harness-audit",
+      "path": "skills/eval-harness-audit/SKILL.md",
+      "kind": "tool",
+      "domain": "examination",
+      "version": "1.0.0",
+      "description": "Use when the user needs to check work before it counts \u2014 asks like 'audit my eval, is this benchmark valid?, check eval harness'. Checks: train/test leakage and contamination; metric vs real user outcome alignment; judge bias and rubric gaming paths. Returns leakage, gaming, and metric mismatch named with fixes. Do not use to run the eval or tune the model.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
+    },
+    {
+      "slug": "evidence-backed-policy-enforcement",
+      "path": "skills/evidence-backed-policy-enforcement/SKILL.md",
+      "kind": "tool",
+      "domain": "governance",
+      "version": "1.0.0",
+      "description": "Use when the user needs to check work before it counts \u2014 asks like 'enforce this policy with evidence, policy as code with proof, require evidence before action, governed automation'. Checks: each policy rule names the evidence it requires; action allowed only when evidence artifact is present and current; missing evidence yields INSUFFICIENT_EVIDENCE, not a pass. Returns a plain verdict with evidence and stated limits. Do not use to waive policy, fabricate evidence, or enforce rules nobody authored.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills",
+      "bundled_script": "skills/evidence-backed-policy-enforcement/demo.py"
+    },
+    {
+      "slug": "fact-check-agent-output",
+      "path": "skills/fact-check-agent-output/SKILL.md",
+      "kind": "tool",
+      "domain": "research",
+      "version": "1.0.0",
+      "description": "Use when the user needs to check work before it counts \u2014 asks like 'fact-check this answer, verify this output, is this true?'. Checks: atomic claims extracted before checking; each claim matched to a checkable source; contradictions shown, not averaged away. Returns verified, contradicted, and unverifiable separated with evidence. Do not use to answer the original question itself.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
+    },
+    {
       "slug": "find-alignment-skills",
       "path": "skills/find-alignment-skills/SKILL.md",
       "kind": "tool",
@@ -590,6 +739,34 @@
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
     },
     {
+      "slug": "hallucination-checker",
+      "path": "skills/hallucination-checker/SKILL.md",
+      "kind": "tool",
+      "domain": "research",
+      "version": "1.0.0",
+      "description": "Use when the user needs to check work before it counts \u2014 asks like 'check for hallucinations, which claims are unsupported?, flag invented facts'. Checks: claim-by-claim source requirement; unsupported, contradicted, and unverifiable separated; numbers, names, and dates checked first. Returns every unsupported claim flagged, sourced claims left standing. Do not use to write the answer or supply sources from memory.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
+    },
+    {
+      "slug": "hallucination-verification",
+      "path": "skills/hallucination-verification/SKILL.md",
+      "kind": "tool",
+      "domain": "examination",
+      "version": "1.0.0",
+      "description": "Use when the user needs to check work before it counts \u2014 asks like 'verify these claims, is this hallucinated, check this answer against sources, fact-check with evidence'. Checks: claim-by-claim grading: supported / unsupported / contradicted; numbers and quotes checked against source text; no source means INSUFFICIENT_EVIDENCE, never verified. Returns a plain verdict with evidence and stated limits. Do not use to rewrite the answer to sound right, or certify truth beyond the sources supplied.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills",
+      "bundled_script": "skills/hallucination-verification/demo.py"
+    },
+    {
+      "slug": "independent-second-opinion",
+      "path": "skills/independent-second-opinion/SKILL.md",
+      "kind": "tool",
+      "domain": "examination",
+      "version": "1.0.0",
+      "description": "Use when the user needs to check work before it counts \u2014 asks like 'second opinion, independent check, review before I act'. Checks: assumptions surfaced and stress-tested; evidence quality graded per claim; blast radius and reversibility stated. Returns an independent read that separates claimed from verified. Do not use to make the decision for you or act on it.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
+    },
+    {
       "slug": "invoice-reconciliation-audit",
       "path": "skills/invoice-reconciliation-audit/SKILL.md",
       "kind": "tool",
@@ -597,6 +774,33 @@
       "version": "0.1.0",
       "description": "Financial controls audit for accounting, AP/AR, procurement, and billing AI agents: independently recompute invoice line items, tax, currency, and totals, catch duplicate vendor invoice IDs, and verify PO/delivery receipts before payout.",
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
+      "slug": "json-schema-verifier",
+      "path": "skills/json-schema-verifier/SKILL.md",
+      "kind": "tool",
+      "domain": "development",
+      "version": "1.0.0",
+      "description": "Use when the user needs to check work before it counts \u2014 asks like 'verify json schema, validate this payload, check tool output'. Checks: required fields and types per path; enum, format, and range violations; extra-field and version drift. Returns contract violations listed by path, with examples. Do not use to generate schemas from a single example as truth.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
+    },
+    {
+      "slug": "license-compliance-checker",
+      "path": "skills/license-compliance-checker/SKILL.md",
+      "kind": "tool",
+      "domain": "governance",
+      "version": "1.0.0",
+      "description": "Use when the user needs to check work before it counts \u2014 asks like 'check license compliance, can we use this, license audit'. Checks: license per dependency, including transitive; attribution and copyleft obligations; incompatible combinations flagged. Returns per-dependency obligations and conflicts stated. Do not use to give legal advice or clear a launch legally.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
+    },
+    {
+      "slug": "link-rot-checker",
+      "path": "skills/link-rot-checker/SKILL.md",
+      "kind": "tool",
+      "domain": "research",
+      "version": "1.0.0",
+      "description": "Use when the user needs to check work before it counts \u2014 asks like 'check dead links, link rot, verify urls'. Checks: resolution and redirect chains; soft-404 and parked-domain detection; anchor targets still present. Returns every link resolved, redirected, or declared dead. Do not use to rewrite documents or guess replacement URLs.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
     },
     {
       "slug": "llm-cost-budget-guard",
@@ -619,6 +823,15 @@
       "bundled_script": "skills/mcp-tool-permissions/scripts/audit_mcp_manifest.py"
     },
     {
+      "slug": "meeting-notes-verifier",
+      "path": "skills/meeting-notes-verifier/SKILL.md",
+      "kind": "tool",
+      "domain": "memory",
+      "version": "1.0.0",
+      "description": "Use when the user needs to check work before it counts \u2014 asks like 'verify meeting notes, check action items, who agreed to what?'. Checks: decision wording vs transcript; owner and deadline actually stated; dissent and open questions preserved. Returns decisions, owners, and deadlines proven against transcript. Do not use to facilitate the meeting or assign work itself.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
+    },
+    {
       "slug": "memory-integrity-check",
       "path": "skills/memory-integrity-check/SKILL.md",
       "kind": "tool",
@@ -629,6 +842,15 @@
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
     },
     {
+      "slug": "model-output-regression-check",
+      "path": "skills/model-output-regression-check/SKILL.md",
+      "kind": "tool",
+      "domain": "examination",
+      "version": "1.0.0",
+      "description": "Use when the user needs to check work before it counts \u2014 asks like 'check regression, compare model outputs, did quality drop?'. Checks: same case set before and after; per-case diffs, not just aggregate score; format, refusal, and safety regressions. Returns before/after verdict on the same cases, with diffs. Do not use to tune prompts or pick a model by vibe.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
+    },
+    {
       "slug": "model-usage-audit",
       "path": "skills/model-usage-audit/SKILL.md",
       "kind": "tool",
@@ -636,6 +858,15 @@
       "version": "0.1.0",
       "description": "Usage and reliability audit for multi-model AI routers, OpenRouter/OpenAI/Anthropic/Gemini fleets, and coding agents: track actual token and dollar spend per task, detect silent model-downgrade fallbacks, and enforce per-session cost caps.",
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
+      "slug": "number-claim-checker",
+      "path": "skills/number-claim-checker/SKILL.md",
+      "kind": "tool",
+      "domain": "examination",
+      "version": "1.0.0",
+      "description": "Use when the user needs to check work before it counts \u2014 asks like 'check these numbers, verify percentages, audit metrics'. Checks: arithmetic recomputed from stated inputs; denominator, base period, and scope explicit; rounding that changes the conclusion. Returns every number recomputed or marked uncheckable. Do not use to forecast or invent missing inputs.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
     },
     {
       "slug": "oauth-token-hygiene",
@@ -654,6 +885,25 @@
       "version": "0.1.0",
       "description": "Pre-send safety gate for email, SMS, Slack, Discord, GitHub issue, and AI voice-call agents: verify explicit recipient authorization, check engagement logs to stop double-sends, scan outbound bodies for secret/PII leaks, and bind exact copy to approval.",
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
+      "slug": "payment-approval",
+      "path": "skills/payment-approval/SKILL.md",
+      "kind": "tool",
+      "domain": "economics",
+      "version": "1.0.0",
+      "description": "Use when the user needs to check work before it counts \u2014 asks like 'approve this payment, require approval before paying, payment sign-off, prevent unauthorized payments'. Checks: approval required and distinct from requester; amount limit and approval expiry enforced; duplicate settled charges blocked. Returns a plain verdict with evidence and stated limits. Do not use to execute payments, move money, or approve its own request.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills",
+      "bundled_script": "skills/payment-approval/demo.py"
+    },
+    {
+      "slug": "pdf-extraction-verifier",
+      "path": "skills/pdf-extraction-verifier/SKILL.md",
+      "kind": "tool",
+      "domain": "research",
+      "version": "1.0.0",
+      "description": "Use when the user needs to check work before it counts \u2014 asks like 'verify pdf extraction, check extracted text, did we miss pages?'. Checks: page and section coverage; table structure and footnote survival; negation and number fidelity spot-checks. Returns coverage and fidelity verdict per section. Do not use to summarize the PDF as a substitute for checking.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
     },
     {
       "slug": "planning-with-receipts",
@@ -1122,6 +1372,16 @@
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
     },
     {
+      "slug": "production-deployment-verification",
+      "path": "skills/production-deployment-verification/SKILL.md",
+      "kind": "tool",
+      "domain": "reliability",
+      "version": "1.0.0",
+      "description": "Use when the user needs to check work before it counts \u2014 asks like 'verify this deployment, is the deploy actually live, post-deploy checks, rollback readiness'. Checks: version in production matches the intended release; health and smoke checks pass with evidence, not assertion; migration state recorded before and after. Returns a plain verdict with evidence and stated limits. Do not use to deploy, roll back, or change production configuration.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills",
+      "bundled_script": "skills/production-deployment-verification/demo.py"
+    },
+    {
       "slug": "prompt-injection-verifier",
       "path": "skills/prompt-injection-verifier/SKILL.md",
       "kind": "tool",
@@ -1132,6 +1392,24 @@
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
     },
     {
+      "slug": "prompt-version-audit",
+      "path": "skills/prompt-version-audit/SKILL.md",
+      "kind": "tool",
+      "domain": "development",
+      "version": "1.0.0",
+      "description": "Use when the user needs to check work before it counts \u2014 asks like 'which prompt made this, audit prompt versions, prompt lineage'. Checks: prompt version and diff history; model and parameter record; tool and context snapshot completeness. Returns prompt, model, and config lineage reconstructed or declared missing. Do not use to rewrite prompts as the primary task.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
+    },
+    {
+      "slug": "quote-verifier",
+      "path": "skills/quote-verifier/SKILL.md",
+      "kind": "tool",
+      "domain": "research",
+      "version": "1.0.0",
+      "description": "Use when the user needs to check work before it counts \u2014 asks like 'verify this quote, check quoted text, did they really say that?'. Checks: exact string presence in source; ellipsis and bracket edits disclosed; context that reverses meaning flagged. Returns verbatim match, near-match, or not-found per quote. Do not use to attribute quotes from memory.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
+    },
+    {
       "slug": "rag-citation-checker",
       "path": "skills/rag-citation-checker/SKILL.md",
       "kind": "tool",
@@ -1140,6 +1418,15 @@
       "description": "Verification workflow for RAG pipelines, deep-research agents, legal/medical briefs, and report writers: verify every cited URL, quoted span, and quantitative figure directly against primary sources so summaries never fabricate citations or invert findings.",
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons",
       "bundled_script": "skills/rag-citation-checker/scripts/check_citations.py"
+    },
+    {
+      "slug": "research-report-audit",
+      "path": "skills/research-report-audit/SKILL.md",
+      "kind": "tool",
+      "domain": "research",
+      "version": "1.0.0",
+      "description": "Use when the user needs to check work before it counts \u2014 asks like 'audit this report, check this research, is this conclusion earned?'. Checks: question, method, and sample stated and fit for purpose; sources support the conclusions drawn; missing counter-evidence named. Returns method, sources, and conclusions audited separately. Do not use to write a new report or summarize without checking.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
     },
     {
       "slug": "secret-leak-scanner",
@@ -1206,6 +1493,15 @@
       "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
     },
     {
+      "slug": "source-credibility-checker",
+      "path": "skills/source-credibility-checker/SKILL.md",
+      "kind": "tool",
+      "domain": "research",
+      "version": "1.0.0",
+      "description": "Use when the user needs to check work before it counts \u2014 asks like 'is this source credible?, can I trust this site?, weigh this evidence'. Checks: publisher, authorship, and date signals; primary vs secondary vs aggregator; conflicts of interest and correction history. Returns credibility signals and conflicts stated plainly. Do not use to declare a source true or false by authority alone.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
+    },
+    {
       "slug": "spreadsheet-formula-audit",
       "path": "skills/spreadsheet-formula-audit/SKILL.md",
       "kind": "tool",
@@ -1244,6 +1540,15 @@
       "bundled_script": "skills/stripe-payment-guard/scripts/audit_stripe_guard.py"
     },
     {
+      "slug": "summary-fidelity-checker",
+      "path": "skills/summary-fidelity-checker/SKILL.md",
+      "kind": "tool",
+      "domain": "research",
+      "version": "1.0.0",
+      "description": "Use when the user needs to check work before it counts \u2014 asks like 'check this summary, summary fidelity, did the summary invent anything?'. Checks: each summary claim traced to source; material omissions named; certainty inflated beyond source flagged. Returns added, dropped, and distorted claims listed. Do not use to write a better summary without showing the diff.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
+    },
+    {
       "slug": "take-a-value",
       "path": "skills/take-a-value/SKILL.md",
       "kind": "tool",
@@ -1263,6 +1568,15 @@
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
     },
     {
+      "slug": "test-coverage-audit",
+      "path": "skills/test-coverage-audit/SKILL.md",
+      "kind": "tool",
+      "domain": "development",
+      "version": "1.0.0",
+      "description": "Use when the user needs to check work before it counts \u2014 asks like 'audit test coverage, phantom green, which paths are untested?'. Checks: consequential paths vs covered paths; assertions that cannot fail; mocked-away behavior counted as covered. Returns covered, uncovered, and falsely-covered paths separated. Do not use to write tests as the primary task or chase a percentage.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
+    },
+    {
       "slug": "testing-phantom-green-audit",
       "path": "skills/testing-phantom-green-audit/SKILL.md",
       "kind": "tool",
@@ -1280,6 +1594,25 @@
       "version": "0.1.0",
       "description": "Pre-trade and research verification for stock, options, crypto, and quantitative data-analysis AI agents: verify live quote timestamps, detect stale/cached market data, catch look-ahead and survivorship bias, and enforce strict denominator and fee accounting.",
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
+      "slug": "transaction-reconciliation",
+      "path": "skills/transaction-reconciliation/SKILL.md",
+      "kind": "tool",
+      "domain": "economics",
+      "version": "1.0.0",
+      "description": "Use when the user needs to check work before it counts \u2014 asks like 'reconcile these transactions, do our records match the processor, find unmatched payments'. Checks: match by id and amount across two record sets; missing, duplicate, and amount-mismatch detection; totals tie-out per set. Returns a plain verdict with evidence and stated limits. Do not use to move money, issue refunds, or edit either ledger.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills",
+      "bundled_script": "skills/transaction-reconciliation/demo.py"
+    },
+    {
+      "slug": "translation-accuracy-check",
+      "path": "skills/translation-accuracy-check/SKILL.md",
+      "kind": "tool",
+      "domain": "research",
+      "version": "1.0.0",
+      "description": "Use when the user needs to check work before it counts \u2014 asks like 'check translation accuracy, verify translated text'. Checks: numbers, names, and negations preserved; obligation and modality strength unchanged; idiom and register appropriateness. Returns meaning, numbers, and tone checked segment by segment. Do not use to translate from scratch as the primary task.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
     },
     {
       "slug": "verification-checker",
@@ -1317,6 +1650,16 @@
       "version": "0.1.0",
       "description": "Production webhook security audit for Stripe, GitHub, Slack, Twilio, and SaaS AI agents: enforce raw-body HMAC verification, reject expired timestamp windows, deduplicate replayed event IDs, and fail closed when signing secrets are unset.",
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
+      "slug": "workflow-approval",
+      "path": "skills/workflow-approval/SKILL.md",
+      "kind": "tool",
+      "domain": "governance",
+      "version": "1.0.0",
+      "description": "Use when the user needs to check work before it counts \u2014 asks like 'add approval to this workflow, gate this step, require sign-off before sending, approval workflow'. Checks: consequential steps require recorded approval before execution; requester cannot approve their own step; approvals expire and bind to the exact step content. Returns a plain verdict with evidence and stated limits. Do not use to approve on a human's behalf, or bypass an approval gate.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills",
+      "bundled_script": "skills/workflow-approval/demo.py"
     }
   ],
   "receipt_chains": "https://noetica-public.fly.dev/v1/chains/{receipt_id}",

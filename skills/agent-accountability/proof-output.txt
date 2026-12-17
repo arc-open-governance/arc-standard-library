@@ -1,0 +1,7 @@
+Agent Accountability demo — hash-linked action log
+09:00 agent-a read-report authority: operator-7
+09:05 agent-a send-email authority: operator-7
+09:07 agent-b delete-file authority: NONE — FLAGGED
+Original log integrity breaks: []
+Tampered copy (send-email->send-payment) breaks at rows: [1]
+Verdict: REVIEW — 1 action without recorded authority; tampering detected, claimed != verified

@@ -1,0 +1,6 @@
+Data Provenance demo — lineage chain
+raw-survey.csv: source=None -> output=d7439bee24 [ORIGIN]
+cleaned.csv: source=d7439bee24 -> output=3b066804f6 [LINKED]
+report.csv: source=3b066804f6 -> output=845e918313 [LINKED]
+mystery.csv: source=b23a6a8439 -> output=4f0d9e5f2d [BROKEN LINK]
+Verdict: REVIEW — mystery.csv origin unknown and stays unknown; lineage not invented

@@ -1,0 +1,6 @@
+Workflow Approval demo — consequential steps need a recorded human yes
+- draft-report: ALLOW (not consequential)
+- send-to-customers: ALLOW (approved by operator-7)
+- delete-records: BLOCK (self-approval refused)
+- publish-pricing: BLOCK (no approval recorded)
+Verdict: 2 allowed, 2 blocked; blocked steps did not run
