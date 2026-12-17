@@ -2,7 +2,7 @@
 runtime: "remote"
 url: "https://noetica-public.fly.dev/mcp"
 name: "ARC Open Governance — Examination & Receipts MCP"
-description: "Zero-auth Remote MCP server issuing Ed25519-signed examination receipts, live SVG standing badges, and lookups across 350 Open Alignment Values and 6,909+ register cases."
+description: "Zero-auth Remote MCP server issuing Ed25519-signed examination receipts, live SVG standing badges, and lookups across 350 Open Alignment Values."
 homepage: "https://arcopengovernance.org/library/shelf"
 startCommand:
   type: "http"
