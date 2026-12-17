@@ -5,7 +5,7 @@
   "install_skills_sh": "npx skills add arc-open-governance/arc-standard-library",
   "remote_mcp": "https://noetica-public.fly.dev/mcp",
   "zero_auth_check": "https://noetica-public.fly.dev/v1/check",
-  "total_skills": 130,
+  "total_skills": 132,
   "domains_covered": 10,
   "flagship_suites": [
     {
@@ -1197,6 +1197,15 @@
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
     },
     {
+      "slug": "skill-safety-checker",
+      "path": "skills/skill-safety-checker/SKILL.md",
+      "kind": "tool",
+      "domain": "governance",
+      "version": "0.1.0",
+      "description": "Pre-install safety audit for OpenClaw, Claude Code, Cursor, Codex, and MCP agent skills: inspect SKILL.md instructions, bundled scripts, declared permissions, outbound hosts, credential paths, and obfuscated shell commands before trusting any third-party skill.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
+    },
+    {
       "slug": "spreadsheet-formula-audit",
       "path": "skills/spreadsheet-formula-audit/SKILL.md",
       "kind": "tool",
@@ -1271,6 +1280,15 @@
       "version": "0.1.0",
       "description": "Pre-trade and research verification for stock, options, crypto, and quantitative data-analysis AI agents: verify live quote timestamps, detect stale/cached market data, catch look-ahead and survivorship bias, and enforce strict denominator and fee accounting.",
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
+      "slug": "verification-checker",
+      "path": "skills/verification-checker/SKILL.md",
+      "kind": "tool",
+      "domain": "examination",
+      "version": "0.1.0",
+      "description": "Independent completion and truth verifier for autonomous coding, research, and operations agents: prove an output is true, complete, and actually delivered from observed evidence rather than self-reported status, stale caches, or phantom-green checks.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
     },
     {
       "slug": "wallet-spend-cap",
