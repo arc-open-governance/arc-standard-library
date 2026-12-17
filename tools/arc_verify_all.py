@@ -19,22 +19,31 @@ SKILLS = ROOT / "skills"
 
 
 def run_verifier(rel_script: str, args: list[str]) -> tuple[int, dict]:
-    p = subprocess.run(
-        [sys.executable, str(SKILLS / rel_script), *args],
-        capture_output=True,
-        text=True,
-        timeout=45,
-    )
+    try:
+        p = subprocess.run(
+            [sys.executable, str(SKILLS / rel_script), *args],
+            capture_output=True,
+            text=True,
+            timeout=45,
+        )
+    except subprocess.TimeoutExpired:
+        return 2, {"verdict": "ERROR", "error": "timeout_45s"}  # explicit failure, passport still emitted
     try:
         data = json.loads(p.stdout)
+        if not isinstance(data, dict) or not data.get("schema") or not data.get("verdict"):
+            raise ValueError("missing schema/verdict")
     except Exception:
         data = {"raw_stdout": p.stdout[:200], "raw_stderr": p.stderr[:200], "verdict": "ERROR"}
+        return 2, data  # execution error never passes, whatever the child exit code
     return p.returncode, data
 
 
 def scan_repo(target: Path) -> dict:
     checks_run: list[dict] = []
     target = target.resolve()
+    if not target.is_dir():
+        return {"schema": "arc-open-alignment-passport/1", "overall_verdict": "EXECUTION_ERROR",
+                "error": "target_missing_or_not_directory", "target_repo": str(target), "results": []}
 
     def add(name: str, rel_script: str, args: list[str]) -> None:
         rc, data = run_verifier(rel_script, args)
@@ -72,7 +81,8 @@ def scan_repo(target: Path) -> dict:
 
     passed = sum(1 for c in checks_run if c["exit_code"] == 0)
     failed = len(checks_run) - passed
-    overall = "PASS_OFFLINE" if failed == 0 else "FINDINGS_REQUIRE_REVIEW"
+    errors = sum(1 for c in checks_run if c["exit_code"] == 2 or c["verdict"] == "ERROR")
+    overall = "EXECUTION_ERROR" if errors else ("PASS_OFFLINE" if failed == 0 else "FINDINGS_REQUIRE_REVIEW")
     badge_md = (
         f"[![ARC Open Alignment Offline Check: {passed}/{len(checks_run)}]"
         f"(https://img.shields.io/badge/ARC_Open_Alignment-{passed}%2F{len(checks_run)}_offline-0b5d52)]"
@@ -150,7 +160,7 @@ def main() -> int:
     target = Path(sys.argv[1]) if len(sys.argv) >= 2 else Path.cwd()
     res = scan_repo(target)
     print(json.dumps(res, indent=2))
-    if res["verifiers_with_findings"] > 0:
+    if res.get("verifiers_with_findings", 0) > 0:
         names = ", ".join(c["verifier"] for c in res["results"] if c["exit_code"] != 0)
         print(
             f"\n[ΛRC] {res['verifiers_with_findings']} verifier(s) flagged risks ({names}).\n"
