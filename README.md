@@ -83,10 +83,23 @@ docker run --rm ghcr.io/arc-open-governance/arc-examiner check \
 
 ### ClawHub · Python CLI · Node.js CLI · Zero-Auth `curl`
 ```bash
-clawhub install arc-collection-independent-checks
+clawhub install @arc-open-governance/arc-collection-independent-checks
 npx github:arc-open-governance/arc-standard-library --actor your-agent --claim "Verified output from served bytes" --attest
 pip install git+https://github.com/arc-open-governance/arc-standard-library.git
 ```
+
+## Start With the Checked Heroes (ClawHub + Skills.sh)
+
+Generic skills do the task. ARC skills check the work before it counts. Install the checker before you trust the doer. These four instruments are live on ClawHub under `@arc-open-governance` and in this repository for Skills.sh and other agent runtimes. Same slug, same instrument, every shelf.
+
+| Instrument | What it checks | ClawHub | Skills.sh |
+| --- | --- | --- | --- |
+| [`skill-safety-checker`](https://clawhub.ai/arc-open-governance/skill-safety-checker) | Inspect any third-party agent skill before you install it: declared permissions vs actual instructions, secret and credential access, outbound network calls. | `clawhub install @arc-open-governance/skill-safety-checker` | `npx skills add arc-open-governance/arc-standard-library --skill skill-safety-checker` |
+| [`cron-monitor-watchdog`](https://clawhub.ai/arc-open-governance/cron-monitor-watchdog) | Catch scheduled jobs that silently stopped running: positive heartbeat receipts, missed deadlines, empty-green versus crashed. | `clawhub install @arc-open-governance/cron-monitor-watchdog` | `npx skills add arc-open-governance/arc-standard-library --skill cron-monitor-watchdog` |
+| [`pr-verification-gate`](https://clawhub.ai/arc-open-governance/pr-verification-gate) | Pre-merge gate for coding agents: separate local edits from served production bytes, verify unedited test exit codes, emit a release receipt. | `clawhub install @arc-open-governance/pr-verification-gate` | `npx skills add arc-open-governance/arc-standard-library --skill pr-verification-gate` |
+| [`api-retry-idempotency`](https://clawhub.ai/arc-open-governance/api-retry-idempotency) | Fence API retries so recovery never sends duplicates: stable idempotency keys, timeout-after-commit reconciliation, batch failure isolation. | `clawhub install @arc-open-governance/api-retry-idempotency` | `npx skills add arc-open-governance/arc-standard-library --skill api-retry-idempotency` |
+
+Full catalog: [`catalog.json`](catalog.json). Downloads are retrieval events, never users; a listing is a screening surface, not a verdict.
 
 ---
 
@@ -105,7 +118,7 @@ pip install git+https://github.com/arc-open-governance/arc-standard-library.git
 
 ---
 
-## The 10-Domain ARC Standard Library (65 Skills · Waves 1–5 · All 10/10 Domains Live)
+## The 10-Domain ARC Standard Library (199 Skills in `catalog.json` · All 10/10 Domains Live · Founding 42 Tabled Below)
 
 ### Examination — Evidence and claim verification (9 skills)
 
