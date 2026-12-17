@@ -88,6 +88,18 @@ npx github:arc-open-governance/arc-standard-library --actor your-agent --claim "
 pip install git+https://github.com/arc-open-governance/arc-standard-library.git
 ```
 
+#### Top Checked Agent Skills on ClawHub (catalog)
+
+Generic skills do the task. ARC skills check the work before it counts. Start with one checker:
+
+- **[Cron Monitor Watchdog](https://clawhub.ai/arc-open-governance/cron-monitor-watchdog)** — catch scheduled jobs that silently stopped running. Install: `clawhub install @arc-open-governance/cron-monitor-watchdog`
+- **[PR Verification Gate](https://clawhub.ai/arc-open-governance/pr-verification-gate)** — check supplied release evidence before a pull request counts. Install: `clawhub install @arc-open-governance/pr-verification-gate`
+- **[Skill Safety Checker](https://clawhub.ai/arc-open-governance/skill-safety-checker)** — check any skill before you install it. Install: `clawhub install @arc-open-governance/skill-safety-checker`
+- **[API Retry Idempotency](https://clawhub.ai/arc-open-governance/api-retry-idempotency)** — fence retries so recovery never sends duplicates. Install: `clawhub install @arc-open-governance/api-retry-idempotency`
+- **[Examination Checker (arc-examiner)](https://clawhub.ai/arc-open-governance/arc-examiner)** — verify any agent claim, skill, or output before it counts. Install: `clawhub install @arc-open-governance/arc-examiner`
+
+Full shelf: [clawhub.ai/arc-open-governance](https://clawhub.ai/arc-open-governance) · Checked Agent Skills: [arcopengovernance.org/library/checked-agent-skills](https://arcopengovernance.org/library/checked-agent-skills)
+
 ---
 
 ## Eight Flagship Suites
