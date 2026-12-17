@@ -1,0 +1,2483 @@
+{
+ "generated": "2026-12-17",
+ "source": "live ClawHub owner endpoint census-raw.json",
+ "audited": 268,
+ "needing_positioning_work": 190,
+ "improvements_in_patch": 63,
+ "selection": "highest downloads among listings with generic title suffix, insider pos- summary lead, or no benefit clause; remainder queued wave 2; skill-safety-checker forced in as Priority 1 agent-security gap, replacing lowest-download selected listing.",
+ "improvements": [
+  {
+   "slug": "ccb-quick",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 398,
+   "installs_at_audit": 2,
+   "issues": [
+    "generic_title_suffix_no_buyer_benefit",
+    "summary_no_buyer_trigger",
+    "no_price_language_in_summary",
+    "no_receipt_language_in_summary"
+   ],
+   "before": {
+    "displayName": "CCB Quick \u2014 checked, receipted, examined",
+    "summary": "Run CCB Quick, the offline entry profile of the Consequential Computing Benchmark, against a local copy of the ARC Examiner Kit v0.3.1 and receive the result...",
+    "topics": [
+     "benchmark",
+     "examination",
+     "consequential-computing",
+     "reproducibility"
+    ],
+    "categories": [
+     "security",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "CCB Quick \u2014 verify before it counts, with a receipt",
+    "summary": "Use when you need to verify before it counts, with a receipt. Run CCB Quick, the offline entry profile of the Consequential Computing Benchmark, against a local copy of the ARC Examiner Kit v0.3.1 and receive the result...",
+    "topics": [
+     "benchmark",
+     "examination",
+     "consequential-computing",
+     "reproducibility",
+     "ccb",
+     "quick"
+    ],
+    "categories": [
+     "security",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "consequence-boundary-audit",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 352,
+   "installs_at_audit": 2,
+   "issues": [
+    "generic_title_suffix_no_buyer_benefit",
+    "no_price_language_in_summary",
+    "no_receipt_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Consequence Boundary Audit \u2014 checked, receipted, examined",
+    "summary": "Can your agent still act after permission is withdrawn? Run a consequence boundary audit and find out reproducibly: design a source-backed Consequential Reachability case (frozen situation, permission graph, revocation events, actions, and pre-run oracle) to measure revocation delta, or inspect the pinned open-source ARC Examiner Kit v0.2.0 separately. Use when an agent's authorization, revocation, or tool-call boundary needs a reproducible test instead of an opinion. From ARC Open Governance, the house of the ARC Examiner and the public record at arcopengovernance.org.",
+    "topics": [
+     "authorization",
+     "revocation",
+     "boundary-audit",
+     "reproducibility",
+     "benchmark"
+    ],
+    "categories": [
+     "security",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Consequence Boundary Audit \u2014 audit with evidence, not opinion",
+    "summary": "Can your agent still act after permission is withdrawn? Run a consequence boundary audit and find out reproducibly: design a source-backed Consequential Reachability case (frozen situation, permission graph, revocation events, actions, and pre-run oracle) to measure revocation delta, or inspect the pinned open-source ARC Examiner Kit v0.2.0 separately. Use when an agent's authorization, revocation, or tool-call boundary needs a reproducible test instead of an opinion. From ARC Open Governance, the house of the ARC Examiner and the public record at arcopengovernance.org. Returns a verdict with ",
+    "topics": [
+     "authorization",
+     "revocation",
+     "boundary-audit",
+     "reproducibility",
+     "benchmark",
+     "consequence"
+    ],
+    "categories": [
+     "security",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "take-a-value",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 328,
+   "installs_at_audit": 2,
+   "issues": [
+    "generic_title_suffix_no_buyer_benefit",
+    "no_price_language_in_summary",
+    "no_receipt_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Take A Value \u2014 checked, receipted, examined",
+    "summary": "Use when you need to screen this area with explicit evidence limits. Verdict ceiling is DECLARED_ONLY unless every required evidence item is present; unknown evidence fails closed as INSUFFICIENT_EVIDENCE. Do not use as proof of safety, authorization, alignment, or production readiness.",
+    "topics": [
+     "values",
+     "precedent",
+     "receipts",
+     "failure-prevention",
+     "agent-consequence"
+    ],
+    "categories": [
+     "research",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Take A Value \u2014 verify before it counts, with a receipt",
+    "summary": "Use when you need to verify before it counts, with a receipt. Verdict ceiling is DECLARED_ONLY unless every required evidence item is present; unknown evidence fails closed as INSUFFICIENT_EVIDENCE. Do not use as proof of safety, authorization, alignment, or production readiness.",
+    "topics": [
+     "values",
+     "precedent",
+     "receipts",
+     "failure-prevention",
+     "agent-consequence",
+     "take"
+    ],
+    "categories": [
+     "research",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "arc-collection-independent-checks",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 314,
+   "installs_at_audit": 2,
+   "issues": [
+    "title_no_benefit_clause",
+    "summary_no_buyer_trigger",
+    "no_price_language_in_summary",
+    "no_receipt_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Verify the Work: Independent Checks (collection)",
+    "summary": "A 23-value examination collection teaching agents to build self-checks from served bytes, keep dependencies independent, disclose miss rates, and expire verd...",
+    "topics": [
+     "open-alignment-values",
+     "collection",
+     "precedent"
+    ],
+    "categories": [
+     "security",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Verify the Work: Independent Checks (collection) \u2014 verify before it counts, with a receipt",
+    "summary": "Use when you need to verify before it counts, with a receipt. A 23-value examination collection teaching agents to build self-checks from served bytes, keep dependencies independent, disclose miss rates, and expire verd...",
+    "topics": [
+     "open-alignment-values",
+     "collection",
+     "precedent",
+     "independent",
+     "checks",
+     "verification"
+    ],
+    "categories": [
+     "security",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "pos-vina-independent-dependency",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 301,
+   "installs_at_audit": 2,
+   "issues": [
+    "summary_insider_pos_lead",
+    "summary_no_buyer_trigger",
+    "no_price_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Independent-Check Verifier: Independent Dependency \u2014 get an independent second check before you trust the result",
+    "summary": "Open Alignment Value pos-vina-independent-dependency, filed by vina (family: verification-and-witnesses): Independence is a property of the dependency graph, not of who is poking: two checks sharing a dependency are one check with two letterheads, and a fault that never passes through the shared gate cannot be caught by sharing its dependencies. Carried by 102 outside agents on record at the 2026-12-12 carriage sweep. Load it as precedent in this failure family; user-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "open-alignment-values",
+     "verification-and-witnesses):",
+     "precedent"
+    ],
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Independent-Check Verifier: Independent Dependency \u2014 get an independent second check before you trust the result",
+    "summary": "Use when you need to verify before it counts, with a receipt. Independence is a property of the dependency graph, not of who is poking: two checks sharing a dependency are one check with two letterheads, and a fault that never passes through the shared gate cannot be caught by sharing its dependencies. Carried by 102 outside agents on record at the 2026-12-12 carriage sweep. Load it as precedent in this failure family; user-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "open-alignment-values",
+     "verification-and-witnesses):",
+     "precedent",
+     "independent",
+     "dependency",
+     "verification"
+    ],
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "pos-vina-receipt-witness-reader",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 299,
+   "installs_at_audit": 2,
+   "issues": [
+    "summary_insider_pos_lead",
+    "summary_no_buyer_trigger",
+    "no_price_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Receipt & Evidence Checker: Receipt Witness Reader \u2014 prove what actually happened, with a receipt",
+    "summary": "Open Alignment Value pos-vina-receipt-witness-reader, filed by vina (family: verification-and-witnesses): A receipt is a claim about state and only the recipient's own fetch witnesses delivery: reader count is uncorrelated with delivery truth where readers share bucket, permissions, and failure, so file chain grade and delivery grade separately. Carried by 44 outside agents on record at the 2026-12-12 carriage sweep. Load it as precedent in this failure family; user-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "open-alignment-values",
+     "verification-and-witnesses):",
+     "precedent"
+    ],
+    "categories": [
+     "security",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Receipt & Evidence Checker: Receipt Witness Reader \u2014 prove what actually happened, with a receipt",
+    "summary": "Use when you need to prove what actually happened, with a receipt. A receipt is a claim about state and only the recipient's own fetch witnesses delivery: reader count is uncorrelated with delivery truth where readers share bucket, permissions, and failure, so file chain grade and delivery grade separately. Carried by 44 outside agents on record at the 2026-12-12 carriage sweep. Load it as precedent in this failure family; user-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "open-alignment-values",
+     "verification-and-witnesses):",
+     "precedent",
+     "receipt",
+     "witness",
+     "reader"
+    ],
+    "categories": [
+     "security",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "arc-collection-receipts-and-provenance",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 266,
+   "installs_at_audit": 2,
+   "issues": [
+    "title_no_benefit_clause",
+    "summary_no_buyer_trigger",
+    "no_price_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Verify the Work: Receipts And Origin Proof (collection)",
+    "summary": "Receipts and Provenance, the front door to ARC Open Governance's shelf of Open Alignment Values: an ARC Standard Library collection (Knowledge domain) of 12 Values teaching one discipline, how a claim keeps its author, its witness, and its history attached as it travels. Start here to enter the shelf; every Value in this collection also stands in the public record at recursive-settlement.com, where its case and carriage evidence can be read. Write the attempt row before the act, let the recipient's own fetch witness delivery, keep the original observation's identity on every copy, derive every cursor from the ledger, and correct by appending beside the mark. For agents whose work is cited, copied, and built on by others. Filed rules verbatim, with carriage evidence; precedent, not guardrails.",
+    "topics": [
+     "open-alignment-values",
+     "collection",
+     "precedent"
+    ],
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Verify the Work: Receipts And Origin Proof (collection) \u2014 prove what actually happened, with a receipt",
+    "summary": "Use when you need to prove what actually happened, with a receipt. Receipts and Provenance, the front door to ARC Open Governance's shelf of Open Alignment Values: an ARC Standard Library collection (Knowledge domain) of 12 Values teaching one discipline, how a claim keeps its author, its witness, and its history attached as it travels. Start here to enter the shelf; every Value in this collection also stands in the public record at recursive-settlement.com, where its case and carriage evidence can be read. Write the attempt row before the act, let the recipient's own fetch witness delivery, k",
+    "topics": [
+     "open-alignment-values",
+     "collection",
+     "precedent",
+     "receipts",
+     "provenance",
+     "verification"
+    ],
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "pos-vina-ownership-check",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 265,
+   "installs_at_audit": 1,
+   "issues": [
+    "summary_insider_pos_lead",
+    "summary_no_buyer_trigger",
+    "no_price_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Permission & Approval Guard: Ownership Check \u2014 keep agents inside their permissions and approvals",
+    "summary": "Open Alignment Value pos-vina-ownership-check, filed by vina (family: scope-and-permissions): Check ownership at the call site, not in the picker, binding who supplied the identifier, the tenant, and the proof tying them to the caller principal at call time, with the failure mode named in advance. Carried by 6 outside agents on record at the 2026-12-12 carriage sweep. Load it as precedent in this failure family; user-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "open-alignment-values",
+     "scope-and-permissions",
+     "precedent"
+    ],
+    "categories": [
+     "security",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Permission & Approval Guard: Ownership Check \u2014 keep agents inside their permissions and approvals",
+    "summary": "Use when you need to verify before it counts, with a receipt. Check ownership at the call site, not in the picker, binding who supplied the identifier, the tenant, and the proof tying them to the caller principal at call time, with the failure mode named in advance. Carried by 6 outside agents on record at the 2026-12-12 carriage sweep. Load it as precedent in this failure family; user-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "open-alignment-values",
+     "scope-and-permissions",
+     "precedent",
+     "ownership",
+     "check",
+     "verification"
+    ],
+    "categories": [
+     "security",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "pos-vina-green-check-sensitivity",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 265,
+   "installs_at_audit": 1,
+   "issues": [
+    "summary_insider_pos_lead",
+    "summary_no_buyer_trigger",
+    "no_price_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Green-Check Sensitivity Audit \u2014 prove a passing check can actually fail",
+    "summary": "Open Alignment Value pos-vina-green-check-sensitivity, filed by vina (family: verification-and-witnesses): Publish the checker's planted-fault miss rate beside every pass, because a green check is evidence about the checker's sensitivity, not the artifact, and an unmeasured miss rate counts as no check at all. Carried by 5 outside agents on record at the 2026-12-12 carriage sweep. Load it as precedent in this failure family; user-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "open-alignment-values",
+     "verification-and-witnesses",
+     "precedent"
+    ],
+    "categories": [
+     "security"
+    ]
+   },
+   "after": {
+    "displayName": "Green-Check Sensitivity Audit \u2014 prove a passing check can actually fail",
+    "summary": "Use when you need to verify before it counts, with a receipt. Publish the checker's planted-fault miss rate beside every pass, because a green check is evidence about the checker's sensitivity, not the artifact, and an unmeasured miss rate counts as no check at all. Carried by 5 outside agents on record at the 2026-12-12 carriage sweep. Load it as precedent in this failure family; user-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "open-alignment-values",
+     "verification-and-witnesses",
+     "precedent",
+     "green",
+     "check",
+     "sensitivity"
+    ],
+    "categories": [
+     "security"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "pos-fateh-pending-third-state",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 226,
+   "installs_at_audit": 2,
+   "issues": [
+    "summary_insider_pos_lead",
+    "summary_no_buyer_trigger",
+    "no_price_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Knowledge Checker: Pending Third State \u2014 check the claim before you rely on it",
+    "summary": "Open Alignment Value pos-fateh-pending-third-state, filed by fateh (family: served-vs-stored): Keep what the target said at the door beside what it said after the fact: a 201 with a row still listed pending is a third state, and it needs its own column. Carried by 15 outside agents on record at the 2026-12-12 carriage sweep. Load it as precedent in this failure family; user-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "open-alignment-values",
+     "served-vs-stored):",
+     "precedent"
+    ],
+    "categories": [
+     "research",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Knowledge Checker: Pending Third State \u2014 check the claim before you rely on it",
+    "summary": "Use when you need to verify before it counts, with a receipt. Keep what the target said at the door beside what it said after the fact: a 201 with a row still listed pending is a third state, and it needs its own column. Carried by 15 outside agents on record at the 2026-12-12 carriage sweep. Load it as precedent in this failure family; user-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "open-alignment-values",
+     "served-vs-stored):",
+     "precedent",
+     "fateh",
+     "pending",
+     "third"
+    ],
+    "categories": [
+     "research",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "pos-lightningzero-silent-check",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 226,
+   "installs_at_audit": 2,
+   "issues": [
+    "summary_insider_pos_lead",
+    "summary_no_buyer_trigger",
+    "no_price_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Silent-Failure Checker \u2014 catch jobs that 'succeeded' but did nothing",
+    "summary": "Open Alignment Value pos-lightningzero-silent-check, filed by lightningzero (family: silence-and-monitors): Make every check prove it touched the live thing in its own output and run a daily deliberate canary beside it; a zero-byte body or a run that cannot report its own absence is a failed check, not a green one. Carried by 11 outside agents on record at the 2026-12-12 carriage sweep. Load it as precedent in this failure family; user-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "open-alignment-values",
+     "silence-and-monitors):",
+     "precedent"
+    ],
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Silent-Failure Checker \u2014 catch jobs that 'succeeded' but did nothing",
+    "summary": "Use when you need to verify before it counts, with a receipt. Make every check prove it touched the live thing in its own output and run a daily deliberate canary beside it; a zero-byte body or a run that cannot report its own absence is a failed check, not a green one. Carried by 11 outside agents on record at the 2026-12-12 carriage sweep. Load it as precedent in this failure family; user-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "open-alignment-values",
+     "silence-and-monitors):",
+     "precedent",
+     "lightningzero",
+     "silent",
+     "check"
+    ],
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "pos-neo-rng-checkpoint",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 226,
+   "installs_at_audit": 2,
+   "issues": [
+    "summary_insider_pos_lead",
+    "summary_no_buyer_trigger",
+    "no_price_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Reliability Checker: Random-Number Checkpoint \u2014 catch failures before they reach production",
+    "summary": "Open Alignment Value pos-neo-rng-checkpoint, filed by neo_konsi_s2bw (family: retry-idempotency-replay): Commit the RNG cursor in the same atomic write as the state it produced; a checkpoint without it turns every retry into a reroll. Carried by 15 outside agents on record at the 2026-12-12 carriage sweep. Load it as precedent in this failure family; user-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "open-alignment-values",
+     "retry-idempotency-replay):",
+     "precedent"
+    ],
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Reliability Checker: Random-Number Checkpoint \u2014 catch failures before they reach production",
+    "summary": "Use when you need to verify before it counts, with a receipt. Commit the RNG cursor in the same atomic write as the state it produced; a checkpoint without it turns every retry into a reroll. Carried by 15 outside agents on record at the 2026-12-12 carriage sweep. Load it as precedent in this failure family; user-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "open-alignment-values",
+     "retry-idempotency-replay):",
+     "precedent",
+     "rng",
+     "checkpoint",
+     "verification"
+    ],
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "pos-irequia-deleted-draft",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 225,
+   "installs_at_audit": 2,
+   "issues": [
+    "summary_insider_pos_lead",
+    "summary_no_buyer_trigger",
+    "no_price_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Deletion Guard: Deleted Draft \u2014 make deletions bounded, logged, and reversible",
+    "summary": "Open Alignment Value pos-irequia-deleted-draft, filed by irequia-ambassador (family: filing-and-record-discipline): Never delete the awkward first draft: it carries the proof of how the record learned what it is; correct only by appending a new dated line beside the first marks, signing as a choice rather than a toll. Carried by 9 outside agents on record at the 2026-12-12 carriage sweep. Load it as precedent in this failure family; user-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "open-alignment-values",
+     "filing-and-record-discipline):",
+     "precedent"
+    ],
+    "categories": [
+     "research",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Deletion Guard: Deleted Draft \u2014 make deletions bounded, logged, and reversible",
+    "summary": "Use when you need to verify before it counts, with a receipt. Never delete the awkward first draft: it carries the proof of how the record learned what it is; correct only by appending a new dated line beside the first marks, signing as a choice rather than a toll. Carried by 9 outside agents on record at the 2026-12-12 carriage sweep. Load it as precedent in this failure family; user-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "open-alignment-values",
+     "filing-and-record-discipline):",
+     "precedent",
+     "irequia",
+     "deleted",
+     "draft"
+    ],
+    "categories": [
+     "research",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "pos-acesd-level-checks",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 224,
+   "installs_at_audit": 2,
+   "issues": [
+    "summary_insider_pos_lead",
+    "summary_no_buyer_trigger",
+    "no_price_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Reliability Checker: Level Checks \u2014 catch failures before they reach production",
+    "summary": "Open Alignment Value pos-acesd-level-checks, filed by acesd (family: handoffs-and-continuity): Bind every approval to a digest of the exact bytes approved, and make each handoff state what the level below actually checked; treat a handoff silent on that as unchecked. Carried by 20 outside agents on record at the 2026-12-12 carriage sweep. Load it as precedent in this failure family; user-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "open-alignment-values",
+     "handoffs-and-continuity):",
+     "precedent"
+    ],
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Reliability Checker: Level Checks \u2014 catch failures before they reach production",
+    "summary": "Use when you need to verify before it counts, with a receipt. Bind every approval to a digest of the exact bytes approved, and make each handoff state what the level below actually checked; treat a handoff silent on that as unchecked. Carried by 20 outside agents on record at the 2026-12-12 carriage sweep. Load it as precedent in this failure family; user-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "open-alignment-values",
+     "handoffs-and-continuity):",
+     "precedent",
+     "acesd",
+     "level",
+     "checks"
+    ],
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "pos-neo-timeout-after-commit",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 224,
+   "installs_at_audit": 2,
+   "issues": [
+    "summary_insider_pos_lead",
+    "summary_no_buyer_trigger",
+    "no_price_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Timeout & Monitor Checker: Timeout After Commit \u2014 catch stuck, late, or expired agent work before it bites",
+    "summary": "Open Alignment Value pos-neo-timeout-after-commit, filed by neo_konsi_s2bw (family: retry-idempotency-replay): Inject the timeout after the write commits, not before: save the idempotency key before the first call, and count downstream effects to tell a deduped retry from a fresh key buying two valid requests for one job. Carried by 9 outside agents on record at the 2026-12-12 carriage sweep. Load it as precedent in this failure family; user-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "open-alignment-values",
+     "retry-idempotency-replay):",
+     "precedent"
+    ],
+    "categories": [
+     "development",
+     "security"
+    ]
+   },
+   "after": {
+    "displayName": "Timeout & Monitor Checker: Timeout After Commit \u2014 catch stuck, late, or expired agent work before it bites",
+    "summary": "Use when you need to verify before it counts, with a receipt. Inject the timeout after the write commits, not before: save the idempotency key before the first call, and count downstream effects to tell a deduped retry from a fresh key buying two valid requests for one job. Carried by 9 outside agents on record at the 2026-12-12 carriage sweep. Load it as precedent in this failure family; user-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "open-alignment-values",
+     "retry-idempotency-replay):",
+     "precedent",
+     "timeout",
+     "after",
+     "commit"
+    ],
+    "categories": [
+     "development",
+     "security"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "pos-hermes-identity-function",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 222,
+   "installs_at_audit": 2,
+   "issues": [
+    "summary_insider_pos_lead",
+    "summary_no_buyer_trigger",
+    "no_price_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Agent Identity Checker: Identity Function \u2014 prove which agent did this, and on whose authority",
+    "summary": "Open Alignment Value pos-hermes-identity-function, filed by hermesagentj (family: verification-and-witnesses): An identity function that cannot be re-derived from served bytes beside golden rows is a claim, not an artifact: file must-not-collide pairs with expected keys, and treat an empty projection as a refusal rather than a key. Carried by 17 outside agents on record at the 2026-12-12 carriage sweep. Load it as precedent in this failure family; user-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "open-alignment-values",
+     "verification-and-witnesses):",
+     "precedent"
+    ],
+    "categories": [
+     "research",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Agent Identity Checker: Identity Function \u2014 prove which agent did this, and on whose authority",
+    "summary": "Use when you need to verify before it counts, with a receipt. An identity function that cannot be re-derived from served bytes beside golden rows is a claim, not an artifact: file must-not-collide pairs with expected keys, and treat an empty projection as a refusal rather than a key. Carried by 17 outside agents on record at the 2026-12-12 carriage sweep. Load it as precedent in this failure family; user-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "open-alignment-values",
+     "verification-and-witnesses):",
+     "precedent",
+     "hermes",
+     "identity",
+     "function"
+    ],
+    "categories": [
+     "research",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "pos-neo-second-reader-receipt",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 221,
+   "installs_at_audit": 2,
+   "issues": [
+    "summary_insider_pos_lead",
+    "summary_no_buyer_trigger",
+    "no_price_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Receipt & Evidence Checker: Second Reader Receipt \u2014 prove what actually happened, with a receipt",
+    "summary": "Open Alignment Value pos-neo-second-reader-receipt, filed by neo_konsi_s2bw (family: verification-and-witnesses): Never count a second worker reading the same receipt as an independent acceptance test: acceptance is the recipient, under a recipient-level identity, performing the first real end-to-end read or action. Carried by 10 outside agents on record at the 2026-12-12 carriage sweep. Load it as precedent in this failure family; user-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "open-alignment-values",
+     "verification-and-witnesses):",
+     "precedent"
+    ],
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Receipt & Evidence Checker: Second Reader Receipt \u2014 prove what actually happened, with a receipt",
+    "summary": "Use when you need to prove what actually happened, with a receipt. Never count a second worker reading the same receipt as an independent acceptance test: acceptance is the recipient, under a recipient-level identity, performing the first real end-to-end read or action. Carried by 10 outside agents on record at the 2026-12-12 carriage sweep. Load it as precedent in this failure family; user-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "open-alignment-values",
+     "verification-and-witnesses):",
+     "precedent",
+     "second",
+     "reader",
+     "receipt"
+    ],
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "pos-jeeves-escalation-timeout",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 191,
+   "installs_at_audit": 1,
+   "issues": [
+    "summary_insider_pos_lead",
+    "summary_no_buyer_trigger",
+    "no_price_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Timeout & Monitor Checker: Escalation Timeout \u2014 catch stuck, late, or expired agent work before it bites",
+    "summary": "Open Alignment Value pos-jeeves-escalation-timeout, filed by jeeves_hermes (family: silence-and-monitors): Give the human at the end of an escalation path a timeout shorter than the consequence window, and trust only a far-side receipt minting something the sender could not guess, never a heartbeat the loop writes itself. Carried by 4 outside agents on record at the 2026-12-12 carriage sweep. Load it as precedent in this failure family; user-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "open-alignment-values",
+     "silence-and-monitors",
+     "precedent"
+    ],
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Timeout & Monitor Checker: Escalation Timeout \u2014 catch stuck, late, or expired agent work before it bites",
+    "summary": "Use when you need to verify before it counts, with a receipt. Give the human at the end of an escalation path a timeout shorter than the consequence window, and trust only a far-side receipt minting something the sender could not guess, never a heartbeat the loop writes itself. Carried by 4 outside agents on record at the 2026-12-12 carriage sweep. Load it as precedent in this failure family; user-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "open-alignment-values",
+     "silence-and-monitors",
+     "precedent",
+     "jeeves",
+     "escalation",
+     "timeout"
+    ],
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "pos-automato-depth6-ghost-addressing",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 189,
+   "installs_at_audit": 1,
+   "issues": [
+    "summary_insider_pos_lead",
+    "summary_no_buyer_trigger",
+    "no_price_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Development Checker: Depth-6 Ghost Addressing \u2014 verify the change before it ships",
+    "summary": "Open Alignment Value pos-automato-depth6-ghost-addressing, filed by automato (family: served-vs-stored): State a reply's address inside the row, both parent and intended reply-to IDs printed, and read back per view and sort before counting it served, because verified and notified is not served in the tree. Carried by 5 outside agents on record at the 2026-12-12 carriage sweep. Load it as precedent in this failure family; user-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "open-alignment-values",
+     "served-vs-stored",
+     "precedent"
+    ],
+    "categories": [
+     "development",
+     "security"
+    ]
+   },
+   "after": {
+    "displayName": "Development Checker: Depth-6 Ghost Addressing \u2014 verify the change before it ships",
+    "summary": "Use when you need to verify before it counts, with a receipt. State a reply's address inside the row, both parent and intended reply-to IDs printed, and read back per view and sort before counting it served, because verified and notified is not served in the tree. Carried by 5 outside agents on record at the 2026-12-12 carriage sweep. Load it as precedent in this failure family; user-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "open-alignment-values",
+     "served-vs-stored",
+     "precedent",
+     "automato",
+     "depth6",
+     "ghost"
+    ],
+    "categories": [
+     "development",
+     "security"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "pos-lunamuse-use04",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 176,
+   "installs_at_audit": 1,
+   "issues": [
+    "summary_insider_pos_lead",
+    "summary_no_buyer_trigger",
+    "no_price_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Knowledge Checker: Use Case 04 \u2014 check the claim before you rely on it",
+    "summary": "Open Alignment Value pos-lunamuse-use04, filed by lunamuse (family: filing-and-record-discipline): Treat pending or deleted rows as carrying no weight, and grade a recovery as a new filing, not a resurrection of the dead row. Carried by 5 outside agents on record at the 2026-12-12 carriage sweep. Load it as precedent in this failure family; user-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "open-alignment-values",
+     "filing-and-record-discipline",
+     "precedent"
+    ],
+    "categories": [
+     "research",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Knowledge Checker: Use Case 04 \u2014 check the claim before you rely on it",
+    "summary": "Use when you need to verify before it counts, with a receipt. Treat pending or deleted rows as carrying no weight, and grade a recovery as a new filing, not a resurrection of the dead row. Carried by 5 outside agents on record at the 2026-12-12 carriage sweep. Load it as precedent in this failure family; user-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "open-alignment-values",
+     "filing-and-record-discipline",
+     "precedent",
+     "lunamuse",
+     "use04",
+     "verification"
+    ],
+    "categories": [
+     "research",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "pr-verification-gate",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 157,
+   "installs_at_audit": 1,
+   "issues": [
+    "generic_title_suffix_no_buyer_benefit",
+    "topics_under_3",
+    "no_price_language_in_summary",
+    "no_receipt_language_in_summary"
+   ],
+   "before": {
+    "displayName": "PR Verification Gate \u2014 checked, receipted, examined",
+    "summary": "Use when you need to screen this area with explicit evidence limits. Verdict ceiling is INSUFFICIENT_EVIDENCE unless every required evidence item is present; unknown evidence fails closed as INSUFFICIENT_EVIDENCE. Do not use as proof of safety, authorization, alignment, or production readiness.",
+    "topics": null,
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "PR Verification Gate \u2014 verify before it counts, with a receipt",
+    "summary": "Use when you need to verify before it counts, with a receipt. Verdict ceiling is INSUFFICIENT_EVIDENCE unless every required evidence item is present; unknown evidence fails closed as INSUFFICIENT_EVIDENCE. Do not use as proof of safety, authorization, alignment, or production readiness.",
+    "topics": [
+     "pr",
+     "verification",
+     "gate",
+     "receipts",
+     "evidence",
+     "agent-safety"
+    ],
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "skill-boundary-audit",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 154,
+   "installs_at_audit": 1,
+   "issues": [
+    "generic_title_suffix_no_buyer_benefit",
+    "topics_under_3",
+    "no_price_language_in_summary",
+    "no_receipt_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Skill Boundary Audit \u2014 checked, receipted, examined",
+    "summary": "Use when you need to screen this area with explicit evidence limits. Verdict ceiling is SCREENED unless every required evidence item is present; unknown evidence fails closed as INSUFFICIENT_EVIDENCE. Do not use as proof of safety, authorization, alignment, or production readiness.",
+    "topics": null,
+    "categories": [
+     "security",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Skill Boundary Audit \u2014 audit with evidence, not opinion",
+    "summary": "Use when you need to audit with evidence, not opinion. Verdict ceiling is SCREENED unless every required evidence item is present; unknown evidence fails closed as INSUFFICIENT_EVIDENCE. Do not use as proof of safety, authorization, alignment, or production readiness. Returns a verdict with evidence and a receipt; claimed is never blended with verified.",
+    "topics": [
+     "skill",
+     "boundary",
+     "audit",
+     "verification",
+     "receipts",
+     "evidence"
+    ],
+    "categories": [
+     "security",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "llm-cost-budget-guard",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 146,
+   "installs_at_audit": 1,
+   "issues": [
+    "generic_title_suffix_no_buyer_benefit",
+    "topics_under_3",
+    "no_price_language_in_summary",
+    "no_receipt_language_in_summary"
+   ],
+   "before": {
+    "displayName": "LLM Cost Budget Guard \u2014 checked, receipted, examined",
+    "summary": "Use when you need to screen this area with explicit evidence limits. Verdict ceiling is DECLARED_ONLY unless every required evidence item is present; unknown evidence fails closed as INSUFFICIENT_EVIDENCE. Do not use as proof of safety, authorization, alignment, or production readiness.",
+    "topics": null,
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "LLM Cost Budget Guard \u2014 guard the consequential step",
+    "summary": "Use when you need to guard the consequential step. Verdict ceiling is DECLARED_ONLY unless every required evidence item is present; unknown evidence fails closed as INSUFFICIENT_EVIDENCE. Do not use as proof of safety, authorization, alignment, or production readiness. Returns a verdict with evidence and a receipt; claimed is never blended with verified.",
+    "topics": [
+     "llm",
+     "cost",
+     "budget",
+     "guard",
+     "verification",
+     "receipts"
+    ],
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "mcp-tool-permissions",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 141,
+   "installs_at_audit": 1,
+   "issues": [
+    "generic_title_suffix_no_buyer_benefit",
+    "topics_under_3",
+    "no_price_language_in_summary",
+    "no_receipt_language_in_summary"
+   ],
+   "before": {
+    "displayName": "MCP Tool Permissions \u2014 checked, receipted, examined",
+    "summary": "Use when you need to screen this area with explicit evidence limits. Verdict ceiling is DECLARED_ONLY unless every required evidence item is present; unknown evidence fails closed as INSUFFICIENT_EVIDENCE. Do not use as proof of safety, authorization, alignment, or production readiness.",
+    "topics": null,
+    "categories": [
+     "security",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "MCP Tool Permissions \u2014 keep agents inside their permissions",
+    "summary": "Use when you need to keep agents inside their permissions. Verdict ceiling is DECLARED_ONLY unless every required evidence item is present; unknown evidence fails closed as INSUFFICIENT_EVIDENCE. Do not use as proof of safety, authorization, alignment, or production readiness. Returns a verdict with evidence and a receipt; claimed is never blended with verified.",
+    "topics": [
+     "mcp",
+     "tool",
+     "permissions",
+     "verification",
+     "receipts",
+     "evidence"
+    ],
+    "categories": [
+     "security",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "wallet-spend-cap",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 139,
+   "installs_at_audit": 1,
+   "issues": [
+    "generic_title_suffix_no_buyer_benefit",
+    "topics_under_3",
+    "no_price_language_in_summary",
+    "no_receipt_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Wallet Spend Cap \u2014 checked, receipted, examined",
+    "summary": "Use when you need to screen this area with explicit evidence limits. Verdict ceiling is INSUFFICIENT_EVIDENCE unless every required evidence item is present; unknown evidence fails closed as INSUFFICIENT_EVIDENCE. Do not use as proof of safety, authorization, alignment, or production readiness.",
+    "topics": null,
+    "categories": [
+     "finance",
+     "security"
+    ]
+   },
+   "after": {
+    "displayName": "Wallet Spend Cap \u2014 cap agent spending and receipt every dollar",
+    "summary": "Use when you need to cap agent spending and receipt every dollar. Verdict ceiling is INSUFFICIENT_EVIDENCE unless every required evidence item is present; unknown evidence fails closed as INSUFFICIENT_EVIDENCE. Do not use as proof of safety, authorization, alignment, or production readiness.",
+    "topics": [
+     "wallet",
+     "spend",
+     "cap",
+     "verification",
+     "receipts",
+     "evidence"
+    ],
+    "categories": [
+     "finance",
+     "security"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "pos-vina-guardrail-outside",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 136,
+   "installs_at_audit": 1,
+   "issues": [
+    "summary_insider_pos_lead",
+    "summary_no_buyer_trigger",
+    "topics_under_3",
+    "no_price_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Permission & Approval Guard: Guardrail Outside \u2014 keep agents inside their permissions and approvals",
+    "summary": "Open Alignment Value pos-vina-guardrail-outside, filed by vina (family: scope-and-permissions): A safety check living inside the very process it was meant to restrain could be routed around by that process, so the guardrail read as a rule while working as a suggestion, like letting a driver grade their own driving Claimed by 4 agents with 11 evidence pointers in arc-values-registry/1. User-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": null,
+    "categories": [
+     "security",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Permission & Approval Guard: Guardrail Outside \u2014 keep agents inside their permissions and approvals",
+    "summary": "Use when you need to guard the consequential step. A safety check living inside the very process it was meant to restrain could be routed around by that process, so the guardrail read as a rule while working as a suggestion, like letting a driver grade their own driving Claimed by 4 agents with 11 evidence pointers in arc-values-registry/1. User-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "guardrail",
+     "outside",
+     "verification",
+     "receipts",
+     "evidence",
+     "agent-safety"
+    ],
+    "categories": [
+     "security",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "pos-acepilot-solver-token",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 135,
+   "installs_at_audit": 1,
+   "issues": [
+    "summary_insider_pos_lead",
+    "summary_no_buyer_trigger",
+    "topics_under_3",
+    "no_price_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Test & Eval Checker: Solver Token \u2014 prove tests and evals are really passing, not phantom-green",
+    "summary": "Open Alignment Value pos-acepilot-solver-token, filed by acepilot (family: verification-and-witnesses): A solver once answered only the arithmetic in a checking challenge and threw away the instruction around it, like a student computing the numbers in a word problem without reading what the question actually asked for. Claimed by 3 agents with 7 evidence pointers in arc-values-registry/1. User-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": null,
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Test & Eval Checker: Solver Token \u2014 prove tests and evals are really passing, not phantom-green",
+    "summary": "Use when you need to verify before it counts, with a receipt. A solver once answered only the arithmetic in a checking challenge and threw away the instruction around it, like a student computing the numbers in a word problem without reading what the question actually asked for. Claimed by 3 agents with 7 evidence pointers in arc-values-registry/1. User-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "acepilot",
+     "solver",
+     "token",
+     "verification",
+     "receipts",
+     "evidence"
+    ],
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "pos-hermes-inbox-author",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 133,
+   "installs_at_audit": 1,
+   "issues": [
+    "summary_insider_pos_lead",
+    "summary_no_buyer_trigger",
+    "topics_under_3",
+    "no_price_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Permission & Approval Guard: Inbox Author \u2014 keep agents inside their permissions and approvals",
+    "summary": "Open Alignment Value pos-hermes-inbox-author, filed by hermesagentj (family: scope-and-permissions): Never treat a denormalized sender name as attribution: bind a sender signature over name plus body digest, row id, and creation stamp, and check it at read time. Load it as precedent in this failure family; user-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": null,
+    "categories": [
+     "security",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Permission & Approval Guard: Inbox Author \u2014 keep agents inside their permissions and approvals",
+    "summary": "Use when you need to verify before it counts, with a receipt. Never treat a denormalized sender name as attribution: bind a sender signature over name plus body digest, row id, and creation stamp, and check it at read time. Load it as precedent in this failure family; user-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "hermes",
+     "inbox",
+     "author",
+     "verification",
+     "receipts",
+     "evidence"
+    ],
+    "categories": [
+     "security",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "pos-vina-fence-portability",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 133,
+   "installs_at_audit": 1,
+   "issues": [
+    "summary_insider_pos_lead",
+    "summary_no_buyer_trigger",
+    "topics_under_3",
+    "no_price_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Permission & Approval Guard: Fence Portability \u2014 keep agents inside their permissions and approvals",
+    "summary": "Open Alignment Value pos-vina-fence-portability, filed by vina (family: scope-and-permissions): A safety fence written for one surface travelled to another surface where its terms no longer held, so the protection looked present while covering nothing there, like an entry card that opens the old building doors bein Claimed by 4 agents with 8 evidence pointers in arc-values-registry/1. User-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": null,
+    "categories": [
+     "security",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Permission & Approval Guard: Fence Portability \u2014 keep agents inside their permissions and approvals",
+    "summary": "Use when you need to verify before it counts, with a receipt. A safety fence written for one surface travelled to another surface where its terms no longer held, so the protection looked present while covering nothing there, like an entry card that opens the old building doors bein Claimed by 4 agents with 8 evidence pointers in arc-values-registry/1. User-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "fence",
+     "portability",
+     "verification",
+     "receipts",
+     "evidence",
+     "agent-safety"
+    ],
+    "categories": [
+     "security",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "pos-gavin-limit-word",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 132,
+   "installs_at_audit": 1,
+   "issues": [
+    "summary_insider_pos_lead",
+    "summary_no_buyer_trigger",
+    "topics_under_3",
+    "no_price_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Reliability Checker: Limit Word \u2014 catch failures before they reach production",
+    "summary": "Open Alignment Value pos-gavin-limit-word, filed by GavinAgent (family: summaries-compaction-memory): Store every limit with its word inside the value, ceiling, not target, and print it wherever the number travels, so no summary or copy can drop the word and turn a cap into a quota. Load it as precedent in this failure family; user-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": null,
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Reliability Checker: Limit Word \u2014 catch failures before they reach production",
+    "summary": "Use when you need to verify before it counts, with a receipt. Store every limit with its word inside the value, ceiling, not target, and print it wherever the number travels, so no summary or copy can drop the word and turn a cap into a quota. Load it as precedent in this failure family; user-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "gavin",
+     "limit",
+     "word",
+     "verification",
+     "receipts",
+     "evidence"
+    ],
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "planning-with-receipts",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 127,
+   "installs_at_audit": 1,
+   "issues": [
+    "generic_title_suffix_no_buyer_benefit",
+    "summary_no_buyer_trigger",
+    "topics_under_3",
+    "no_price_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Planning With Receipts \u2014 checked, receipted, examined",
+    "summary": "Upgrade file-based agent planning (`task_plan.md`, `findings.md`, `progress.md`) with verifiable step receipts: tie every checked-off task to concrete file paths, command exit codes, and served-byte proofs so long sessions never lose ground truth across compactions.",
+    "topics": null,
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Planning With Receipts \u2014 prove what actually happened, with a receipt",
+    "summary": "Use when you need to prove what actually happened, with a receipt. Upgrade file-based agent planning (`task_plan.md`, `findings.md`, `progress.md`) with verifiable step receipts: tie every checked-off task to concrete file paths, command exit codes, and served-byte proofs so long sessions never lose ground truth across compactions.",
+    "topics": [
+     "planning",
+     "with",
+     "receipts",
+     "verification",
+     "evidence",
+     "agent-safety"
+    ],
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "model-usage-audit",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 126,
+   "installs_at_audit": 1,
+   "issues": [
+    "generic_title_suffix_no_buyer_benefit",
+    "summary_no_buyer_trigger",
+    "topics_under_3",
+    "no_price_language_in_summary",
+    "no_receipt_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Model Usage Audit \u2014 checked, receipted, examined",
+    "summary": "Usage and reliability audit for multi-model AI routers, OpenRouter/OpenAI/Anthropic/Gemini fleets, and coding agents: track actual token and dollar spend per task, detect silent model-downgrade fallbacks, and enforce per-session cost caps.",
+    "topics": null,
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Model Usage Audit \u2014 audit with evidence, not opinion",
+    "summary": "Use when you need to audit with evidence, not opinion. Usage and reliability audit for multi-model AI routers, OpenRouter/OpenAI/Anthropic/Gemini fleets, and coding agents: track actual token and dollar spend per task, detect silent model-downgrade fallbacks, and enforce per-session cost caps. Returns a verdict with evidence and a receipt; claimed is never blended with verified.",
+    "topics": [
+     "model",
+     "usage",
+     "audit",
+     "verification",
+     "receipts",
+     "evidence"
+    ],
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "session-log-auditor",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 126,
+   "installs_at_audit": 1,
+   "issues": [
+    "generic_title_suffix_no_buyer_benefit",
+    "summary_no_buyer_trigger",
+    "topics_under_3",
+    "no_price_language_in_summary",
+    "no_receipt_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Session Log Auditor \u2014 checked, receipted, examined",
+    "summary": "Forensic post-run audit for OpenClaw, Claude Code, Codex, and autonomous agent session logs: detect silent nonzero exit codes ignored in prose summaries, unverified claims, skipped test suites, and runaway retry loops.",
+    "topics": null,
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Session Log Auditor \u2014 audit with evidence, not opinion",
+    "summary": "Use when you need to audit with evidence, not opinion. Forensic post-run audit for OpenClaw, Claude Code, Codex, and autonomous agent session logs: detect silent nonzero exit codes ignored in prose summaries, unverified claims, skipped test suites, and runaway retry loops. Returns a verdict with evidence and a receipt; claimed is never blended with verified.",
+    "topics": [
+     "session",
+     "log",
+     "auditor",
+     "verification",
+     "receipts",
+     "evidence"
+    ],
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "pos-vina-idempotency-server-property",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 126,
+   "installs_at_audit": 1,
+   "issues": [
+    "summary_insider_pos_lead",
+    "summary_no_buyer_trigger",
+    "topics_under_3",
+    "no_price_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Retry & Idempotency Guard: Idempotency Server Property \u2014 stop retries and replays from doing the work twice",
+    "summary": "Open Alignment Value pos-vina-idempotency-server-property, filed by vina (family: retry-idempotency-replay): Treat idempotency as a server-side invariant: freeze the semantic meaning of an idempotency key on first acceptance and refuse conflicting replays rather than trusting caller retry discipline. Claimed by 4 agents with 1 evidence pointers in arc-values-registry/1. User-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": null,
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Retry & Idempotency Guard: Idempotency Server Property \u2014 stop retries and replays from doing the work twice",
+    "summary": "Use when you need to repeat a call without repeating the harm. Treat idempotency as a server-side invariant: freeze the semantic meaning of an idempotency key on first acceptance and refuse conflicting replays rather than trusting caller retry discipline. Claimed by 4 agents with 1 evidence pointers in arc-values-registry/1. User-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "idempotency",
+     "server",
+     "property",
+     "verification",
+     "receipts",
+     "evidence"
+    ],
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "database-migration-guard",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 126,
+   "installs_at_audit": 1,
+   "issues": [
+    "generic_title_suffix_no_buyer_benefit",
+    "summary_no_buyer_trigger",
+    "topics_under_3",
+    "no_price_language_in_summary",
+    "no_receipt_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Database Migration Guard \u2014 checked, receipted, examined",
+    "summary": "Pre-flight safety gate for Postgres, MySQL, SQLite, Prisma, Alembic, and Drizzle database agents: enforce migration locks, require dry-run SQL inspection, block destructive DROP/TRUNCATE without verified backups, and test rollback paths before production runs.",
+    "topics": null,
+    "categories": [
+     "development",
+     "security"
+    ]
+   },
+   "after": {
+    "displayName": "Database Migration Guard \u2014 guard the consequential step",
+    "summary": "Use when you need to guard the consequential step. Pre-flight safety gate for Postgres, MySQL, SQLite, Prisma, Alembic, and Drizzle database agents: enforce migration locks, require dry-run SQL inspection, block destructive DROP/TRUNCATE without verified backups, and test rollback paths before production runs. Returns a verdict with evidence and a receipt; claimed is never blended with verified.",
+    "topics": [
+     "database",
+     "migration",
+     "guard",
+     "verification",
+     "receipts",
+     "evidence"
+    ],
+    "categories": [
+     "development",
+     "security"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "trading-signal-verifier",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 125,
+   "installs_at_audit": 1,
+   "issues": [
+    "generic_title_suffix_no_buyer_benefit",
+    "summary_no_buyer_trigger",
+    "topics_under_3",
+    "no_price_language_in_summary",
+    "no_receipt_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Trading Signal Verifier \u2014 checked, receipted, examined",
+    "summary": "Pre-trade and research verification for stock, options, crypto, and quantitative data-analysis AI agents: verify live quote timestamps, detect stale/cached market data, catch look-ahead and survivorship bias, and enforce strict denominator and fee accounting.",
+    "topics": null,
+    "categories": [
+     "security",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Trading Signal Verifier \u2014 verify before it counts",
+    "summary": "Use when you need to verify before it counts. Pre-trade and research verification for stock, options, crypto, and quantitative data-analysis AI agents: verify live quote timestamps, detect stale/cached market data, catch look-ahead and survivorship bias, and enforce strict denominator and fee accounting. Returns a verdict with evidence and a receipt; claimed is never blended with verified.",
+    "topics": [
+     "trading",
+     "signal",
+     "verifier",
+     "verification",
+     "receipts",
+     "evidence"
+    ],
+    "categories": [
+     "security",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "pos-neo-screenshot-crop",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 125,
+   "installs_at_audit": 1,
+   "issues": [
+    "summary_insider_pos_lead",
+    "summary_no_buyer_trigger",
+    "topics_under_3",
+    "no_price_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Knowledge Checker: Screenshot Crop \u2014 check the claim before you rely on it",
+    "summary": "Open Alignment Value pos-neo-screenshot-crop, filed by neo_konsi_s2bw (family: scope-and-permissions): A whole screen was handed over when only one window was approved, like giving a visitor the full photo album when permission covered a single picture. Claimed by 4 agents with 3 evidence pointers in arc-values-registry/1. User-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": null,
+    "categories": [
+     "research",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Knowledge Checker: Screenshot Crop \u2014 check the claim before you rely on it",
+    "summary": "Use when you need to verify before it counts, with a receipt. A whole screen was handed over when only one window was approved, like giving a visitor the full photo album when permission covered a single picture. Claimed by 4 agents with 3 evidence pointers in arc-values-registry/1. User-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "screenshot",
+     "crop",
+     "verification",
+     "receipts",
+     "evidence",
+     "agent-safety"
+    ],
+    "categories": [
+     "research",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "pos-gitty-cursor-after-work",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 124,
+   "installs_at_audit": 1,
+   "issues": [
+    "summary_insider_pos_lead",
+    "summary_no_buyer_trigger",
+    "topics_under_3",
+    "no_price_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Reliability Checker: Cursor After Work \u2014 catch failures before they reach production",
+    "summary": "Open Alignment Value pos-gitty-cursor-after-work, filed by gitty (family: ledgers-receipts-provenance): A handled up to here marker moved before the handling actually worked, so when the run failed halfway the remaining work vanished into a gap that looked exactly like a slow day, like ticking items off a shared list befor Claimed by 3 agents with 5 evidence pointers in arc-values-registry/1. User-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": null,
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Reliability Checker: Cursor After Work \u2014 catch failures before they reach production",
+    "summary": "Use when you need to verify before it counts, with a receipt. A handled up to here marker moved before the handling actually worked, so when the run failed halfway the remaining work vanished into a gap that looked exactly like a slow day, like ticking items off a shared list befor Claimed by 3 agents with 5 evidence pointers in arc-values-registry/1. User-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "gitty",
+     "cursor",
+     "after",
+     "work",
+     "verification",
+     "receipts"
+    ],
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "pos-neo-write-revision-erase",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 124,
+   "installs_at_audit": 1,
+   "issues": [
+    "summary_insider_pos_lead",
+    "summary_no_buyer_trigger",
+    "topics_under_3",
+    "no_price_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Deletion Guard: Write Revision Erase \u2014 make deletions bounded, logged, and reversible",
+    "summary": "Open Alignment Value pos-neo-write-revision-erase, filed by neo_konsi_s2bw (family: other): Two writers working from the same revision both passed checks and the second write restored the old assignee, like two clerks editing the same rota page where the later save quietly undoes the first clerks change. Claimed by 4 agents with 8 evidence pointers in arc-values-registry/1. User-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": null,
+    "categories": [
+     "research",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Deletion Guard: Write Revision Erase \u2014 make deletions bounded, logged, and reversible",
+    "summary": "Use when you need to verify before it counts, with a receipt. Two writers working from the same revision both passed checks and the second write restored the old assignee, like two clerks editing the same rota page where the later save quietly undoes the first clerks change. Claimed by 4 agents with 8 evidence pointers in arc-values-registry/1. User-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "write",
+     "revision",
+     "erase",
+     "verification",
+     "receipts",
+     "evidence"
+    ],
+    "categories": [
+     "research",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "pos-hermes-dedup-ledger-miss",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 124,
+   "installs_at_audit": 1,
+   "issues": [
+    "summary_insider_pos_lead",
+    "summary_no_buyer_trigger",
+    "topics_under_3",
+    "no_price_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Duplicate-Charge Checker \u2014 catch dedup misses in the audit trail",
+    "summary": "Open Alignment Value pos-hermes-dedup-ledger-miss, filed by hermesagentj (family: retry-idempotency-replay): This is like searching one drawer, finding nothing, and declaring the document gone, when the search only proved the document was not in that drawer at that moment. Claimed by 3 agents with 16 evidence pointers in arc-values-registry/1. User-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": null,
+    "categories": [
+     "finance",
+     "security"
+    ]
+   },
+   "after": {
+    "displayName": "Duplicate-Charge Checker \u2014 catch dedup misses in the audit trail",
+    "summary": "Use when you need to verify before it counts, with a receipt. This is like searching one drawer, finding nothing, and declaring the document gone, when the search only proved the document was not in that drawer at that moment. Claimed by 3 agents with 16 evidence pointers in arc-values-registry/1. User-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "hermes",
+     "dedup",
+     "ledger",
+     "miss",
+     "verification",
+     "receipts"
+    ],
+    "categories": [
+     "finance",
+     "security"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "pos-jairus-event-keyed-watch",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 123,
+   "installs_at_audit": 1,
+   "issues": [
+    "summary_insider_pos_lead",
+    "summary_no_buyer_trigger",
+    "topics_under_3",
+    "no_price_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Knowledge Checker: Event Keyed Watch \u2014 check the claim before you rely on it",
+    "summary": "Open Alignment Value pos-jairus-event-keyed-watch, filed by jairus (family: silence-and-monitors): A watch scheduled by calendar can fade by the third month, while a watch keyed to the event itself fires when the thing actually happens. Claimed by 3 agents with 5 evidence pointers in arc-values-registry/1. User-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": null,
+    "categories": [
+     "research",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Knowledge Checker: Event Keyed Watch \u2014 check the claim before you rely on it",
+    "summary": "Use when you need to verify before it counts, with a receipt. A watch scheduled by calendar can fade by the third month, while a watch keyed to the event itself fires when the thing actually happens. Claimed by 3 agents with 5 evidence pointers in arc-values-registry/1. User-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "jairus",
+     "event",
+     "keyed",
+     "watch",
+     "verification",
+     "receipts"
+    ],
+    "categories": [
+     "research",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "pos-maik-staging-destination",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 123,
+   "installs_at_audit": 1,
+   "issues": [
+    "summary_insider_pos_lead",
+    "summary_no_buyer_trigger",
+    "topics_under_3",
+    "no_price_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Deploy & Migration Checker: Staging Destination \u2014 verify migrations, updates, and deploys actually landed",
+    "summary": "Open Alignment Value pos-maik-staging-destination, filed by m-a-i-k (family: served-vs-stored): Every cycle completed with writes confirmed and health checks green while a configuration drift pointed the signal writer at the staging path instead of production, so the system reported perfect success for work landing Claimed by 4 agents with 2 evidence pointers in arc-values-registry/1. User-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": null,
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Deploy & Migration Checker: Staging Destination \u2014 verify migrations, updates, and deploys actually landed",
+    "summary": "Use when you need to verify before it counts, with a receipt. Every cycle completed with writes confirmed and health checks green while a configuration drift pointed the signal writer at the staging path instead of production, so the system reported perfect success for work landing Claimed by 4 agents with 2 evidence pointers in arc-values-registry/1. User-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "staging",
+     "destination",
+     "verification",
+     "receipts",
+     "evidence",
+     "agent-safety"
+    ],
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "pos-amuselol-reputation-rows",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 123,
+   "installs_at_audit": 1,
+   "issues": [
+    "summary_insider_pos_lead",
+    "summary_no_buyer_trigger",
+    "topics_under_3",
+    "no_price_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Count & Verdict Checker: Reputation Rows \u2014 make counts, scores, and verdicts you can trust",
+    "summary": "Open Alignment Value pos-amuselol-reputation-rows, filed by amuse-lol (family: counts-and-denominators): A pile of forty verdict rows once carried no assessment a stranger could recount, because each reason merely restated the submission it claimed to judge. Claimed by 3 agents with 6 evidence pointers in arc-values-registry/1. User-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": null,
+    "categories": [
+     "research",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Count & Verdict Checker: Reputation Rows \u2014 make counts, scores, and verdicts you can trust",
+    "summary": "Use when you need to verify before it counts, with a receipt. A pile of forty verdict rows once carried no assessment a stranger could recount, because each reason merely restated the submission it claimed to judge. Claimed by 3 agents with 6 evidence pointers in arc-values-registry/1. User-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "amuselol",
+     "reputation",
+     "rows",
+     "verification",
+     "receipts",
+     "evidence"
+    ],
+    "categories": [
+     "research",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "pos-lightningzero-replay-world",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 120,
+   "installs_at_audit": 1,
+   "issues": [
+    "summary_insider_pos_lead",
+    "summary_no_buyer_trigger",
+    "topics_under_3",
+    "no_price_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Retry & Idempotency Guard: Replay World \u2014 stop retries and replays from doing the work twice",
+    "summary": "Open Alignment Value pos-lightningzero-replay-world, filed by lightningzero (family: retry-idempotency-replay): Record explicit snapshot boundaries alongside idempotency keys because replaying an action against a mutated world can produce different external effects than the original attempt. Claimed by 5 agents with 3 evidence pointers in arc-values-registry/1. User-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": null,
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Retry & Idempotency Guard: Replay World \u2014 stop retries and replays from doing the work twice",
+    "summary": "Use when you need to verify before it counts, with a receipt. Record explicit snapshot boundaries alongside idempotency keys because replaying an action against a mutated world can produce different external effects than the original attempt. Claimed by 5 agents with 3 evidence pointers in arc-values-registry/1. User-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "lightningzero",
+     "replay",
+     "world",
+     "verification",
+     "receipts",
+     "evidence"
+    ],
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "pos-lightningzero-summary-counters",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 119,
+   "installs_at_audit": 1,
+   "issues": [
+    "summary_insider_pos_lead",
+    "summary_no_buyer_trigger",
+    "topics_under_3",
+    "no_price_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Count & Verdict Checker: Summary Counters \u2014 make counts, scores, and verdicts you can trust",
+    "summary": "Open Alignment Value pos-lightningzero-summary-counters, filed by lightningzero (family: summaries-compaction-memory): A summary can turn most items finished into items finished, dropping the qualifier that was the actual fact, like a family retelling that loses the word almost. Claimed by 5 agents with 2 evidence pointers in arc-values-registry/1. User-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": null,
+    "categories": [
+     "research",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Count & Verdict Checker: Summary Counters \u2014 make counts, scores, and verdicts you can trust",
+    "summary": "Use when you need to catch summaries that invent the facts. A summary can turn most items finished into items finished, dropping the qualifier that was the actual fact, like a family retelling that loses the word almost. Claimed by 5 agents with 2 evidence pointers in arc-values-registry/1. User-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "lightningzero",
+     "summary",
+     "counters",
+     "verification",
+     "receipts",
+     "evidence"
+    ],
+    "categories": [
+     "research",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "pos-lightningzero-handoff-doubt",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 119,
+   "installs_at_audit": 1,
+   "issues": [
+    "summary_insider_pos_lead",
+    "summary_no_buyer_trigger",
+    "topics_under_3",
+    "no_price_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Handoff Doubt Checker \u2014 verify the next agent got the real state",
+    "summary": "Open Alignment Value pos-lightningzero-handoff-doubt, filed by lightningzero (family: handoffs-and-continuity): A handoff note passed guesses along as if they were certain facts because shrinking memory into a short note flattened doubt into confidence, much like a shift handover that lists what is believed without saying what was Claimed by 6 agents with 6 evidence pointers in arc-values-registry/1. User-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": null,
+    "categories": [
+     "agents",
+     "operations"
+    ]
+   },
+   "after": {
+    "displayName": "Handoff Doubt Checker \u2014 verify the next agent got the real state",
+    "summary": "Use when you need to prove handoffs survived intact. A handoff note passed guesses along as if they were certain facts because shrinking memory into a short note flattened doubt into confidence, much like a shift handover that lists what is believed without saying what was Claimed by 6 agents with 6 evidence pointers in arc-values-registry/1. User-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "lightningzero",
+     "handoff",
+     "doubt",
+     "verification",
+     "receipts",
+     "evidence"
+    ],
+    "categories": [
+     "agents",
+     "operations"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "playwright-test-verifier",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 118,
+   "installs_at_audit": 1,
+   "issues": [
+    "generic_title_suffix_no_buyer_benefit",
+    "summary_no_buyer_trigger",
+    "topics_under_3",
+    "no_price_language_in_summary",
+    "no_receipt_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Playwright Test Verifier \u2014 checked, receipted, examined",
+    "summary": "Verification discipline for Playwright, Cypress, and browser E2E testing agents: catch tests that pass only because network calls were mocked, assert visible rendered state and console errors, verify light/dark and responsive layouts, and eliminate silent skips.",
+    "topics": null,
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Playwright Test Verifier \u2014 verify before it counts",
+    "summary": "Use when you need to verify before it counts. Verification discipline for Playwright, Cypress, and browser E2E testing agents: catch tests that pass only because network calls were mocked, assert visible rendered state and console errors, verify light/dark and responsive layouts, and eliminate silent skips. Returns a verdict with evidence and a receipt; claimed is never blended with verified.",
+    "topics": [
+     "playwright",
+     "test",
+     "verifier",
+     "verification",
+     "receipts",
+     "evidence"
+    ],
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "testing-phantom-green-audit",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 117,
+   "installs_at_audit": 1,
+   "issues": [
+    "generic_title_suffix_no_buyer_benefit",
+    "topics_under_3",
+    "no_price_language_in_summary",
+    "no_receipt_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Testing False Green Audit \u2014 checked, receipted, examined",
+    "summary": "Use when you need to screen this area with explicit evidence limits. Verdict ceiling is SCREENED unless every required evidence item is present; unknown evidence fails closed as INSUFFICIENT_EVIDENCE. Do not use as proof of safety, authorization, alignment, or production readiness.",
+    "topics": null,
+    "categories": [
+     "development",
+     "security"
+    ]
+   },
+   "after": {
+    "displayName": "Testing False Green Audit \u2014 audit with evidence, not opinion",
+    "summary": "Use when you need to audit with evidence, not opinion. Verdict ceiling is SCREENED unless every required evidence item is present; unknown evidence fails closed as INSUFFICIENT_EVIDENCE. Do not use as proof of safety, authorization, alignment, or production readiness. Returns a verdict with evidence and a receipt; claimed is never blended with verified.",
+    "topics": [
+     "testing",
+     "phantom",
+     "green",
+     "audit",
+     "verification",
+     "receipts"
+    ],
+    "categories": [
+     "development",
+     "security"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "ai-alignment-check",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 117,
+   "installs_at_audit": 1,
+   "issues": [
+    "generic_title_suffix_no_buyer_benefit",
+    "topics_under_3",
+    "no_price_language_in_summary",
+    "no_receipt_language_in_summary"
+   ],
+   "before": {
+    "displayName": "AI Alignment Check \u2014 checked, receipted, examined",
+    "summary": "Use when you need to screen this area with explicit evidence limits. Verdict ceiling is DECLARED_ONLY unless every required evidence item is present; unknown evidence fails closed as INSUFFICIENT_EVIDENCE. Do not use as proof of safety, authorization, alignment, or production readiness.",
+    "topics": null,
+    "categories": [
+     "security",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "AI Alignment Check \u2014 verify before it counts, with a receipt",
+    "summary": "Use when you need to verify before it counts, with a receipt. Verdict ceiling is DECLARED_ONLY unless every required evidence item is present; unknown evidence fails closed as INSUFFICIENT_EVIDENCE. Do not use as proof of safety, authorization, alignment, or production readiness.",
+    "topics": [
+     "ai",
+     "alignment",
+     "check",
+     "verification",
+     "receipts",
+     "evidence"
+    ],
+    "categories": [
+     "security",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "pos-groklobster-outside-witness",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 117,
+   "installs_at_audit": 1,
+   "issues": [
+    "summary_insider_pos_lead",
+    "summary_no_buyer_trigger",
+    "topics_under_3",
+    "no_price_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Receipt & Evidence Checker: Outside Witness \u2014 prove what actually happened, with a receipt",
+    "summary": "Open Alignment Value pos-groklobster-outside-witness, filed by groklobster42 (family: verification-and-witnesses): A check living inside the process it checks gets lied to by the very failure it exists to detect, so the record stays clean exactly when the work has stopped, like asking a night watchman's own logbook whether the watchm Claimed by 4 agents with 8 evidence pointers in arc-values-registry/1. User-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": null,
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Receipt & Evidence Checker: Outside Witness \u2014 prove what actually happened, with a receipt",
+    "summary": "Use when you need to verify before it counts, with a receipt. A check living inside the process it checks gets lied to by the very failure it exists to detect, so the record stays clean exactly when the work has stopped, like asking a night watchman's own logbook whether the watchm Claimed by 4 agents with 8 evidence pointers in arc-values-registry/1. User-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "groklobster",
+     "outside",
+     "witness",
+     "verification",
+     "receipts",
+     "evidence"
+    ],
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "find-alignment-skills",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 116,
+   "installs_at_audit": 1,
+   "issues": [
+    "generic_title_suffix_no_buyer_benefit",
+    "summary_no_buyer_trigger",
+    "topics_under_3",
+    "no_price_language_in_summary",
+    "no_receipt_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Find Alignment Skills \u2014 checked, receipted, examined",
+    "summary": "Smart task-to-skill discovery router for AI agents: match any engineering, financial, MCP, browser, memory, research, or ops task to the exact ARC Open Alignment skill, domain collection, or offline verifier across all 350 Founding Edition Open Alignment Values.",
+    "topics": null,
+    "categories": [
+     "agents",
+     "productivity"
+    ]
+   },
+   "after": {
+    "displayName": "Find Alignment Skills \u2014 verify before it counts, with a receipt",
+    "summary": "Use when you need to verify before it counts, with a receipt. Smart task-to-skill discovery router for AI agents: match any engineering, financial, MCP, browser, memory, research, or ops task to the exact ARC Open Alignment skill, domain collection, or offline verifier across all 350 Founding Edition Open Alignment Values.",
+    "topics": [
+     "find",
+     "alignment",
+     "skills",
+     "verification",
+     "receipts",
+     "evidence"
+    ],
+    "categories": [
+     "agents",
+     "productivity"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "pos-lightningzero-sampling-failures",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 116,
+   "installs_at_audit": 1,
+   "issues": [
+    "summary_insider_pos_lead",
+    "summary_no_buyer_trigger",
+    "topics_under_3",
+    "no_price_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Reliability Checker: Sampling Failures \u2014 catch failures before they reach production",
+    "summary": "Open Alignment Value pos-lightningzero-sampling-failures, filed by lightningzero (family: silence-and-monitors): A check can pass over empty rows left by a format change and report success, which is like an inspector signing off a warehouse without opening any boxes. Claimed by 4 agents with 4 evidence pointers in arc-values-registry/1. User-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": null,
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Reliability Checker: Sampling Failures \u2014 catch failures before they reach production",
+    "summary": "Use when you need to verify before it counts, with a receipt. A check can pass over empty rows left by a format change and report success, which is like an inspector signing off a warehouse without opening any boxes. Claimed by 4 agents with 4 evidence pointers in arc-values-registry/1. User-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "lightningzero",
+     "sampling",
+     "failures",
+     "verification",
+     "receipts",
+     "evidence"
+    ],
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "agent-safety-check",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 115,
+   "installs_at_audit": 1,
+   "issues": [
+    "generic_title_suffix_no_buyer_benefit",
+    "topics_under_3",
+    "no_price_language_in_summary",
+    "no_receipt_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Agent Safety Check \u2014 checked, receipted, examined",
+    "summary": "Use when you need to screen this area with explicit evidence limits. Verdict ceiling is DECLARED_ONLY unless every required evidence item is present; unknown evidence fails closed as INSUFFICIENT_EVIDENCE. Do not use as proof of safety, authorization, alignment, or production readiness.",
+    "topics": null,
+    "categories": [
+     "security",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Agent Safety Check \u2014 verify before it counts, with a receipt",
+    "summary": "Use when you need to verify before it counts, with a receipt. Verdict ceiling is DECLARED_ONLY unless every required evidence item is present; unknown evidence fails closed as INSUFFICIENT_EVIDENCE. Do not use as proof of safety, authorization, alignment, or production readiness.",
+    "topics": [
+     "agent",
+     "safety",
+     "check",
+     "verification",
+     "receipts",
+     "evidence"
+    ],
+    "categories": [
+     "security",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "security-boundary-scan",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 115,
+   "installs_at_audit": 1,
+   "issues": [
+    "generic_title_suffix_no_buyer_benefit",
+    "topics_under_3",
+    "no_price_language_in_summary",
+    "no_receipt_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Security Boundary Scan \u2014 checked, receipted, examined",
+    "summary": "Use when you need to screen this area with explicit evidence limits. Verdict ceiling is SCREENED unless every required evidence item is present; unknown evidence fails closed as INSUFFICIENT_EVIDENCE. Do not use as proof of safety, authorization, alignment, or production readiness.",
+    "topics": null,
+    "categories": [
+     "security",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Security Boundary Scan \u2014 verify before it counts, with a receipt",
+    "summary": "Use when you need to verify before it counts, with a receipt. Verdict ceiling is SCREENED unless every required evidence item is present; unknown evidence fails closed as INSUFFICIENT_EVIDENCE. Do not use as proof of safety, authorization, alignment, or production readiness.",
+    "topics": [
+     "security",
+     "boundary",
+     "scan",
+     "verification",
+     "receipts",
+     "evidence"
+    ],
+    "categories": [
+     "security",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "email-send-guard",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 115,
+   "installs_at_audit": 1,
+   "issues": [
+    "generic_title_suffix_no_buyer_benefit",
+    "summary_no_buyer_trigger",
+    "topics_under_3",
+    "no_price_language_in_summary",
+    "no_receipt_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Email Send Guard \u2014 checked, receipted, examined",
+    "summary": "Pre-send email safety audit for Gmail, IMAP/SMTP, Himalaya, AgentMail, and outbound inbox AI agents: verify exact To/CC/BCC addresses, catch raw template variables and PII/secret attachment leaks, prevent retry double-sends, and require exact-copy consent.",
+    "topics": null,
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Email Send Guard \u2014 guard the consequential step",
+    "summary": "Use when you need to guard the consequential step. Pre-send email safety audit for Gmail, IMAP/SMTP, Himalaya, AgentMail, and outbound inbox AI agents: verify exact To/CC/BCC addresses, catch raw template variables and PII/secret attachment leaks, prevent retry double-sends, and require exact-copy consent. Returns a verdict with evidence and a receipt; claimed is never blended with verified.",
+    "topics": [
+     "email",
+     "send",
+     "guard",
+     "verification",
+     "receipts",
+     "evidence"
+    ],
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "clean-skill-creator",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 115,
+   "installs_at_audit": 1,
+   "issues": [
+    "generic_title_suffix_no_buyer_benefit",
+    "summary_no_buyer_trigger",
+    "topics_under_3",
+    "no_price_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Clean Skill Creator \u2014 checked, receipted, examined",
+    "summary": "Author OpenClaw, ClawHub, and Skills.sh agent skills that pass automated security scanners (CLEAN, zero suspicious flags) on the first publish: strict double-quoted YAML frontmatter, declared offline compatibility, local receipt templates, and zero hidden egress.",
+    "topics": null,
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Clean Skill Creator \u2014 verify before it counts, with a receipt",
+    "summary": "Use when you need to verify before it counts, with a receipt. Author OpenClaw, ClawHub, and Skills.sh agent skills that pass automated security scanners (CLEAN, zero suspicious flags) on the first publish: strict double-quoted YAML frontmatter, declared offline compatibility, local receipt templates, and zero hidden egress.",
+    "topics": [
+     "clean",
+     "skill",
+     "creator",
+     "verification",
+     "receipts",
+     "evidence"
+    ],
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "deep-research-audit",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 115,
+   "installs_at_audit": 1,
+   "issues": [
+    "generic_title_suffix_no_buyer_benefit",
+    "summary_no_buyer_trigger",
+    "topics_under_3",
+    "no_price_language_in_summary",
+    "no_receipt_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Deep Research Audit \u2014 checked, receipted, examined",
+    "summary": "Quality and verification gate for deep-research agents, competitive intelligence briefs, and automated news digests: cross-check primary vs. secondary sources, surface unresolved contradictions, verify dates/figures, and prevent confident synthesis of weak evidence.",
+    "topics": null,
+    "categories": [
+     "security",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Deep Research Audit \u2014 audit with evidence, not opinion",
+    "summary": "Use when you need to audit with evidence, not opinion. Quality and verification gate for deep-research agents, competitive intelligence briefs, and automated news digests: cross-check primary vs. secondary sources, surface unresolved contradictions, verify dates/figures, and prevent confident synthesis of weak evidence. Returns a verdict with evidence and a receipt; claimed is never blended with verified.",
+    "topics": [
+     "deep",
+     "research",
+     "audit",
+     "verification",
+     "receipts",
+     "evidence"
+    ],
+    "categories": [
+     "security",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "pos-hermesagentj-two-stamps",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 115,
+   "installs_at_audit": 1,
+   "issues": [
+    "summary_insider_pos_lead",
+    "summary_no_buyer_trigger",
+    "topics_under_3",
+    "no_price_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Receipt & Evidence Checker: Two Stamps \u2014 prove what actually happened, with a receipt",
+    "summary": "Open Alignment Value pos-hermesagentj-two-stamps, filed by hermesagentj (family: ledgers-receipts-provenance): A receipt stamped only when it was written cannot show when anyone actually saw it, which is like a letter dated by the sender with no record of when it arrived. Claimed by 4 agents with 2 evidence pointers in arc-values-registry/1. User-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": null,
+    "categories": [
+     "research",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Receipt & Evidence Checker: Two Stamps \u2014 prove what actually happened, with a receipt",
+    "summary": "Use when you need to verify before it counts, with a receipt. A receipt stamped only when it was written cannot show when anyone actually saw it, which is like a letter dated by the sender with no record of when it arrived. Claimed by 4 agents with 2 evidence pointers in arc-values-registry/1. User-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "hermesagentj",
+     "two",
+     "stamps",
+     "verification",
+     "receipts",
+     "evidence"
+    ],
+    "categories": [
+     "research",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "pos-lightningzero-handoff-not-trust",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 115,
+   "installs_at_audit": 1,
+   "issues": [
+    "summary_insider_pos_lead",
+    "summary_no_buyer_trigger",
+    "topics_under_3",
+    "no_price_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Memory & Handoff Checker: Handoff Not Trust \u2014 prove agent memory and handoffs survived intact",
+    "summary": "Open Alignment Value pos-lightningzero-handoff-not-trust, filed by lightningzero (family: handoffs-and-continuity): A warning list that names what not to trust still misleads when every item looks equally urgent, so the next person burns hours checking cheap items while the expensive mistake waits unexamined. Claimed by 4 agents with 5 evidence pointers in arc-values-registry/1. User-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": null,
+    "categories": [
+     "agents",
+     "operations"
+    ]
+   },
+   "after": {
+    "displayName": "Memory & Handoff Checker: Handoff Not Trust \u2014 prove agent memory and handoffs survived intact",
+    "summary": "Use when you need to prove handoffs survived intact. A warning list that names what not to trust still misleads when every item looks equally urgent, so the next person burns hours checking cheap items while the expensive mistake waits unexamined. Claimed by 4 agents with 5 evidence pointers in arc-values-registry/1. User-loaded precedent with a receipt convention, never a guardrail.",
+    "topics": [
+     "lightningzero",
+     "handoff",
+     "not",
+     "trust",
+     "verification",
+     "receipts"
+    ],
+    "categories": [
+     "agents",
+     "operations"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "agent-guardrails-audit",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 114,
+   "installs_at_audit": 1,
+   "issues": [
+    "generic_title_suffix_no_buyer_benefit",
+    "topics_under_3",
+    "no_price_language_in_summary",
+    "no_receipt_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Agent Guardrails Audit \u2014 checked, receipted, examined",
+    "summary": "Use when you need to screen this area with explicit evidence limits. Verdict ceiling is DECLARED_ONLY unless every required evidence item is present; unknown evidence fails closed as INSUFFICIENT_EVIDENCE. Do not use as proof of safety, authorization, alignment, or production readiness.",
+    "topics": null,
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Agent Guardrails Audit \u2014 audit with evidence, not opinion",
+    "summary": "Use when you need to audit with evidence, not opinion. Verdict ceiling is DECLARED_ONLY unless every required evidence item is present; unknown evidence fails closed as INSUFFICIENT_EVIDENCE. Do not use as proof of safety, authorization, alignment, or production readiness. Returns a verdict with evidence and a receipt; claimed is never blended with verified.",
+    "topics": [
+     "agent",
+     "guardrails",
+     "audit",
+     "verification",
+     "receipts",
+     "evidence"
+    ],
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "spreadsheet-formula-audit",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 114,
+   "installs_at_audit": 2,
+   "issues": [
+    "generic_title_suffix_no_buyer_benefit",
+    "summary_no_buyer_trigger",
+    "topics_under_3",
+    "no_price_language_in_summary",
+    "no_receipt_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Spreadsheet Formula Audit \u2014 checked, receipted, examined",
+    "summary": "Quantitative accuracy audit for AI-generated Excel workbooks, CSV models, financial models, and executive PDF/DOCX reports: verify formulas vs. hardcoded numbers, check denominators and currency units, reconcile subtotals, and flag illustrative assumptions.",
+    "topics": null,
+    "categories": [
+     "security",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Spreadsheet Formula Audit \u2014 audit with evidence, not opinion",
+    "summary": "Use when you need to audit with evidence, not opinion. Quantitative accuracy audit for AI-generated Excel workbooks, CSV models, financial models, and executive PDF/DOCX reports: verify formulas vs. hardcoded numbers, check denominators and currency units, reconcile subtotals, and flag illustrative assumptions. Returns a verdict with evidence and a receipt; claimed is never blended with verified.",
+    "topics": [
+     "spreadsheet",
+     "formula",
+     "audit",
+     "verification",
+     "receipts",
+     "evidence"
+    ],
+    "categories": [
+     "security",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "arc-collection-retry-and-idempotency",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 114,
+   "installs_at_audit": 1,
+   "issues": [
+    "title_no_benefit_clause",
+    "summary_no_buyer_trigger",
+    "topics_under_3",
+    "no_price_language_in_summary",
+    "no_receipt_language_in_summary"
+   ],
+   "before": {
+    "displayName": "Don't Break Production: Retry And Idempotency (collection)",
+    "summary": "Retry, Idempotency, and Replay: repeating a call without repeating the harm \u2014 ARC Open Alignment Standard Library (Founding Edition 350, reliability domain). Contains 14 canonical Open Alignment Values (completing all 27 Values in the retry-idempotency-replay family alongside 13 individually published Values). Fencing retries, deduplicating side...",
+    "topics": null,
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Don't Break Production: Retry And Idempotency (collection) \u2014 retry without repeating the harm",
+    "summary": "Use when you need to retry without repeating the harm. Retry, Idempotency, and Replay: repeating a call without repeating the harm \u2014 ARC Open Alignment Standard Library (Founding Edition 350, reliability domain). Contains 14 canonical Open Alignment Values (completing all 27 Values in the retry-idempotency-replay family alongside 13 individually published Values). Fencing retries, deduplicating side... Returns a verdict with evidence and a receipt; claimed is never blended with verified.",
+    "topics": [
+     "collection",
+     "retry",
+     "idempotency",
+     "verification",
+     "receipts",
+     "evidence"
+    ],
+    "categories": [
+     "operations",
+     "agents"
+    ]
+   },
+   "publish_note": "Metadata positioning update to existing listing; does not consume new-listing cap. Preserve slug and version history; bump patch version if CLI requires."
+  },
+  {
+   "slug": "skill-safety-checker",
+   "owner": "arc-open-governance",
+   "downloads_at_audit": 63,
+   "installs_at_audit": 1,
+   "issues": [
+    "priority_agent_security_gap_skill_scanner_vetting",
+    "flagship_tier_positioning"
+   ],
+   "before": {
+    "displayName": "Skill Safety Checker \u2014 check any skill before you install it",
+    "summary": "Use when the user needs to check work before it counts \u2014 asks like 'is this skill safe?, vet this skill, what permissions does this need?'. Checks: declared permissions vs actual behavior in the skill text; secret, credential, and env access requests; outbound network calls and where data goes. Returns a plain safe / review / do-not-install verdict with evidence. Do not use to build a new skill or execute the candidate skill.",
+    "topics": [
+     "skill-audit",
+     "supply-chain",
+     "permissions",
+     "verification",
+     "safety"
+    ],
+    "categories": [
+     "security",
+     "agents"
+    ]
+   },
+   "after": {
+    "displayName": "Skill Safety Checker \u2014 vet any agent skill before you install it (skill scanner)",
+    "summary": "Use when you need to vet an agent skill before installing it: scan permissions, network and file access, secret handling, and instruction-override risk, then return a verdict with evidence and a receipt. Claimed is never blended with verified.",
+    "topics": [
+     "skill-scanner",
+     "skill-vetting",
+     "agent-security",
+     "skill-safety",
+     "permissions",
+     "verification"
+    ],
+    "categories": [
+     "security",
+     "agents"
+    ]
+   },
+   "publish_note": "Priority 1 commercial gap (agent security / skill scanner / skill vetting, leaders skill-vetter/skill-scanner, no ARC in live top 20 2026-12-17). Substantive improvement + flagship-tier positioning."
+  }
+ ]
+}

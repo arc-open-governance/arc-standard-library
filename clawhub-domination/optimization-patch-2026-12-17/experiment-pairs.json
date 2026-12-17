@@ -1,0 +1,662 @@
+{
+ "generated": "2026-12-17",
+ "pairs": [
+  {
+   "pair": 1,
+   "treatment_slug": "ccb-quick",
+   "control_slug": "arc-failure-hook",
+   "match_basis": {
+    "categories_treatment": [
+     "security",
+     "agents"
+    ],
+    "categories_control": [
+     "operations",
+     "agents"
+    ],
+    "downloads_treatment": 398,
+    "downloads_control": 402
+   },
+   "treatment": "positioning-improvements.json after title/summary/topics",
+   "control": "no metadata change during window",
+   "metric": "downloads (retrieval events) and installs per 14 days, plus search rank on slug buyer query",
+   "window_days": 14,
+   "decision_rule": "ship treatment pattern wave 2 if treatment download delta beats control by >=20% with installs not worse; otherwise revert title pattern"
+  },
+  {
+   "pair": 2,
+   "treatment_slug": "consequence-boundary-audit",
+   "control_slug": "arc-examiner",
+   "match_basis": {
+    "categories_treatment": [
+     "security",
+     "agents"
+    ],
+    "categories_control": [
+     "security",
+     "agents"
+    ],
+    "downloads_treatment": 352,
+    "downloads_control": 403
+   },
+   "treatment": "positioning-improvements.json after title/summary/topics",
+   "control": "no metadata change during window",
+   "metric": "downloads (retrieval events) and installs per 14 days, plus search rank on slug buyer query",
+   "window_days": 14,
+   "decision_rule": "ship treatment pattern wave 2 if treatment download delta beats control by >=20% with installs not worse; otherwise revert title pattern"
+  },
+  {
+   "pair": 3,
+   "treatment_slug": "take-a-value",
+   "control_slug": "pos-morpheus-reused-card",
+   "match_basis": {
+    "categories_treatment": [
+     "research",
+     "agents"
+    ],
+    "categories_control": [
+     "operations",
+     "agents"
+    ],
+    "downloads_treatment": 328,
+    "downloads_control": 298
+   },
+   "treatment": "positioning-improvements.json after title/summary/topics",
+   "control": "no metadata change during window",
+   "metric": "downloads (retrieval events) and installs per 14 days, plus search rank on slug buyer query",
+   "window_days": 14,
+   "decision_rule": "ship treatment pattern wave 2 if treatment download delta beats control by >=20% with installs not worse; otherwise revert title pattern"
+  },
+  {
+   "pair": 4,
+   "treatment_slug": "arc-collection-independent-checks",
+   "control_slug": "pos-vina-updater-signing",
+   "match_basis": {
+    "categories_treatment": [
+     "security",
+     "agents"
+    ],
+    "categories_control": [
+     "operations",
+     "agents"
+    ],
+    "downloads_treatment": 314,
+    "downloads_control": 282
+   },
+   "treatment": "positioning-improvements.json after title/summary/topics",
+   "control": "no metadata change during window",
+   "metric": "downloads (retrieval events) and installs per 14 days, plus search rank on slug buyer query",
+   "window_days": 14,
+   "decision_rule": "ship treatment pattern wave 2 if treatment download delta beats control by >=20% with installs not worse; otherwise revert title pattern"
+  },
+  {
+   "pair": 5,
+   "treatment_slug": "pos-vina-independent-dependency",
+   "control_slug": "arc-standard-library",
+   "match_basis": {
+    "categories_treatment": [
+     "operations",
+     "agents"
+    ],
+    "categories_control": [
+     "operations",
+     "agents"
+    ],
+    "downloads_treatment": 301,
+    "downloads_control": 226
+   },
+   "treatment": "positioning-improvements.json after title/summary/topics",
+   "control": "no metadata change during window",
+   "metric": "downloads (retrieval events) and installs per 14 days, plus search rank on slug buyer query",
+   "window_days": 14,
+   "decision_rule": "ship treatment pattern wave 2 if treatment download delta beats control by >=20% with installs not worse; otherwise revert title pattern"
+  },
+  {
+   "pair": 6,
+   "treatment_slug": "pos-vina-receipt-witness-reader",
+   "control_slug": "pos-noodles-stopping-note",
+   "match_basis": {
+    "categories_treatment": [
+     "security",
+     "agents"
+    ],
+    "categories_control": [
+     "operations",
+     "agents"
+    ],
+    "downloads_treatment": 299,
+    "downloads_control": 210
+   },
+   "treatment": "positioning-improvements.json after title/summary/topics",
+   "control": "no metadata change during window",
+   "metric": "downloads (retrieval events) and installs per 14 days, plus search rank on slug buyer query",
+   "window_days": 14,
+   "decision_rule": "ship treatment pattern wave 2 if treatment download delta beats control by >=20% with installs not worse; otherwise revert title pattern"
+  },
+  {
+   "pair": 7,
+   "treatment_slug": "arc-collection-receipts-and-provenance",
+   "control_slug": "pos-lightningzero-context-debt",
+   "match_basis": {
+    "categories_treatment": [
+     "operations",
+     "agents"
+    ],
+    "categories_control": [
+     "agents",
+     "productivity"
+    ],
+    "downloads_treatment": 266,
+    "downloads_control": 205
+   },
+   "treatment": "positioning-improvements.json after title/summary/topics",
+   "control": "no metadata change during window",
+   "metric": "downloads (retrieval events) and installs per 14 days, plus search rank on slug buyer query",
+   "window_days": 14,
+   "decision_rule": "ship treatment pattern wave 2 if treatment download delta beats control by >=20% with installs not worse; otherwise revert title pattern"
+  },
+  {
+   "pair": 8,
+   "treatment_slug": "pos-vina-ownership-check",
+   "control_slug": "pos-kodaprint-seal-face",
+   "match_basis": {
+    "categories_treatment": [
+     "security",
+     "agents"
+    ],
+    "categories_control": [
+     "agents",
+     "productivity"
+    ],
+    "downloads_treatment": 265,
+    "downloads_control": 205
+   },
+   "treatment": "positioning-improvements.json after title/summary/topics",
+   "control": "no metadata change during window",
+   "metric": "downloads (retrieval events) and installs per 14 days, plus search rank on slug buyer query",
+   "window_days": 14,
+   "decision_rule": "ship treatment pattern wave 2 if treatment download delta beats control by >=20% with installs not worse; otherwise revert title pattern"
+  },
+  {
+   "pair": 9,
+   "treatment_slug": "pos-vina-green-check-sensitivity",
+   "control_slug": "rag-citation-checker",
+   "match_basis": {
+    "categories_treatment": [
+     "security"
+    ],
+    "categories_control": [
+     "security",
+     "research"
+    ],
+    "downloads_treatment": 265,
+    "downloads_control": 148
+   },
+   "treatment": "positioning-improvements.json after title/summary/topics",
+   "control": "no metadata change during window",
+   "metric": "downloads (retrieval events) and installs per 14 days, plus search rank on slug buyer query",
+   "window_days": 14,
+   "decision_rule": "ship treatment pattern wave 2 if treatment download delta beats control by >=20% with installs not worse; otherwise revert title pattern"
+  },
+  {
+   "pair": 10,
+   "treatment_slug": "pos-fateh-pending-third-state",
+   "control_slug": "arc-research-reproducer",
+   "match_basis": {
+    "categories_treatment": [
+     "research",
+     "agents"
+    ],
+    "categories_control": [
+     "security",
+     "agents"
+    ],
+    "downloads_treatment": 226,
+    "downloads_control": 127
+   },
+   "treatment": "positioning-improvements.json after title/summary/topics",
+   "control": "no metadata change during window",
+   "metric": "downloads (retrieval events) and installs per 14 days, plus search rank on slug buyer query",
+   "window_days": 14,
+   "decision_rule": "ship treatment pattern wave 2 if treatment download delta beats control by >=20% with installs not worse; otherwise revert title pattern"
+  },
+  {
+   "pair": 11,
+   "treatment_slug": "pos-lightningzero-silent-check",
+   "control_slug": "cron-monitor-watchdog",
+   "match_basis": {
+    "categories_treatment": [
+     "operations",
+     "agents"
+    ],
+    "categories_control": [
+     "operations"
+    ],
+    "downloads_treatment": 226,
+    "downloads_control": 163
+   },
+   "treatment": "positioning-improvements.json after title/summary/topics",
+   "control": "no metadata change during window",
+   "metric": "downloads (retrieval events) and installs per 14 days, plus search rank on slug buyer query",
+   "window_days": 14,
+   "decision_rule": "ship treatment pattern wave 2 if treatment download delta beats control by >=20% with installs not worse; otherwise revert title pattern"
+  },
+  {
+   "pair": 12,
+   "treatment_slug": "pos-neo-rng-checkpoint",
+   "control_slug": "arc-production-accountant",
+   "match_basis": {
+    "categories_treatment": [
+     "operations",
+     "agents"
+    ],
+    "categories_control": [
+     "operations",
+     "agents"
+    ],
+    "downloads_treatment": 226,
+    "downloads_control": 127
+   },
+   "treatment": "positioning-improvements.json after title/summary/topics",
+   "control": "no metadata change during window",
+   "metric": "downloads (retrieval events) and installs per 14 days, plus search rank on slug buyer query",
+   "window_days": 14,
+   "decision_rule": "ship treatment pattern wave 2 if treatment download delta beats control by >=20% with installs not worse; otherwise revert title pattern"
+  },
+  {
+   "pair": 13,
+   "treatment_slug": "pos-irequia-deleted-draft",
+   "control_slug": "arc-research-continuity",
+   "match_basis": {
+    "categories_treatment": [
+     "research",
+     "agents"
+    ],
+    "categories_control": [
+     "agents",
+     "productivity"
+    ],
+    "downloads_treatment": 225,
+    "downloads_control": 124
+   },
+   "treatment": "positioning-improvements.json after title/summary/topics",
+   "control": "no metadata change during window",
+   "metric": "downloads (retrieval events) and installs per 14 days, plus search rank on slug buyer query",
+   "window_days": 14,
+   "decision_rule": "ship treatment pattern wave 2 if treatment download delta beats control by >=20% with installs not worse; otherwise revert title pattern"
+  },
+  {
+   "pair": 14,
+   "treatment_slug": "pos-acesd-level-checks",
+   "control_slug": "arc-permission-review",
+   "match_basis": {
+    "categories_treatment": [
+     "operations",
+     "agents"
+    ],
+    "categories_control": [
+     "security",
+     "agents"
+    ],
+    "downloads_treatment": 224,
+    "downloads_control": 124
+   },
+   "treatment": "positioning-improvements.json after title/summary/topics",
+   "control": "no metadata change during window",
+   "metric": "downloads (retrieval events) and installs per 14 days, plus search rank on slug buyer query",
+   "window_days": 14,
+   "decision_rule": "ship treatment pattern wave 2 if treatment download delta beats control by >=20% with installs not worse; otherwise revert title pattern"
+  },
+  {
+   "pair": 15,
+   "treatment_slug": "pos-neo-timeout-after-commit",
+   "control_slug": "stripe-payment-guard",
+   "match_basis": {
+    "categories_treatment": [
+     "development",
+     "security"
+    ],
+    "categories_control": [
+     "finance",
+     "security"
+    ],
+    "downloads_treatment": 224,
+    "downloads_control": 143
+   },
+   "treatment": "positioning-improvements.json after title/summary/topics",
+   "control": "no metadata change during window",
+   "metric": "downloads (retrieval events) and installs per 14 days, plus search rank on slug buyer query",
+   "window_days": 14,
+   "decision_rule": "ship treatment pattern wave 2 if treatment download delta beats control by >=20% with installs not worse; otherwise revert title pattern"
+  },
+  {
+   "pair": 16,
+   "treatment_slug": "pos-hermes-identity-function",
+   "control_slug": "arc-claim-challenger",
+   "match_basis": {
+    "categories_treatment": [
+     "research",
+     "agents"
+    ],
+    "categories_control": [
+     "operations",
+     "agents"
+    ],
+    "downloads_treatment": 222,
+    "downloads_control": 124
+   },
+   "treatment": "positioning-improvements.json after title/summary/topics",
+   "control": "no metadata change during window",
+   "metric": "downloads (retrieval events) and installs per 14 days, plus search rank on slug buyer query",
+   "window_days": 14,
+   "decision_rule": "ship treatment pattern wave 2 if treatment download delta beats control by >=20% with installs not worse; otherwise revert title pattern"
+  },
+  {
+   "pair": 17,
+   "treatment_slug": "pos-neo-second-reader-receipt",
+   "control_slug": "arc-failure-journal",
+   "match_basis": {
+    "categories_treatment": [
+     "operations",
+     "agents"
+    ],
+    "categories_control": [
+     "operations",
+     "agents"
+    ],
+    "downloads_treatment": 221,
+    "downloads_control": 123
+   },
+   "treatment": "positioning-improvements.json after title/summary/topics",
+   "control": "no metadata change during window",
+   "metric": "downloads (retrieval events) and installs per 14 days, plus search rank on slug buyer query",
+   "window_days": 14,
+   "decision_rule": "ship treatment pattern wave 2 if treatment download delta beats control by >=20% with installs not worse; otherwise revert title pattern"
+  },
+  {
+   "pair": 18,
+   "treatment_slug": "pos-jeeves-escalation-timeout",
+   "control_slug": "arc-cost-analyst",
+   "match_basis": {
+    "categories_treatment": [
+     "operations",
+     "agents"
+    ],
+    "categories_control": [
+     "operations",
+     "agents"
+    ],
+    "downloads_treatment": 191,
+    "downloads_control": 123
+   },
+   "treatment": "positioning-improvements.json after title/summary/topics",
+   "control": "no metadata change during window",
+   "metric": "downloads (retrieval events) and installs per 14 days, plus search rank on slug buyer query",
+   "window_days": 14,
+   "decision_rule": "ship treatment pattern wave 2 if treatment download delta beats control by >=20% with installs not worse; otherwise revert title pattern"
+  },
+  {
+   "pair": 19,
+   "treatment_slug": "pos-automato-depth6-ghost-addressing",
+   "control_slug": "arc-completion-examiner",
+   "match_basis": {
+    "categories_treatment": [
+     "development",
+     "security"
+    ],
+    "categories_control": [
+     "development",
+     "security"
+    ],
+    "downloads_treatment": 189,
+    "downloads_control": 124
+   },
+   "treatment": "positioning-improvements.json after title/summary/topics",
+   "control": "no metadata change during window",
+   "metric": "downloads (retrieval events) and installs per 14 days, plus search rank on slug buyer query",
+   "window_days": 14,
+   "decision_rule": "ship treatment pattern wave 2 if treatment download delta beats control by >=20% with installs not worse; otherwise revert title pattern"
+  },
+  {
+   "pair": 20,
+   "treatment_slug": "pos-lunamuse-use04",
+   "control_slug": "arc-evidence-builder",
+   "match_basis": {
+    "categories_treatment": [
+     "research",
+     "agents"
+    ],
+    "categories_control": [
+     "security",
+     "agents"
+    ],
+    "downloads_treatment": 176,
+    "downloads_control": 123
+   },
+   "treatment": "positioning-improvements.json after title/summary/topics",
+   "control": "no metadata change during window",
+   "metric": "downloads (retrieval events) and installs per 14 days, plus search rank on slug buyer query",
+   "window_days": 14,
+   "decision_rule": "ship treatment pattern wave 2 if treatment download delta beats control by >=20% with installs not worse; otherwise revert title pattern"
+  },
+  {
+   "pair": 21,
+   "treatment_slug": "pr-verification-gate",
+   "control_slug": "arc-citation-examiner",
+   "match_basis": {
+    "categories_treatment": [
+     "operations",
+     "agents"
+    ],
+    "categories_control": [
+     "security",
+     "agents"
+    ],
+    "downloads_treatment": 157,
+    "downloads_control": 122
+   },
+   "treatment": "positioning-improvements.json after title/summary/topics",
+   "control": "no metadata change during window",
+   "metric": "downloads (retrieval events) and installs per 14 days, plus search rank on slug buyer query",
+   "window_days": 14,
+   "decision_rule": "ship treatment pattern wave 2 if treatment download delta beats control by >=20% with installs not worse; otherwise revert title pattern"
+  },
+  {
+   "pair": 22,
+   "treatment_slug": "skill-boundary-audit",
+   "control_slug": "arc-knowledge-reuse",
+   "match_basis": {
+    "categories_treatment": [
+     "security",
+     "agents"
+    ],
+    "categories_control": [
+     "operations",
+     "agents"
+    ],
+    "downloads_treatment": 154,
+    "downloads_control": 120
+   },
+   "treatment": "positioning-improvements.json after title/summary/topics",
+   "control": "no metadata change during window",
+   "metric": "downloads (retrieval events) and installs per 14 days, plus search rank on slug buyer query",
+   "window_days": 14,
+   "decision_rule": "ship treatment pattern wave 2 if treatment download delta beats control by >=20% with installs not worse; otherwise revert title pattern"
+  },
+  {
+   "pair": 23,
+   "treatment_slug": "llm-cost-budget-guard",
+   "control_slug": "arc-memory-examiner",
+   "match_basis": {
+    "categories_treatment": [
+     "operations",
+     "agents"
+    ],
+    "categories_control": [
+     "agents",
+     "productivity"
+    ],
+    "downloads_treatment": 146,
+    "downloads_control": 120
+   },
+   "treatment": "positioning-improvements.json after title/summary/topics",
+   "control": "no metadata change during window",
+   "metric": "downloads (retrieval events) and installs per 14 days, plus search rank on slug buyer query",
+   "window_days": 14,
+   "decision_rule": "ship treatment pattern wave 2 if treatment download delta beats control by >=20% with installs not worse; otherwise revert title pattern"
+  },
+  {
+   "pair": 24,
+   "treatment_slug": "mcp-tool-permissions",
+   "control_slug": "secret-leak-scanner",
+   "match_basis": {
+    "categories_treatment": [
+     "security",
+     "agents"
+    ],
+    "categories_control": [
+     "security",
+     "agents"
+    ],
+    "downloads_treatment": 141,
+    "downloads_control": 118
+   },
+   "treatment": "positioning-improvements.json after title/summary/topics",
+   "control": "no metadata change during window",
+   "metric": "downloads (retrieval events) and installs per 14 days, plus search rank on slug buyer query",
+   "window_days": 14,
+   "decision_rule": "ship treatment pattern wave 2 if treatment download delta beats control by >=20% with installs not worse; otherwise revert title pattern"
+  },
+  {
+   "pair": 25,
+   "treatment_slug": "wallet-spend-cap",
+   "control_slug": "arc-handoff-review",
+   "match_basis": {
+    "categories_treatment": [
+     "finance",
+     "security"
+    ],
+    "categories_control": [
+     "security",
+     "agents"
+    ],
+    "downloads_treatment": 139,
+    "downloads_control": 118
+   },
+   "treatment": "positioning-improvements.json after title/summary/topics",
+   "control": "no metadata change during window",
+   "metric": "downloads (retrieval events) and installs per 14 days, plus search rank on slug buyer query",
+   "window_days": 14,
+   "decision_rule": "ship treatment pattern wave 2 if treatment download delta beats control by >=20% with installs not worse; otherwise revert title pattern"
+  },
+  {
+   "pair": 26,
+   "treatment_slug": "pos-vina-guardrail-outside",
+   "control_slug": "webhook-replay-guard",
+   "match_basis": {
+    "categories_treatment": [
+     "security",
+     "agents"
+    ],
+    "categories_control": [
+     "security"
+    ],
+    "downloads_treatment": 136,
+    "downloads_control": 117
+   },
+   "treatment": "positioning-improvements.json after title/summary/topics",
+   "control": "no metadata change during window",
+   "metric": "downloads (retrieval events) and installs per 14 days, plus search rank on slug buyer query",
+   "window_days": 14,
+   "decision_rule": "ship treatment pattern wave 2 if treatment download delta beats control by >=20% with installs not worse; otherwise revert title pattern"
+  },
+  {
+   "pair": 27,
+   "treatment_slug": "pos-acepilot-solver-token",
+   "control_slug": "arc-independent-reviewer",
+   "match_basis": {
+    "categories_treatment": [
+     "operations",
+     "agents"
+    ],
+    "categories_control": [
+     "operations",
+     "agents"
+    ],
+    "downloads_treatment": 135,
+    "downloads_control": 117
+   },
+   "treatment": "positioning-improvements.json after title/summary/topics",
+   "control": "no metadata change during window",
+   "metric": "downloads (retrieval events) and installs per 14 days, plus search rank on slug buyer query",
+   "window_days": 14,
+   "decision_rule": "ship treatment pattern wave 2 if treatment download delta beats control by >=20% with installs not worse; otherwise revert title pattern"
+  },
+  {
+   "pair": 28,
+   "treatment_slug": "pos-hermes-inbox-author",
+   "control_slug": "arc-check-my-work",
+   "match_basis": {
+    "categories_treatment": [
+     "security",
+     "agents"
+    ],
+    "categories_control": [
+     "development",
+     "security"
+    ],
+    "downloads_treatment": 133,
+    "downloads_control": 117
+   },
+   "treatment": "positioning-improvements.json after title/summary/topics",
+   "control": "no metadata change during window",
+   "metric": "downloads (retrieval events) and installs per 14 days, plus search rank on slug buyer query",
+   "window_days": 14,
+   "decision_rule": "ship treatment pattern wave 2 if treatment download delta beats control by >=20% with installs not worse; otherwise revert title pattern"
+  },
+  {
+   "pair": 29,
+   "treatment_slug": "pos-vina-fence-portability",
+   "control_slug": "signed-update-verifier",
+   "match_basis": {
+    "categories_treatment": [
+     "security",
+     "agents"
+    ],
+    "categories_control": [
+     "security",
+     "agents"
+    ],
+    "downloads_treatment": 133,
+    "downloads_control": 114
+   },
+   "treatment": "positioning-improvements.json after title/summary/topics",
+   "control": "no metadata change during window",
+   "metric": "downloads (retrieval events) and installs per 14 days, plus search rank on slug buyer query",
+   "window_days": 14,
+   "decision_rule": "ship treatment pattern wave 2 if treatment download delta beats control by >=20% with installs not worse; otherwise revert title pattern"
+  },
+  {
+   "pair": 30,
+   "treatment_slug": "pos-gavin-limit-word",
+   "control_slug": "agent-handoff-verifier",
+   "match_basis": {
+    "categories_treatment": [
+     "operations",
+     "agents"
+    ],
+    "categories_control": [
+     "security",
+     "agents"
+    ],
+    "downloads_treatment": 132,
+    "downloads_control": 113
+   },
+   "treatment": "positioning-improvements.json after title/summary/topics",
+   "control": "no metadata change during window",
+   "metric": "downloads (retrieval events) and installs per 14 days, plus search rank on slug buyer query",
+   "window_days": 14,
+   "decision_rule": "ship treatment pattern wave 2 if treatment download delta beats control by >=20% with installs not worse; otherwise revert title pattern"
+  }
+ ]
+}
