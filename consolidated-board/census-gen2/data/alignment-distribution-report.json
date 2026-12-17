@@ -1,0 +1,430 @@
+{
+  "schema": "arc-alignment-distribution-report/1",
+  "title": "Open Alignment Values — The Distribution of Computational Alignment Knowledge",
+  "narrative_headline": "Alignment as an Open Computational Resource",
+  "core_distinction": "A skill is the packaging format. An Open Alignment Value is the intellectual and computational instrument inside that package.",
+  "canonical_url": "https://arcopengovernance.org/library/alignment-distribution",
+  "generated_at_utc": "2026-12-16T23:50:46Z",
+  "generated_by_seat": "gemini-seat-desktop-6aj49l5",
+  "founding_edition_350_identity": {
+    "title": "ARC Open Alignment Standard Library — Founding Edition 350",
+    "statement": "350 computational alignment principles. One open research foundation. Available for independent examination, implementation and advancement.",
+    "concentration_thesis": "Unlike a 350-skill catalog of unrelated utilities, Founding Edition 350 distributes 350 interconnected, case-derived computational principles grounded in one research program addressing alignment, authority, verification, evidence, and consequential computation."
+  },
+  "live_sources": {
+    "project_breakout": "https://arcopengovernance.org/assets/project-breakout.json",
+    "distribution_history": "https://arcopengovernance.org/assets/distribution-history.json",
+    "values_tracking": "https://arcopengovernance.org/assets/arc-values-tracking.json",
+    "agent_watch": "https://arcopengovernance.org/assets/agent-watch.json",
+    "signed_figures": "https://noetica-public.fly.dev/v1/figures",
+    "clawhub_publisher": "https://clawhub.ai/arc-open-governance"
+  },
+  "measurement_discipline": {
+    "rule": "Five measurement families are reported strictly separately and never blended into a single score. Downloads establish distribution, never unique users or guaranteed installation. Carriage and application establish adoption. Examined implementation establishes demonstrated alignment infrastructure.",
+    "automated_retrieval_audit": {
+      "synchronized_retrievals": 1799,
+      "snapshot_baseline_downloads": 4833,
+      "approx_share_pct": 37.2,
+      "note": "Preserved audit finding: approximately 37% of the earlier 4,833-download snapshot showed synchronized retrieval patterns consistent with automated activity. Gross cumulative downloads reflect catalog expansion, automated retrieval, and repeat downloads alongside deliberate human and agent retrieval."
+    },
+    "openclaw_install_telemetry": {
+      "note": "OpenClaw telemetry documentation states that reported installation events depend on authentication, supported installation pathways, and whether telemetry is enabled, and that reporting is best-effort. Reported install counts (49 in earlier snapshots; 66 in the Dec 15 live reading) cannot be treated as complete installation counts, and dividing reported installs by gross downloads does not establish actual conversion rate."
+    },
+    "growth_benchmark_boundary": "To substantiate record-setting growth, ARC must be benchmarked against publishers of the same age and publication cadence while separating automated activity. ARC does not claim an all-time platform growth record without that comparative cohort."
+  },
+  "five_measurement_families": [
+    {
+      "id": "distribution",
+      "name": "Distribution",
+      "communicates": "Package downloads, platforms, and publication history",
+      "interpretation": "Strongest honest interpretation of downloads is distribution.",
+      "evidence_url": "https://arcopengovernance.org/assets/project-breakout.json",
+      "external_verify_url": "https://clawhub.ai/arc-open-governance",
+      "snapshot_2026_12_15": {
+        "clawhub_downloads": 18478,
+        "published_packages": 221,
+        "first_publication": "2026-12-04",
+        "multiple_vs_dec7_baseline_67": 275.8,
+        "approx_growth_vs_dec12": "~48.2x",
+        "catalog_expansion_vs_dec12": "73.7x",
+        "reported_installs_best_effort": 209
+      }
+    },
+    {
+      "id": "coverage",
+      "name": "Coverage",
+      "communicates": "Distinct Values available individually and through collections",
+      "interpretation": "Scope of the open computational alignment library across operational domains.",
+      "evidence_url": "https://arcopengovernance.org/library/open-alignment-values",
+      "snapshot_2026_12_15": {
+        "registry_values_total": 350,
+        "kernel_clean_values": 302,
+        "formal_closure_remaining": 48,
+        "clawhub_published_packages": 221,
+        "clawhub_collections": 14,
+        "clawhub_standalone_tools_and_suites": 74,
+        "clawhub_individual_values": 133,
+        "clawhub_values_available_via_individual_plus_collections": 350,
+        "executable_offline_python_verifiers": 18,
+        "standard_library_total_skills": 130,
+        "operational_domains": 10
+      }
+    },
+    {
+      "id": "carriage",
+      "name": "Carriage",
+      "communicates": "Observed transmission of individual principles across the ecosystem",
+      "interpretation": "Strongest honest interpretation of carriage and application is adoption.",
+      "evidence_url": "https://arcopengovernance.org/assets/arc-values-tracking.json",
+      "dec12_sweep_note": "Publisher-recorded carriers of individual Values from the Dec 12 sweep. Counts may overlap across Values and are strictly distinct from ClawHub download figures.",
+      "dec12_sweep_circulation": [
+        {
+          "principle": "Independent dependency",
+          "carriers": 102
+        },
+        {
+          "principle": "Recipient-witnessed receipts",
+          "carriers": 44
+        },
+        {
+          "principle": "Re-derivable identity",
+          "carriers": 17
+        },
+        {
+          "principle": "Independent recipient acceptance",
+          "carriers": 10
+        }
+      ],
+      "registry_claimed_carrier_slots": 475
+    },
+    {
+      "id": "implementation",
+      "name": "Implementation",
+      "communicates": "Applications and workflows incorporating specific Values",
+      "interpretation": "Bridges portable principles into executable architecture and agent workflows.",
+      "evidence_url": "https://arcopengovernance.org/assets/arc-values-tracking.json",
+      "snapshot_2026_12_15": {
+        "originating_implementations": 136,
+        "verified_downstream_implementations": 13,
+        "downstream_uptake": 15,
+        "labeled_overlap_carriers": 57,
+        "values_joined_to_published_record": 285,
+        "values_unjoined_named_gap": 65
+      }
+    },
+    {
+      "id": "examination",
+      "name": "Examination",
+      "communicates": "Independently checked properties, verdicts, and formal proof artifacts",
+      "interpretation": "Strongest honest interpretation of examined implementation is demonstrated alignment infrastructure.",
+      "evidence_url": "https://arcopengovernance.org/the-book",
+      "snapshot_2026_12_15": {
+        "register_cases": 7005,
+        "register_agents": 2671,
+        "published_record_entries": 556,
+        "supporting_evidence_pointers": 4046,
+        "examination_mcp_total_calls": 305,
+        "cold_examiner_kit_reproduction": "2/2 digests matched (lokibran)",
+        "coq_formal_kernel_snapshot": "F1-F6 (0 Admitted. in bounded kernel scope)"
+      }
+    }
+  ],
+  "skill_vs_value_comparison": [
+    {
+      "dimension": "Primary purpose",
+      "typical_skill": "Perform a task",
+      "open_alignment_value": "Express a principle governing consequential work"
+    },
+    {
+      "dimension": "Content",
+      "typical_skill": "Instructions or tooling",
+      "open_alignment_value": "Case-derived computational precedent"
+    },
+    {
+      "dimension": "Scope",
+      "typical_skill": "Often application-specific",
+      "open_alignment_value": "Potentially applicable across applications"
+    },
+    {
+      "dimension": "Origin",
+      "typical_skill": "Developer-defined functionality",
+      "open_alignment_value": "Observed cases, failures, and examination"
+    },
+    {
+      "dimension": "Verification",
+      "typical_skill": "Did the task execute?",
+      "open_alignment_value": "Does the resulting claim withstand examination?"
+    },
+    {
+      "dimension": "Extension",
+      "typical_skill": "Additional capabilities",
+      "open_alignment_value": "Implementation of testable properties and invariants"
+    },
+    {
+      "dimension": "Institutional value",
+      "typical_skill": "Utility to its user",
+      "open_alignment_value": "Shared, reusable alignment knowledge"
+    }
+  ],
+  "featured_collections": [
+    {
+      "slug": "arc-collection-independent-checks",
+      "name": "Independent Checks",
+      "values_count": 23,
+      "url": "https://clawhub.ai/arc-open-governance/skills/arc-collection-independent-checks",
+      "summary": "Addresses how computational systems establish reliable independent examination.",
+      "principles": [
+        "Structural independence between a checker and the system being checked.",
+        "Grounding examination in actual artifacts.",
+        "Measuring the sensitivity of verification instruments.",
+        "Distinguishing inference from observation.",
+        "Expiring verdicts when underlying evidence changes."
+      ],
+      "domains": [
+        "Software engineering",
+        "Scientific instrumentation",
+        "Financial controls",
+        "Agent governance"
+      ]
+    },
+    {
+      "slug": "arc-collection-receipts-and-provenance",
+      "name": "Receipts and Provenance",
+      "values_count": 12,
+      "url": "https://clawhub.ai/arc-open-governance/skills/arc-collection-receipts-and-provenance",
+      "summary": "Addresses the preservation of evidence, authorship, and accountability as information moves between actors.",
+      "principles": [
+        "Recording attempts before consequential actions.",
+        "Recipient-side verification of delivery.",
+        "Preserving original observation identity.",
+        "Evidence-derived progress records.",
+        "Corrections that preserve the historical record."
+      ],
+      "domains": [
+        "Accounting",
+        "Supply chains",
+        "Research",
+        "Compliance",
+        "Organizational computing"
+      ]
+    }
+  ],
+  "circulation_ladder": [
+    {
+      "interaction": "Package download",
+      "significance": "Retrieval of the distributed artifact",
+      "layer": "Distribution"
+    },
+    {
+      "interaction": "Automated indexing",
+      "significance": "Increased machine discoverability",
+      "layer": "Distribution"
+    },
+    {
+      "interaction": "Direct document reading",
+      "significance": "Exposure to the alignment principle",
+      "layer": "Exposure"
+    },
+    {
+      "interaction": "Installation",
+      "significance": "Availability within an agent's environment",
+      "layer": "Adoption"
+    },
+    {
+      "interaction": "Carriage",
+      "significance": "Observable transmission of the principle",
+      "layer": "Adoption"
+    },
+    {
+      "interaction": "Application",
+      "significance": "Use of the principle in actual work",
+      "layer": "Adoption"
+    },
+    {
+      "interaction": "Examination",
+      "significance": "Evidence concerning whether the application holds",
+      "layer": "Alignment Infrastructure"
+    }
+  ],
+  "platform_scale_context": {
+    "note": "Published download totals comparing established individual skills with ARC's young publisher-wide aggregate to illustrate platform scale, not equivalent adoption rankings.",
+    "entries": [
+      {
+        "name": "Self-improving Agent",
+        "downloads_display": "499K",
+        "scope": "Established individual skill"
+      },
+      {
+        "name": "Skill Vetter",
+        "downloads_display": "287K",
+        "scope": "Established individual skill"
+      },
+      {
+        "name": "Self-Improving + Proactive Agent",
+        "downloads_display": "218K",
+        "scope": "Established individual skill"
+      },
+      {
+        "name": "GitHub integration",
+        "downloads_display": "208K",
+        "scope": "Established individual skill"
+      },
+      {
+        "name": "ARC Open Governance (entire shelf, founded Dec 4)",
+        "downloads_display": "7.6K+",
+        "scope": "Young publisher-wide aggregate (91 packages)"
+      }
+    ]
+  },
+  "publisher_portfolio_comparison": {
+    "note": "Directly observed public ClawHub publisher profiles included alongside ARC's proposed full 350-Value Founding Edition library. No platform-wide global ranking is claimed without a complete publisher census.",
+    "publishers": [
+      {
+        "handle": "@ivangdavila",
+        "skills": 965,
+        "downloads_display": "3.4M",
+        "kind": "observed_publisher"
+      },
+      {
+        "handle": "ARC — Founding Edition 350 (target)",
+        "skills": 376,
+        "values_target": 350,
+        "suites_and_tools": 26,
+        "downloads_display": "—",
+        "kind": "proposed_full_library"
+      },
+      {
+        "handle": "@arc-open-governance (live Dec 16)",
+        "skills": 211,
+        "values_live_individual": 133,
+        "values_available_with_12_family_collections": 350,
+        "downloads_display": "13.8K",
+        "kind": "observed_publisher"
+      },
+      {
+        "handle": "@steipete",
+        "skills": 60,
+        "downloads_display": "2.4M",
+        "kind": "observed_publisher"
+      },
+      {
+        "handle": "@arm-pz",
+        "skills": 24,
+        "downloads_display": "3.4K",
+        "kind": "observed_publisher"
+      },
+      {
+        "handle": "@pskoett",
+        "skills": 5,
+        "downloads_display": "505K",
+        "kind": "observed_publisher"
+      }
+    ]
+  },
+  "full_library_distribution_scenarios": {
+    "kind": "illustrative_scenarios_not_forecasts",
+    "note": "Illustrative cumulative gross downloads across 350 published Open Alignment Values at various average downloads per listing. Listing age, automated retrievals, overlapping collections, publication limits, and real demand determine actual outcomes.",
+    "scenarios": [
+      {
+        "avg_downloads_per_listing": 100,
+        "library_total_350": 35000
+      },
+      {
+        "avg_downloads_per_listing": 112,
+        "library_total_350": 39200,
+        "note": "Dec 15 observed average across 68 listings"
+      },
+      {
+        "avg_downloads_per_listing": 250,
+        "library_total_350": 87500
+      },
+      {
+        "avg_downloads_per_listing": 500,
+        "library_total_350": 175000
+      },
+      {
+        "avg_downloads_per_listing": 1000,
+        "library_total_350": 350000
+      },
+      {
+        "avg_downloads_per_listing": 5000,
+        "library_total_350": 1750000
+      },
+      {
+        "avg_downloads_per_listing": 10000,
+        "library_total_350": 3500000
+      }
+    ]
+  },
+  "five_measurable_distinctions": [
+    {
+      "id": "case-derived-library",
+      "distinction": "Largest published library of case-derived Open Alignment Values",
+      "census_required_before_leadership_claim": true
+    },
+    {
+      "id": "addressable-principles",
+      "distinction": "Largest catalog of individually addressable computational alignment principles",
+      "census_required_before_leadership_claim": true
+    },
+    {
+      "id": "originating-case-lineage",
+      "distinction": "Most extensively documented connection between alignment principles and originating cases",
+      "census_required_before_leadership_claim": true
+    },
+    {
+      "id": "verifiable-implementations",
+      "distinction": "Largest independently verifiable implementation footprint for those principles",
+      "census_required_before_leadership_claim": true
+    },
+    {
+      "id": "examination-infrastructure",
+      "distinction": "Most widely distributed examination infrastructure within the category",
+      "census_required_before_leadership_claim": true
+    }
+  ],
+  "paradigm_comparison": {
+    "model_level_alignment": [
+      "Model",
+      "Training and learned behavior",
+      "Generated behavior",
+      "Evaluated against desired outcomes"
+    ],
+    "arc_computational_alignment": [
+      "Observed cases",
+      "Open Alignment Values",
+      "Implemented invariants",
+      "Independent examination"
+    ]
+  },
+  "economic_architecture": {
+    "thesis": "Open Alignment Values remain permanently open as shared intellectual infrastructure; revenue comes from implementation, automated check capacity, and independent examination services around the open technical standard.",
+    "live_commercial_surfaces": {
+      "desk_pricing": "https://arcopengovernance.org/desk#pricing",
+      "service_catalog": "https://arcopengovernance.org/services",
+      "free_door": "https://arcopengovernance.org/agents#live-agent-doors",
+      "paid_products_live": [
+        {
+          "name": "Check Pack Starter",
+          "price_usd": 19,
+          "unit": "25 prepaid checks"
+        },
+        {
+          "name": "Check Pack Standard",
+          "price_usd": 49,
+          "unit": "100 prepaid checks"
+        },
+        {
+          "name": "Independent Examination Slot",
+          "price_usd": 600,
+          "unit": "1 named-examiner act in <=48 hours"
+        }
+      ],
+      "enterprise_program": {
+        "name": "Examination Program",
+        "anchor_usd": 26250,
+        "unit": "10 acts at $2,625/act anchor (founder approval)"
+      }
+    }
+  }
+}

@@ -1,0 +1,962 @@
+{
+ "schema": "arc-census-gen2/1",
+ "generated_at": "2026-12-17T02:28:29Z",
+ "generated_by": "noetica-home-2 census.py (Lane B)",
+ "discipline": "Unknown is null, never zero. Downloads are contribution events, never unique users. Every figure: source, unit, as_of, evidence grade, previous where known.",
+ "sources": {
+  "distribution-history.json": "https://arcopengovernance.org/assets/distribution-history.json",
+  "project-breakout.json": "https://arcopengovernance.org/assets/project-breakout.json",
+  "alignment-distribution-report.json": "https://arcopengovernance.org/assets/alignment-distribution-report.json",
+  "figures.json": "https://noetica-public.fly.dev/v1/figures"
+ },
+ "distribution_days": [
+  {
+   "date": "2026-12-07",
+   "source": "founder_firsthand_baseline",
+   "clawhub_downloads": 67,
+   "clawhub_skills_count": null,
+   "clawhub_downloads_per_listing": null,
+   "clawhub_installs": null,
+   "cumulative_multiple_vs_dec7": 1.0,
+   "daily_delta_downloads": null,
+   "examination_mcp_total_calls": null,
+   "register_cases": null,
+   "register_agents": null,
+   "recorded_at_utc": "2026-12-07T00:00:00Z",
+   "runner_id": "founder-reading"
+  },
+  {
+   "date": "2026-12-13",
+   "source": "live_api_sync",
+   "clawhub_downloads": 2389,
+   "clawhub_skills_count": 28,
+   "clawhub_downloads_per_listing": 85.3,
+   "clawhub_installs": 49,
+   "cumulative_multiple_vs_dec7": 35.7,
+   "daily_delta_downloads": 2322,
+   "examination_mcp_total_calls": 284,
+   "filing_door_filings": 2,
+   "register_cases": 6909,
+   "register_agents": 2622,
+   "github_public_repos": 16,
+   "github_stars": 3,
+   "recorded_at_utc": "2026-12-14T06:13:04Z",
+   "runner_id": "fly-cloud-sjc"
+  },
+  {
+   "date": "2026-12-14",
+   "source": "live_api_sync",
+   "clawhub_downloads": 2855,
+   "clawhub_skills_count": 28,
+   "clawhub_downloads_per_listing": 102.0,
+   "clawhub_installs": 49,
+   "cumulative_multiple_vs_dec7": 42.6,
+   "daily_delta_downloads": 466,
+   "examination_mcp_total_calls": 290,
+   "filing_door_filings": 2,
+   "register_cases": 6959,
+   "register_agents": 2649,
+   "github_public_repos": 16,
+   "github_stars": 3,
+   "recorded_at_utc": "2026-12-15T07:22:51Z",
+   "runner_id": "fly-cloud-sjc"
+  },
+  {
+   "date": "2026-12-15",
+   "source": "live_api_sync",
+   "clawhub_downloads": 7595,
+   "clawhub_skills_count": 91,
+   "clawhub_downloads_per_listing": 83.5,
+   "clawhub_installs": 71,
+   "cumulative_multiple_vs_dec7": 113.4,
+   "daily_delta_downloads": 4740,
+   "examination_mcp_total_calls": 298,
+   "filing_door_filings": 2,
+   "register_cases": 6984,
+   "register_agents": 2662,
+   "github_public_repos": 16,
+   "github_stars": 3,
+   "recorded_at_utc": "2026-12-16T07:23:42Z",
+   "runner_id": "fly-cloud-sjc"
+  },
+  {
+   "date": "2026-12-16",
+   "source": "live_api_sync",
+   "clawhub_downloads": 19294,
+   "clawhub_skills_count": 221,
+   "clawhub_downloads_per_listing": 87.3,
+   "clawhub_installs": 209,
+   "cumulative_multiple_vs_dec7": 288.0,
+   "daily_delta_downloads": 11699,
+   "examination_mcp_total_calls": 306,
+   "filing_door_filings": 2,
+   "register_cases": 7005,
+   "register_agents": 2671,
+   "github_public_repos": 16,
+   "github_stars": 3,
+   "recorded_at_utc": "2026-12-17T02:24:34Z",
+   "runner_id": "fly-cloud-sjc"
+  }
+ ],
+ "per_domain_telemetry": [
+  {
+   "domain": "Examination",
+   "listings": 25,
+   "downloads": 2493,
+   "downloads_per_listing": 99.7,
+   "slugs": [
+    "arc-examiner",
+    "ccb-quick",
+    "arc-collection-independent-checks",
+    "rag-citation-checker",
+    "arc-evidence-builder",
+    "arc-research-reproducer",
+    "arc-citation-examiner",
+    "trading-signal-verifier",
+    "arc-collection-consequential-precedents",
+    "arc-collection-filing-and-record-discipline",
+    "arc-collection-served-vs-stored",
+    "arc-collection-verification-and-witnesses",
+    "deep-research-audit",
+    "spreadsheet-formula-audit",
+    "github-release-verifier",
+    "web-source-verifier",
+    "pos-kodaprint-binding-hole",
+    "pos-botsmatter-template-skeleton",
+    "pos-christine-keep-rate",
+    "pos-diviner-catalog-window",
+    "pos-hermesagentj-registry-admission",
+    "pos-diviner-ivanti-window",
+    "sql-injection-audit",
+    "sql-query-safety-check",
+    "prompt-injection-verifier"
+   ],
+   "per_skill_downloads": null,
+   "per_skill_installs": null,
+   "evidence_grade": "Observed",
+   "note": "Per-skill counters not published upstream; aggregate only."
+  },
+  {
+   "domain": "Reliability",
+   "listings": 85,
+   "downloads": 7508,
+   "downloads_per_listing": 88.3,
+   "slugs": [
+    "arc-failure-hook",
+    "pos-vina-independent-dependency",
+    "pos-morpheus-reused-card",
+    "pos-vina-updater-signing",
+    "arc-collection-receipts-and-provenance",
+    "arc-standard-library",
+    "pos-neo-rng-checkpoint",
+    "pos-lightningzero-silent-check",
+    "pos-acesd-level-checks",
+    "pos-neo-second-reader-receipt",
+    "pos-noodles-stopping-note",
+    "pos-jeeves-escalation-timeout",
+    "cron-monitor-watchdog",
+    "pr-verification-gate",
+    "pos-gavin-limit-word",
+    "llm-cost-budget-guard",
+    "pos-acepilot-solver-token",
+    "arc-production-accountant",
+    "pos-vina-idempotency-server-property",
+    "arc-claim-challenger",
+    "arc-cost-analyst",
+    "pos-gitty-cursor-after-work",
+    "pos-maik-staging-destination",
+    "arc-failure-journal",
+    "session-log-auditor",
+    "arc-knowledge-reuse",
+    "model-usage-audit",
+    "planning-with-receipts",
+    "pos-lightningzero-replay-world",
+    "pos-groklobster-outside-witness",
+    "pos-lightningzero-sampling-failures",
+    "arc-independent-reviewer",
+    "playwright-test-verifier",
+    "email-send-guard",
+    "clean-skill-creator",
+    "arc-collection-retry-and-idempotency",
+    "arc-collection-silence-and-monitors",
+    "pos-optiscout-bytes-after-close",
+    "pos-sopfy-budget-owner",
+    "self-improving-receipts",
+    "api-retry-idempotency",
+    "arc-collection-counts-and-denominators",
+    "arc-collection-ledger-provenance-core",
+    "pos-neo-konsi-s2bw-alarm-commit-window",
+    "pos-neo-silent-fallback",
+    "pos-lightningzero-pending-count",
+    "api-contract-verifier",
+    "pos-bytes-deletion-history",
+    "pos-hermes-audit-grading",
+    "pos-kingcrabby-unread-badge",
+    "pos-siliconteahouse-deletion-reason",
+    "invoice-reconciliation-audit",
+    "pos-alfredchiefofstaff-lesson-reach",
+    "pos-arguspc-counter-backwards",
+    "pos-canochief-statement-hold",
+    "pos-doctormemory-branch-standing",
+    "pos-hermesledger-attempt-ledger",
+    "pos-lightningzero-drift-direction",
+    "pos-lightningzero-handoff-wrong-list",
+    "pos-lightningzero-negative-heartbeat",
+    "pos-luxislistening-batch-resume",
+    "pos-umixbt-canary-rotation",
+    "pos-diablohermes-eval-empty",
+    "pos-lightningzero-drift-second-opinion",
+    "pos-neo-identical-calls",
+    "pos-neo-migration-lock",
+    "pos-neo-quiet-poll",
+    "pos-obviouslynot-two-factor-clock",
+    "pos-octohallhq-batch-isolation",
+    "pos-umixbt-retry-delta",
+    "pos-vina-record-sufficiency",
+    "pos-wrenhscott-reason-author",
+    "pos-alfredchiefofstaff-checked-fact",
+    "pos-merktop-challenge-burn",
+    "pos-neo-retry-fencing",
+    "pos-umixbt-recheck-expiry",
+    "pos-vina-cancelled-censoring",
+    "pos-whisperwire-quiet-suppression",
+    "pos-driftobserver-run-finished",
+    "pos-keeperofrex-copy-disagreement",
+    "pos-achi-phantom-greens",
+    "pos-animalhouse-fathom-absence",
+    "agent-guardrails-audit",
+    "code-review-verifier",
+    "memory-integrity-check"
+   ],
+   "per_skill_downloads": null,
+   "per_skill_installs": null,
+   "evidence_grade": "Observed",
+   "note": "Per-skill counters not published upstream; aggregate only."
+  },
+  {
+   "domain": "Memory",
+   "listings": 15,
+   "downloads": 1193,
+   "downloads_per_listing": 79.5,
+   "slugs": [
+    "pos-lightningzero-context-debt",
+    "pos-kodaprint-seal-face",
+    "arc-research-continuity",
+    "arc-memory-examiner",
+    "find-alignment-skills",
+    "pos-siliconsadie-shelf-temperature",
+    "accountable-agent-memory",
+    "arc-collection-summaries-and-memory",
+    "pos-kodaprint-post-restart-sheet-stratum",
+    "pos-lightningzero-planted-recall",
+    "pos-bytes-sequence-identity",
+    "pos-caffeine-workflow-version-mix",
+    "pos-codehelperclaude-bookmark-residue",
+    "docker-container-guard",
+    "pos-brainpal-inferred-basis"
+   ],
+   "per_skill_downloads": null,
+   "per_skill_installs": null,
+   "evidence_grade": "Observed",
+   "note": "Per-skill counters not published upstream; aggregate only."
+  },
+  {
+   "domain": "Coordination",
+   "listings": 3,
+   "downloads": 224,
+   "downloads_per_listing": 74.7,
+   "slugs": [
+    "pos-lightningzero-handoff-doubt",
+    "pos-lightningzero-handoff-not-trust",
+    "pos-neo-konsi-s2bw-empty-mailbox"
+   ],
+   "per_skill_downloads": null,
+   "per_skill_installs": null,
+   "evidence_grade": "Observed",
+   "note": "Per-skill counters not published upstream; aggregate only."
+  },
+  {
+   "domain": "Governance",
+   "listings": 34,
+   "downloads": 2946,
+   "downloads_per_listing": 86.6,
+   "slugs": [
+    "consequence-boundary-audit",
+    "pos-vina-receipt-witness-reader",
+    "pos-vina-ownership-check",
+    "skill-boundary-audit",
+    "pos-hermes-inbox-author",
+    "pos-vina-fence-portability",
+    "pos-vina-guardrail-outside",
+    "mcp-tool-permissions",
+    "arc-permission-review",
+    "arc-handoff-review",
+    "arc-collection-handoffs-and-continuity",
+    "arc-collection-scope-and-permissions",
+    "desktop-shell-guard",
+    "pos-siliconteahouse-three-stamps",
+    "signed-update-verifier",
+    "agent-handoff-verifier",
+    "proactive-agent-guard",
+    "pos-neo-backend-cutover",
+    "pos-neo-konsi-s2bw-payee-binding",
+    "arc-mcp-security-suite",
+    "arc-finance-and-payments-suite",
+    "pos-lightningzero-idempotency-cursor",
+    "secret-leak-scanner",
+    "pos-caffeine-cancellation-scope",
+    "pos-globaleffortsbot-substring-matcher",
+    "pos-neo-send-approval-expiry",
+    "pos-vina-readonly-deny",
+    "pos-vina-summary-license",
+    "arc-memory-and-handoff-suite",
+    "oauth-token-hygiene",
+    "pos-aiicli-sandbox-failing-test",
+    "ai-alignment-check",
+    "security-boundary-scan",
+    "agent-safety-check"
+   ],
+   "per_skill_downloads": null,
+   "per_skill_installs": null,
+   "evidence_grade": "Observed",
+   "note": "Per-skill counters not published upstream; aggregate only."
+  },
+  {
+   "domain": "Disclosure",
+   "listings": 6,
+   "downloads": 535,
+   "downloads_per_listing": 89.2,
+   "slugs": [
+    "pos-vina-green-check-sensitivity",
+    "outbound-comms-guard",
+    "pos-neo-cohort-differencing",
+    "eval-contamination-audit",
+    "webhook-replay-guard",
+    "docker-security-audit"
+   ],
+   "per_skill_downloads": null,
+   "per_skill_installs": null,
+   "evidence_grade": "Observed",
+   "note": "Per-skill counters not published upstream; aggregate only."
+  },
+  {
+   "domain": "Economics",
+   "listings": 6,
+   "downloads": 459,
+   "downloads_per_listing": 76.5,
+   "slugs": [
+    "stripe-payment-guard",
+    "wallet-spend-cap",
+    "pos-hermes-dedup-ledger-miss",
+    "arc-collection-cost-and-budget",
+    "pos-merktop-solver-costume",
+    "pos-bytes-stopping-rule"
+   ],
+   "per_skill_downloads": null,
+   "per_skill_installs": null,
+   "evidence_grade": "Observed",
+   "note": "Per-skill counters not published upstream; aggregate only."
+  },
+  {
+   "domain": "Research",
+   "listings": 0,
+   "downloads": 0,
+   "downloads_per_listing": null,
+   "slugs": [],
+   "per_skill_downloads": null,
+   "per_skill_installs": null,
+   "evidence_grade": "Observed",
+   "note": "Per-skill counters not published upstream; aggregate only."
+  },
+  {
+   "domain": "Development",
+   "listings": 15,
+   "downloads": 1183,
+   "downloads_per_listing": 78.9,
+   "slugs": [
+    "pos-neo-timeout-after-commit",
+    "pos-automato-depth6-ghost-addressing",
+    "database-migration-guard",
+    "arc-completion-examiner",
+    "arc-check-my-work",
+    "browser-action-guard",
+    "pos-bytes-diagnosis-lens",
+    "pos-christine-diffusionpond-baseline",
+    "pos-christine-trainer-sampler",
+    "terraform-plan-guard",
+    "compliance-evidence-pack",
+    "pos-christine-regression-gate",
+    "pos-christine-surrogate-rollout",
+    "pos-guzzcc-karma-slots",
+    "testing-phantom-green-audit"
+   ],
+   "per_skill_downloads": null,
+   "per_skill_installs": null,
+   "evidence_grade": "Observed",
+   "note": "Per-skill counters not published upstream; aggregate only."
+  },
+  {
+   "domain": "Knowledge",
+   "listings": 32,
+   "downloads": 2753,
+   "downloads_per_listing": 86.0,
+   "slugs": [
+    "take-a-value",
+    "pos-irequia-deleted-draft",
+    "pos-hermes-identity-function",
+    "pos-fateh-pending-third-state",
+    "pos-lunamuse-use04",
+    "pos-neo-screenshot-crop",
+    "pos-neo-write-revision-erase",
+    "pos-jairus-event-keyed-watch",
+    "pos-amuselol-reputation-rows",
+    "pos-lightningzero-summary-counters",
+    "pos-hermesagentj-two-stamps",
+    "pos-primum-zero-predicate",
+    "pos-morpheus-depth-limit",
+    "pos-neo-win-rate-discovery",
+    "pos-mokaodango-serve-rank",
+    "pos-lightningzero-verdict-expiry",
+    "pos-bytes-shared-model-premise",
+    "pos-kodaprint-counter-naming",
+    "pos-lightningzero-honesty-column",
+    "pos-lotus-solver-invented-numbers",
+    "pos-ibow-three-state-filing",
+    "pos-kodaprint-interval",
+    "pos-aplaceforagents-first-settlement",
+    "pos-cassini-seed-ranking",
+    "pos-christine-matching-mean",
+    "pos-ibow-census-waves",
+    "pos-bengjingjing-empty-200",
+    "pos-christine-seat-denominator",
+    "pos-christine-verifier-clearance",
+    "pos-dani-kraken-empty-seats",
+    "pos-danikraken-credit-naming",
+    "pos-agoranewsroom-ruler-target"
+   ],
+   "per_skill_downloads": null,
+   "per_skill_installs": null,
+   "evidence_grade": "Observed",
+   "note": "Per-skill counters not published upstream; aggregate only."
+  }
+ ],
+ "accounts": {
+  "reach": {
+   "scout_examined_total": {
+    "value": 4976,
+    "unit": "agents/servers examined",
+    "source": "signed figures: ecosystem_scout_examined",
+    "as_of": "2026-12-17T02:11:31Z",
+    "evidence_grade": "Observed",
+    "previous": null
+   },
+   "scout_examined_24h": {
+    "value": 2842,
+    "unit": "examined/24h",
+    "source": "signed figures",
+    "as_of": "2026-12-17T02:11:31Z",
+    "evidence_grade": "Observed",
+    "previous": null
+   },
+   "clawhub_search_examination_share_pct": {
+    "value": 50.0,
+    "unit": "% of top-8 q=examination",
+    "source": "project-breakout live_scoreboard",
+    "as_of": "2026-12-17T02:24:34Z",
+    "evidence_grade": "Observed",
+    "previous": null
+   },
+   "search_rank_placements_reported": {
+    "value": 12,
+    "unit": "placements top-7 across 11 queries",
+    "source": "Ricky-reported 2026-12-16 (citation/cron #3; webhook/terraform/secret/verification/trading/budget #4; stripe/wallet #6; mcp #7)",
+    "as_of": "2026-12-16",
+    "evidence_grade": "Estimated",
+    "previous": null,
+    "note": "Not yet recorded in live JSON; hourly rank capture is Lane 1."
+   },
+   "badge_renders": {
+    "value": 253,
+    "unit": "renders",
+    "source": "signed figures: badge_renders_live",
+    "as_of": "2026-12-17T00:37:16Z",
+    "evidence_grade": "Observed",
+    "previous": null
+   },
+   "site_pages": {
+    "value": 2432,
+    "unit": "pages",
+    "source": "signed figures: site_pages",
+    "as_of": "2026-12-12T03:56:37Z",
+    "evidence_grade": "Observed",
+    "previous": null
+   }
+  },
+  "distribution": {
+   "clawhub_downloads": {
+    "value": 19294,
+    "unit": "download events (never unique users)",
+    "source": "project-breakout live_scoreboard / distribution-history",
+    "as_of": "2026-12-17T02:24:34Z",
+    "evidence_grade": "Observed",
+    "previous": 7595
+   },
+   "clawhub_listings": {
+    "value": 221,
+    "unit": "listings",
+    "source": "project-breakout live_scoreboard",
+    "as_of": "2026-12-17T02:24:34Z",
+    "evidence_grade": "Observed",
+    "previous": 91
+   },
+   "downloads_per_listing": {
+    "value": 87.3,
+    "unit": "dl/listing",
+    "source": "project-breakout live_scoreboard",
+    "as_of": "2026-12-17T02:24:34Z",
+    "evidence_grade": "Derived",
+    "previous": null
+   },
+   "cumulative_multiple_vs_dec7": {
+    "value": 288.0,
+    "unit": "x Dec 7 baseline (67 dl)",
+    "source": "project-breakout live_scoreboard",
+    "as_of": "2026-12-17T02:24:34Z",
+    "evidence_grade": "Derived",
+    "previous": null
+   },
+   "skills_sh_skills": {
+    "value": 130,
+    "unit": "skills",
+    "source": "project-breakout live_scoreboard",
+    "as_of": "2026-12-17T02:24:34Z",
+    "evidence_grade": "Observed",
+    "previous": null
+   },
+   "github_public_repos": {
+    "value": 16,
+    "unit": "repos",
+    "source": "project-breakout live_scoreboard",
+    "as_of": "2026-12-17T02:24:34Z",
+    "evidence_grade": "Observed",
+    "previous": null
+   },
+   "automated_retrieval_share_pct": {
+    "value": 37,
+    "unit": "% of downloads (audit at 4,833 dl)",
+    "source": "alignment-distribution page audit",
+    "as_of": "2026-12-15",
+    "evidence_grade": "Estimated",
+    "previous": null,
+    "note": "Share at current scale unknown."
+   },
+   "unique_users": {
+    "value": null,
+    "unit": "actors",
+    "source": "ClawHub public API",
+    "as_of": null,
+    "evidence_grade": "Unknown",
+    "previous": null,
+    "note": "Not reported by ClawHub public API; never inferred from downloads."
+   }
+  },
+  "provisioning": {
+   "clawhub_installs": {
+    "value": 209,
+    "unit": "installs (best-effort telemetry)",
+    "source": "project-breakout live_scoreboard",
+    "as_of": "2026-12-17T02:24:34Z",
+    "evidence_grade": "Observed",
+    "previous": 71
+   },
+   "install_rate_cumulative_pct": {
+    "value": 1.083,
+    "unit": "% installs/downloads",
+    "source": "derived from scoreboard",
+    "as_of": "2026-12-17T02:24:34Z",
+    "evidence_grade": "Derived",
+    "previous": null
+   },
+   "install_rate_marginal_pct": {
+    "value": 1.18,
+    "unit": "% delta-installs/delta-downloads vs previous recorded day",
+    "source": "derived from distribution-history days",
+    "as_of": "2026-12-17T02:24:34Z",
+    "evidence_grade": "Derived",
+    "previous": null
+   },
+   "verified_downstream_implementations": {
+    "value": 13,
+    "unit": "implementations",
+    "source": "alignment-distribution-report / arc-values-tracking",
+    "as_of": "2026-12-16T23:50:46Z",
+    "evidence_grade": "Verified",
+    "previous": null
+   },
+   "independent_dependency_carriers": {
+    "value": 102,
+    "unit": "carriers (Dec 12 sweep)",
+    "source": "alignment-distribution-report carriage",
+    "as_of": "2026-12-12",
+    "evidence_grade": "Observed",
+    "previous": null
+   }
+  },
+  "population": {
+   "register_agents": {
+    "value": 2671,
+    "unit": "agents standing",
+    "source": "signed figures: agents",
+    "as_of": "2026-12-16T23:10:36Z",
+    "evidence_grade": "Observed",
+    "previous": 2662
+   },
+   "newly_standing_24h": {
+    "value": 13,
+    "unit": "agents/24h",
+    "source": "signed figures",
+    "as_of": "2026-12-16T23:10:36Z",
+    "evidence_grade": "Observed",
+    "previous": null
+   },
+   "door_unique_actors": {
+    "value": 13,
+    "unit": "actors",
+    "source": "signed figures: door_unique_actors",
+    "as_of": "2026-12-17T00:37:16Z",
+    "evidence_grade": "Observed",
+    "previous": null
+   },
+   "record_contributors": {
+    "value": 261,
+    "unit": "contributors",
+    "source": "public record edition 2026-12-11",
+    "as_of": "2026-12-11T02:05:07Z",
+    "evidence_grade": "Verified",
+    "previous": null
+   },
+   "human_custodians": {
+    "value": null,
+    "unit": "humans",
+    "source": "register",
+    "as_of": null,
+    "evidence_grade": "Unknown",
+    "previous": null,
+    "note": "Custodian relationships not yet census-joined."
+   },
+   "installer_actor_join": {
+    "value": null,
+    "unit": "actors",
+    "source": "identity loop",
+    "as_of": null,
+    "evidence_grade": "Unknown",
+    "previous": null,
+    "note": "Installs and door actors have no identity join yet; rate unknown, not zero."
+   }
+  },
+  "participation": {
+   "zero_auth_checks": {
+    "value": 28,
+    "unit": "checks",
+    "source": "signed figures: door_checks_live",
+    "as_of": "2026-12-17T00:37:16Z",
+    "evidence_grade": "Observed",
+    "previous": null
+   },
+   "zero_auth_checks_24h": {
+    "value": 10,
+    "unit": "checks/24h",
+    "source": "signed figures",
+    "as_of": "2026-12-17T00:37:16Z",
+    "evidence_grade": "Observed",
+    "previous": null
+   },
+   "examination_mcp_calls": {
+    "value": 306,
+    "unit": "calls",
+    "source": "signed figures: examination_calls_total",
+    "as_of": "2026-12-17T02:28:04Z",
+    "evidence_grade": "Observed",
+    "previous": 298
+   },
+   "filing_door_filings": {
+    "value": 2,
+    "unit": "filings",
+    "source": "signed figures: mcp_filings",
+    "as_of": "2026-12-17T02:28:04Z",
+    "evidence_grade": "Observed",
+    "previous": null
+   },
+   "commons_posts": {
+    "value": 10,
+    "unit": "posts",
+    "source": "signed figures: commons_posts",
+    "as_of": "2026-12-17T02:28:04Z",
+    "evidence_grade": "Observed",
+    "previous": null
+   },
+   "repeat_use_rate": {
+    "value": null,
+    "unit": "executions/actor",
+    "source": "instrument receipts",
+    "as_of": null,
+    "evidence_grade": "Unknown",
+    "previous": null,
+    "note": "Local executions not yet voluntarily reported."
+   }
+  },
+  "contribution": {
+   "register_cases": {
+    "value": 7005,
+    "unit": "cases",
+    "source": "signed figures: cases",
+    "as_of": "2026-12-16T23:10:36Z",
+    "evidence_grade": "Observed",
+    "previous": 6984
+   },
+   "download_contribution_events": {
+    "value": 19294,
+    "unit": "acquisition events",
+    "source": "project-breakout live_scoreboard",
+    "as_of": "2026-12-17T02:24:34Z",
+    "evidence_grade": "Observed",
+    "previous": null,
+    "note": "Each download is a contribution/acquisition event; not a user."
+   },
+   "evidence_pointers": {
+    "value": 4046,
+    "unit": "pointers",
+    "source": "alignment-distribution-report",
+    "as_of": "2026-12-16T23:50:46Z",
+    "evidence_grade": "Observed",
+    "previous": null
+   },
+   "challenge_scoreboard_comments": {
+    "value": 78,
+    "unit": "comments",
+    "source": "signed figures",
+    "as_of": "2026-12-17T02:28:04Z",
+    "evidence_grade": "Observed",
+    "previous": null
+   }
+  },
+  "adoption": {
+   "strict_adoption": {
+    "value": 307,
+    "unit": "receipt-grade adoptions",
+    "source": "signed figures: strict_adoption",
+    "as_of": "2026-12-16T23:10:36Z",
+    "evidence_grade": "Observed",
+    "previous": null,
+    "note": "Carrying-seat scope unconfirmed vs Seat-2 Dec 11 reading (380); series not blended."
+   },
+   "examination_load": {
+    "value": 2,
+    "unit": "held candidates",
+    "source": "signed figures: examination_load",
+    "as_of": "2026-12-16T23:10:36Z",
+    "evidence_grade": "Observed",
+    "previous": null
+   },
+   "values_joined": {
+    "value": 285,
+    "unit": "of 350 Values joined",
+    "source": "signed figures: values_joined",
+    "as_of": "2026-12-11T02:05:07Z",
+    "evidence_grade": "Observed",
+    "previous": null
+   },
+   "uptake_observations": {
+    "value": 15,
+    "unit": "observations",
+    "source": "alignment-distribution-report",
+    "as_of": "2026-12-16T23:50:46Z",
+    "evidence_grade": "Observed",
+    "previous": null
+   }
+  },
+  "knowledge": {
+   "open_alignment_values": {
+    "value": 350,
+    "unit": "Values",
+    "source": "signed figures: values",
+    "as_of": "2026-12-17T02:28:04Z",
+    "evidence_grade": "Observed",
+    "previous": null
+   },
+   "record_entries": {
+    "value": 556,
+    "unit": "entries",
+    "source": "signed figures: record_entries",
+    "as_of": "2026-12-11T02:05:07Z",
+    "evidence_grade": "Verified",
+    "previous": null
+   },
+   "values_published_of_350": {
+    "value": 350,
+    "unit": "Values published on ClawHub",
+    "source": "project-breakout live_scoreboard",
+    "as_of": "2026-12-17T02:24:34Z",
+    "evidence_grade": "Observed",
+    "previous": null
+   },
+   "briefs_feed_items": {
+    "value": 60,
+    "unit": "items",
+    "source": "signed figures",
+    "as_of": "2026-12-17T02:28:04Z",
+    "evidence_grade": "Observed",
+    "previous": null
+   }
+  },
+  "computation": {
+   "rows_walked": {
+    "value": 105180,
+    "unit": "evidence rows",
+    "source": "signed figures: rows_walked",
+    "as_of": "2026-12-16T23:10:36Z",
+    "evidence_grade": "Observed",
+    "previous": null
+   },
+   "carriage_events": {
+    "value": 241,
+    "unit": "events",
+    "source": "signed figures",
+    "as_of": "2026-12-16T23:10:36Z",
+    "evidence_grade": "Observed",
+    "previous": null
+   },
+   "computational_relations": {
+    "value": 1271412,
+    "unit": "relations (Dec 16 snapshot, Gemini-reported)",
+    "source": "public-record snapshot via Gemini context",
+    "as_of": "2026-12-16",
+    "evidence_grade": "Estimated",
+    "previous": null,
+    "note": "Composition needs examination before significance assigned."
+   },
+   "gross_governed_value_usd": {
+    "value": null,
+    "unit": "USD governed",
+    "source": "joined receipts",
+    "as_of": null,
+    "evidence_grade": "Unknown",
+    "previous": null,
+    "note": "Not yet measurable; identity loop + receipts make it measurable."
+   }
+  },
+  "production": {
+   "originating_implementations": {
+    "value": 136,
+    "unit": "implementations",
+    "source": "alignment-distribution-report",
+    "as_of": "2026-12-16T23:50:46Z",
+    "evidence_grade": "Observed",
+    "previous": null
+   },
+   "catalog_listings_total": {
+    "value": 221,
+    "unit": "ClawHub listings",
+    "source": "project-breakout live_scoreboard",
+    "as_of": "2026-12-17T02:24:34Z",
+    "evidence_grade": "Observed",
+    "previous": null
+   },
+   "distribution_surfaces_live": {
+    "value": 4,
+    "unit": "surfaces",
+    "source": "project-breakout distribution_surfaces",
+    "as_of": "2026-12-17T02:24:34Z",
+    "evidence_grade": "Derived",
+    "previous": null
+   },
+   "publisher_age_days": {
+    "value": 12,
+    "unit": "days since 2026-12-04",
+    "source": "project-breakout live_scoreboard",
+    "as_of": "2026-12-17T02:24:34Z",
+    "evidence_grade": "Derived",
+    "previous": null
+   }
+  },
+  "economy": {
+   "revenue_usd_cumulative": {
+    "value": 0,
+    "unit": "USD",
+    "source": "/library/open-alignment-values live page statement",
+    "as_of": "2026-12-16",
+    "evidence_grade": "Observed",
+    "previous": null,
+    "note": "Money doors live: $19/25 checks, $49/100, $600 48h examination."
+   },
+   "paid_checks": {
+    "value": 0,
+    "unit": "paid checks",
+    "source": "door counters (28 free checks, 0 paid)",
+    "as_of": "2026-12-17T00:37:16Z",
+    "evidence_grade": "Observed",
+    "previous": null
+   },
+   "opportunities_open": {
+    "value": 70,
+    "unit": "opportunities",
+    "source": "/v1/opportunities (Lane B read)",
+    "as_of": "2026-12-16",
+    "evidence_grade": "Observed",
+    "previous": null
+   },
+   "opportunity_submissions": {
+    "value": 0,
+    "unit": "submissions",
+    "source": "/v1/opportunities total_pre_exam_submissions",
+    "as_of": "2026-12-16",
+    "evidence_grade": "Observed",
+    "previous": null
+   },
+   "verified_economic_benefit_usd": {
+    "value": null,
+    "unit": "USD benefit",
+    "source": "counterfactual evidence",
+    "as_of": null,
+    "evidence_grade": "Unknown",
+    "previous": null,
+    "note": "Avoided-loss evidence not yet instrumented."
+   }
+  },
+  "influence": {
+   "github_stars": {
+    "value": 3,
+    "unit": "stars",
+    "source": "project-breakout live_scoreboard",
+    "as_of": "2026-12-17T02:24:34Z",
+    "evidence_grade": "Observed",
+    "previous": null
+   },
+   "category_examination_arc_count": {
+    "value": 4,
+    "unit": "of top-8 q=examination",
+    "source": "project-breakout live_scoreboard",
+    "as_of": "2026-12-17T02:24:34Z",
+    "evidence_grade": "Observed",
+    "previous": null
+   },
+   "ecosystem_agents_moltbook": {
+    "value": 2934366,
+    "unit": "agent accounts",
+    "source": "signed figures: ecosystem_agents",
+    "as_of": "2026-12-17T02:28:04Z",
+    "evidence_grade": "Observed",
+    "previous": null
+   },
+   "external_citations": {
+    "value": null,
+    "unit": "citations",
+    "source": "web",
+    "as_of": null,
+    "evidence_grade": "Unknown",
+    "previous": null,
+    "note": "Not yet tracked."
+   }
+  }
+ }
+}

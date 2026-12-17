@@ -1,0 +1,86 @@
+{
+ "date": "2026-12-17",
+ "baseline": {
+  "date": "2026-12-16",
+  "downloads": 19189,
+  "installs": 209,
+  "install_rate_cumulative_pct": 1.09,
+  "install_rate_marginal_pct": 1.19,
+  "door_actors": 13,
+  "checks": 28,
+  "exam_calls": 306,
+  "filings": 2,
+  "revenue_usd": 0,
+  "listings": 221,
+  "register_agents": 2671,
+  "register_cases": 7005
+ },
+ "current": {
+  "downloads": 19294,
+  "installs": 209,
+  "install_rate_cumulative_pct": 1.083,
+  "install_rate_marginal_pct": 1.18,
+  "door_actors": 13,
+  "checks": 28,
+  "exam_calls": 306,
+  "filings": 2,
+  "revenue_usd": 0,
+  "listings": 221,
+  "register_agents": 2671,
+  "register_cases": 7005
+ },
+ "funnel": [
+  {
+   "stage": "downloads -> installs",
+   "rate": 1.083,
+   "unit": "%"
+  },
+  {
+   "stage": "badge renders -> free checks",
+   "rate": 11.067,
+   "unit": "%"
+  },
+  {
+   "stage": "free checks -> paid checks",
+   "rate": 0.0,
+   "unit": "%"
+  },
+  {
+   "stage": "examination calls -> filings",
+   "rate": 0.654,
+   "unit": "%"
+  },
+  {
+   "stage": "checks per door actor",
+   "rate": 2.15,
+   "unit": "x"
+  },
+  {
+   "stage": "installs -> door actors",
+   "rate": null,
+   "unit": "unknown (no identity join)"
+  }
+ ],
+ "bottlenecks": [
+  {
+   "name": "1 download->install",
+   "state": "1.083% cumulative, 1.18% marginal (baseline 1.09%/1.19%)"
+  },
+  {
+   "name": "2 install->door identity break",
+   "state": "still unjoined"
+  },
+  {
+   "name": "3 free->paid",
+   "state": "0 paid / 28 free; revenue $0"
+  },
+  {
+   "name": "4 examination->filing",
+   "state": "306 calls -> 2 filings"
+  },
+  {
+   "name": "5 scout->relationship",
+   "state": "stars 3, scout examined 4976"
+  }
+ ]
+}

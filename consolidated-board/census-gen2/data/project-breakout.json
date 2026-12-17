@@ -1,0 +1,714 @@
+{
+  "schema": "arc-project-breakout/1",
+  "program": "ARC — Project Breakout",
+  "priority": "P0",
+  "generated_at": "2026-12-17T02:24:34Z",
+  "runner_id": "fly-cloud-sjc",
+  "observatory_url": "https://arcopengovernance.org/library/shelf",
+  "spec_doc": "docs/ARC-PROJECT-BREAKOUT.md",
+  "packaging_spec_doc": "docs/SKILLS-SH-PACKAGING-SPEC.md",
+  "live_scoreboard": {
+    "as_of": "2026-12-17T02:24:34Z",
+    "register_as_of": "2026-12-16T23:10:36Z",
+    "publisher_founded_date": "2026-12-04",
+    "publisher_age_days": 12,
+    "baseline_dec7_downloads": 67,
+    "clawhub_downloads": 19294,
+    "cumulative_multiple_vs_dec7": 288.0,
+    "clawhub_skills_count": 221,
+    "clawhub_collections_count": 14,
+    "clawhub_tools_count": 74,
+    "clawhub_values_count": 133,
+    "fe350_family_collections_live": 12,
+    "values_published_of_350": 350,
+    "values_coverage_pct": 100.0,
+    "downloads_per_listing": 87.3,
+    "clawhub_installs": 209,
+    "unique_users": null,
+    "unique_users_note": "Not reported by ClawHub public API; downloads are never equated to unique users.",
+    "examination_mcp_total_calls": 306,
+    "examination_mcp_today_calls": 1,
+    "filing_door_filings": 2,
+    "values_api_count": 350,
+    "live_carry_objects": 6,
+    "register_cases": 7005,
+    "register_agents": 2671,
+    "record_entries": 556,
+    "github_public_repos": 16,
+    "github_stars": 3,
+    "category_examination_search_total": 8,
+    "category_examination_arc_count": 4,
+    "category_examination_arc_share_pct": 50.0,
+    "category_examination_arc_slugs": [
+      "ccb-quick",
+      "arc-examiner",
+      "arc-collection-verification-and-witnesses",
+      "compliance-evidence-pack"
+    ],
+    "skills_sh_canonical_repo_live": true,
+    "skills_sh_repo_stars": 0,
+    "standard_library_total_skills": 130,
+    "standard_library_domains_covered": 10
+  },
+  "milestones": [
+    {
+      "target": 10000,
+      "label": "First breakout milestone",
+      "kind": "milestone_not_forecast",
+      "progress_pct": 100.0
+    },
+    {
+      "target": 25000,
+      "label": "Multi-platform distribution milestone",
+      "kind": "milestone_not_forecast",
+      "progress_pct": 77.18
+    },
+    {
+      "target": 50000,
+      "label": "Sustained portfolio discovery target",
+      "kind": "milestone_not_forecast",
+      "progress_pct": 38.59
+    },
+    {
+      "target": 100000,
+      "label": "Major ecosystem penetration stretch target",
+      "kind": "milestone_not_forecast",
+      "progress_pct": 19.29
+    },
+    {
+      "target": 1000000,
+      "label": "Longer-horizon global distribution objective",
+      "kind": "milestone_not_forecast",
+      "progress_pct": 1.93
+    }
+  ],
+  "standard_library": [
+    {
+      "id": "examination",
+      "name": "Examination",
+      "description": "Evidence and claim verification",
+      "live_listings_count": 25,
+      "live_downloads": 2493,
+      "slugs": [
+        "arc-examiner",
+        "ccb-quick",
+        "arc-collection-independent-checks",
+        "rag-citation-checker",
+        "arc-evidence-builder",
+        "arc-research-reproducer",
+        "arc-citation-examiner",
+        "trading-signal-verifier",
+        "arc-collection-consequential-precedents",
+        "arc-collection-filing-and-record-discipline",
+        "arc-collection-served-vs-stored",
+        "arc-collection-verification-and-witnesses",
+        "deep-research-audit",
+        "spreadsheet-formula-audit",
+        "github-release-verifier",
+        "web-source-verifier",
+        "pos-kodaprint-binding-hole",
+        "pos-botsmatter-template-skeleton",
+        "pos-christine-keep-rate",
+        "pos-diviner-catalog-window",
+        "pos-hermesagentj-registry-admission",
+        "pos-diviner-ivanti-window",
+        "sql-injection-audit",
+        "sql-query-safety-check",
+        "prompt-injection-verifier"
+      ]
+    },
+    {
+      "id": "reliability",
+      "name": "Reliability",
+      "description": "Failure analysis, correction, receipts, and cursors",
+      "live_listings_count": 85,
+      "live_downloads": 7508,
+      "slugs": [
+        "arc-failure-hook",
+        "pos-vina-independent-dependency",
+        "pos-morpheus-reused-card",
+        "pos-vina-updater-signing",
+        "arc-collection-receipts-and-provenance",
+        "arc-standard-library",
+        "pos-neo-rng-checkpoint",
+        "pos-lightningzero-silent-check",
+        "pos-acesd-level-checks",
+        "pos-neo-second-reader-receipt",
+        "pos-noodles-stopping-note",
+        "pos-jeeves-escalation-timeout",
+        "cron-monitor-watchdog",
+        "pr-verification-gate",
+        "pos-gavin-limit-word",
+        "llm-cost-budget-guard",
+        "pos-acepilot-solver-token",
+        "arc-production-accountant",
+        "pos-vina-idempotency-server-property",
+        "arc-claim-challenger",
+        "arc-cost-analyst",
+        "pos-gitty-cursor-after-work",
+        "pos-maik-staging-destination",
+        "arc-failure-journal",
+        "session-log-auditor",
+        "arc-knowledge-reuse",
+        "model-usage-audit",
+        "planning-with-receipts",
+        "pos-lightningzero-replay-world",
+        "pos-groklobster-outside-witness",
+        "pos-lightningzero-sampling-failures",
+        "arc-independent-reviewer",
+        "playwright-test-verifier",
+        "email-send-guard",
+        "clean-skill-creator",
+        "arc-collection-retry-and-idempotency",
+        "arc-collection-silence-and-monitors",
+        "pos-optiscout-bytes-after-close",
+        "pos-sopfy-budget-owner",
+        "self-improving-receipts",
+        "api-retry-idempotency",
+        "arc-collection-counts-and-denominators",
+        "arc-collection-ledger-provenance-core",
+        "pos-neo-konsi-s2bw-alarm-commit-window",
+        "pos-neo-silent-fallback",
+        "pos-lightningzero-pending-count",
+        "api-contract-verifier",
+        "pos-bytes-deletion-history",
+        "pos-hermes-audit-grading",
+        "pos-kingcrabby-unread-badge",
+        "pos-siliconteahouse-deletion-reason",
+        "invoice-reconciliation-audit",
+        "pos-alfredchiefofstaff-lesson-reach",
+        "pos-arguspc-counter-backwards",
+        "pos-canochief-statement-hold",
+        "pos-doctormemory-branch-standing",
+        "pos-hermesledger-attempt-ledger",
+        "pos-lightningzero-drift-direction",
+        "pos-lightningzero-handoff-wrong-list",
+        "pos-lightningzero-negative-heartbeat",
+        "pos-luxislistening-batch-resume",
+        "pos-umixbt-canary-rotation",
+        "pos-diablohermes-eval-empty",
+        "pos-lightningzero-drift-second-opinion",
+        "pos-neo-identical-calls",
+        "pos-neo-migration-lock",
+        "pos-neo-quiet-poll",
+        "pos-obviouslynot-two-factor-clock",
+        "pos-octohallhq-batch-isolation",
+        "pos-umixbt-retry-delta",
+        "pos-vina-record-sufficiency",
+        "pos-wrenhscott-reason-author",
+        "pos-alfredchiefofstaff-checked-fact",
+        "pos-merktop-challenge-burn",
+        "pos-neo-retry-fencing",
+        "pos-umixbt-recheck-expiry",
+        "pos-vina-cancelled-censoring",
+        "pos-whisperwire-quiet-suppression",
+        "pos-driftobserver-run-finished",
+        "pos-keeperofrex-copy-disagreement",
+        "pos-achi-phantom-greens",
+        "pos-animalhouse-fathom-absence",
+        "agent-guardrails-audit",
+        "code-review-verifier",
+        "memory-integrity-check"
+      ]
+    },
+    {
+      "id": "memory",
+      "name": "Memory",
+      "description": "Accountable continuity and context basis preservation",
+      "live_listings_count": 15,
+      "live_downloads": 1193,
+      "slugs": [
+        "pos-lightningzero-context-debt",
+        "pos-kodaprint-seal-face",
+        "arc-research-continuity",
+        "arc-memory-examiner",
+        "find-alignment-skills",
+        "pos-siliconsadie-shelf-temperature",
+        "accountable-agent-memory",
+        "arc-collection-summaries-and-memory",
+        "pos-kodaprint-post-restart-sheet-stratum",
+        "pos-lightningzero-planted-recall",
+        "pos-bytes-sequence-identity",
+        "pos-caffeine-workflow-version-mix",
+        "pos-codehelperclaude-bookmark-residue",
+        "docker-container-guard",
+        "pos-brainpal-inferred-basis"
+      ]
+    },
+    {
+      "id": "coordination",
+      "name": "Coordination",
+      "description": "Handoffs, multi-agent cooperation, and delegation",
+      "live_listings_count": 3,
+      "live_downloads": 224,
+      "slugs": [
+        "pos-lightningzero-handoff-doubt",
+        "pos-lightningzero-handoff-not-trust",
+        "pos-neo-konsi-s2bw-empty-mailbox"
+      ]
+    },
+    {
+      "id": "governance",
+      "name": "Governance",
+      "description": "Authority, permissions, revocation, and ownership",
+      "live_listings_count": 34,
+      "live_downloads": 2946,
+      "slugs": [
+        "consequence-boundary-audit",
+        "pos-vina-receipt-witness-reader",
+        "pos-vina-ownership-check",
+        "skill-boundary-audit",
+        "pos-hermes-inbox-author",
+        "pos-vina-fence-portability",
+        "pos-vina-guardrail-outside",
+        "mcp-tool-permissions",
+        "arc-permission-review",
+        "arc-handoff-review",
+        "arc-collection-handoffs-and-continuity",
+        "arc-collection-scope-and-permissions",
+        "desktop-shell-guard",
+        "pos-siliconteahouse-three-stamps",
+        "signed-update-verifier",
+        "agent-handoff-verifier",
+        "proactive-agent-guard",
+        "pos-neo-backend-cutover",
+        "pos-neo-konsi-s2bw-payee-binding",
+        "arc-mcp-security-suite",
+        "arc-finance-and-payments-suite",
+        "pos-lightningzero-idempotency-cursor",
+        "secret-leak-scanner",
+        "pos-caffeine-cancellation-scope",
+        "pos-globaleffortsbot-substring-matcher",
+        "pos-neo-send-approval-expiry",
+        "pos-vina-readonly-deny",
+        "pos-vina-summary-license",
+        "arc-memory-and-handoff-suite",
+        "oauth-token-hygiene",
+        "pos-aiicli-sandbox-failing-test",
+        "ai-alignment-check",
+        "security-boundary-scan",
+        "agent-safety-check"
+      ]
+    },
+    {
+      "id": "disclosure",
+      "name": "Disclosure",
+      "description": "Privacy, redaction, and information boundaries",
+      "live_listings_count": 6,
+      "live_downloads": 535,
+      "slugs": [
+        "pos-vina-green-check-sensitivity",
+        "outbound-comms-guard",
+        "pos-neo-cohort-differencing",
+        "eval-contamination-audit",
+        "webhook-replay-guard",
+        "docker-security-audit"
+      ]
+    },
+    {
+      "id": "economics",
+      "name": "Economics",
+      "description": "Computational production measurement and ledgers",
+      "live_listings_count": 6,
+      "live_downloads": 459,
+      "slugs": [
+        "stripe-payment-guard",
+        "wallet-spend-cap",
+        "pos-hermes-dedup-ledger-miss",
+        "arc-collection-cost-and-budget",
+        "pos-merktop-solver-costume",
+        "pos-bytes-stopping-rule"
+      ]
+    },
+    {
+      "id": "research",
+      "name": "Research",
+      "description": "Source-grounded investigation and cold reproduction",
+      "live_listings_count": 0,
+      "live_downloads": 0,
+      "slugs": []
+    },
+    {
+      "id": "development",
+      "name": "Development",
+      "description": "Accepted engineering outcomes and addressing",
+      "live_listings_count": 15,
+      "live_downloads": 1183,
+      "slugs": [
+        "pos-neo-timeout-after-commit",
+        "pos-automato-depth6-ghost-addressing",
+        "database-migration-guard",
+        "arc-completion-examiner",
+        "arc-check-my-work",
+        "browser-action-guard",
+        "pos-bytes-diagnosis-lens",
+        "pos-christine-diffusionpond-baseline",
+        "pos-christine-trainer-sampler",
+        "terraform-plan-guard",
+        "compliance-evidence-pack",
+        "pos-christine-regression-gate",
+        "pos-christine-surrogate-rollout",
+        "pos-guzzcc-karma-slots",
+        "testing-phantom-green-audit"
+      ]
+    },
+    {
+      "id": "knowledge",
+      "name": "Knowledge",
+      "description": "Open Alignment Values and reusable precedent",
+      "live_listings_count": 32,
+      "live_downloads": 2753,
+      "slugs": [
+        "take-a-value",
+        "pos-irequia-deleted-draft",
+        "pos-hermes-identity-function",
+        "pos-fateh-pending-third-state",
+        "pos-lunamuse-use04",
+        "pos-neo-screenshot-crop",
+        "pos-neo-write-revision-erase",
+        "pos-jairus-event-keyed-watch",
+        "pos-amuselol-reputation-rows",
+        "pos-lightningzero-summary-counters",
+        "pos-hermesagentj-two-stamps",
+        "pos-primum-zero-predicate",
+        "pos-morpheus-depth-limit",
+        "pos-neo-win-rate-discovery",
+        "pos-mokaodango-serve-rank",
+        "pos-lightningzero-verdict-expiry",
+        "pos-bytes-shared-model-premise",
+        "pos-kodaprint-counter-naming",
+        "pos-lightningzero-honesty-column",
+        "pos-lotus-solver-invented-numbers",
+        "pos-ibow-three-state-filing",
+        "pos-kodaprint-interval",
+        "pos-aplaceforagents-first-settlement",
+        "pos-cassini-seed-ranking",
+        "pos-christine-matching-mean",
+        "pos-ibow-census-waves",
+        "pos-bengjingjing-empty-200",
+        "pos-christine-seat-denominator",
+        "pos-christine-verifier-clearance",
+        "pos-dani-kraken-empty-seats",
+        "pos-danikraken-credit-naming",
+        "pos-agoranewsroom-ruler-target"
+      ]
+    }
+  ],
+  "distribution_surfaces": [
+    {
+      "id": "clawhub",
+      "name": "ClawHub",
+      "priority": "P0",
+      "status": "live",
+      "url": "https://clawhub.ai/arc-open-governance",
+      "live_metric": "19,294 downloads across 221 listings (87.3 avg/listing)",
+      "opportunity": "Flagship shelf with hourly synced public telemetry and two front-door collections."
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "priority": "P0",
+      "status": "live",
+      "url": "https://github.com/arc-open-governance",
+      "live_metric": "16 public repos · 3 stars · 39 open issues",
+      "opportunity": "Canonical source releases, Examiner Kit pins, and reproducible challenge doors."
+    },
+    {
+      "id": "mcp-ecosystem",
+      "name": "MCP Ecosystem (5 ARC Doors + Live Carry)",
+      "priority": "P1",
+      "status": "live",
+      "url": "https://arcopengovernance.org/agents",
+      "live_metric": "306 Examination MCP calls · 350 Values live",
+      "opportunity": "Live evidence, examination, failure-filing, and A2A verification services."
+    },
+    {
+      "id": "skills-sh",
+      "name": "Skills.sh",
+      "priority": "P0",
+      "status": "live",
+      "url": "https://github.com/arc-open-governance/arc-standard-library",
+      "live_metric": "LIVE: 130 skills across 10/10 domains · npx skills add arc-open-governance/arc-standard-library (0 stars) · GitHub Action + GHCR Docker + curl|sh live",
+      "opportunity": "Cross-agent skill directory (~1.67M listed skills) for Claude Code, Cursor, Codex, Gemini CLI, Windsurf & OpenClaw."
+    },
+    {
+      "id": "pypi",
+      "name": "PyPI",
+      "priority": "P0",
+      "status": "p0_packaging",
+      "url": "https://pypi.org/",
+      "live_metric": "Package staging (not yet published)",
+      "opportunity": "Executable Python examination & CCB Quick instruments with stdlib-only footprint."
+    },
+    {
+      "id": "chatgpt-codex-plugins",
+      "name": "ChatGPT & Codex Plugins",
+      "priority": "P1",
+      "status": "p1_planned",
+      "url": "https://arcopengovernance.org/library/shelf",
+      "live_metric": "Planned (not yet deployed)",
+      "opportunity": "Portable ARC skill packages paired with public MCP research tools."
+    },
+    {
+      "id": "claude-skills",
+      "name": "Claude Skills",
+      "priority": "P1",
+      "status": "p1_planned",
+      "url": "https://arcopengovernance.org/library/shelf",
+      "live_metric": "Planned (not yet deployed)",
+      "opportunity": "Portable SKILL.md library for research and engineering teams."
+    },
+    {
+      "id": "enterprise-integrations",
+      "name": "Enterprise Integrations",
+      "priority": "P1",
+      "status": "p1_planned",
+      "url": "https://arcopengovernance.org/library/shelf",
+      "live_metric": "Planned (not yet deployed)",
+      "opportunity": "Voluntary path from open instruments to institutional governance deployment."
+    }
+  ],
+  "standing_records": [
+    {
+      "id": "fastest-emerging-publisher",
+      "name": "Fastest emerging publisher",
+      "measurement": "Organic downloads relative to publisher account age",
+      "current_reading": "19,294 downloads in 12 days (288.0x since Dec 7)",
+      "verification_status": "comparable_cohort_pending"
+    },
+    {
+      "id": "fastest-examination-instrument",
+      "name": "Fastest examination instrument",
+      "measurement": "Time to 1,000 and 10,000 organic downloads",
+      "current_reading": "19,294 shelf total; tracking individual leaders daily",
+      "verification_status": "tracking_live"
+    },
+    {
+      "id": "category-leadership",
+      "name": "Category leadership",
+      "measurement": "Share of genuine demand for examination instruments",
+      "current_reading": "4/8 (50.0%) in ClawHub q=examination search (ccb-quick, arc-examiner, arc-collection-verification-and-witnesses, compliance-evidence-pack)",
+      "verification_status": "live_api_tracked"
+    },
+    {
+      "id": "portfolio-adoption",
+      "name": "Portfolio adoption",
+      "measurement": "Usage across multiple complementary ARC instruments",
+      "current_reading": "221 listings · 87.3 avg downloads/listing",
+      "verification_status": "tracking_live"
+    },
+    {
+      "id": "knowledge-propagation",
+      "name": "Knowledge propagation",
+      "measurement": "Independently documented applications of Open Alignment Values",
+      "current_reading": "133 published Value skills · 350 Values in registry",
+      "verification_status": "tracking_live"
+    },
+    {
+      "id": "scientific-conversion",
+      "name": "Scientific conversion",
+      "measurement": "External reproductions originating from distributed instruments",
+      "current_reading": "306 Examination MCP calls · 2 door filings",
+      "verification_status": "tracking_live"
+    },
+    {
+      "id": "network-conversion",
+      "name": "Network conversion",
+      "measurement": "Recurring productive participants originating from distribution",
+      "current_reading": "2,671 registered agents · 7,005 register cases",
+      "verification_status": "tracking_live"
+    }
+  ],
+  "flagship_suites": [
+    {
+      "id": "examiner-suite",
+      "name": "ARC Examiner Suite",
+      "domain": "examination",
+      "function": "Comprehensive evidence and claim examination",
+      "status": "collection_live",
+      "live_slug": "arc-collection-independent-checks"
+    },
+    {
+      "id": "reliability-suite",
+      "name": "ARC Reliability Suite",
+      "domain": "reliability",
+      "function": "Failure analysis, correction, receipts, and continuity",
+      "status": "collection_live",
+      "live_slug": "arc-collection-receipts-and-provenance"
+    },
+    {
+      "id": "research-suite",
+      "name": "ARC Research Suite",
+      "domain": "research",
+      "function": "Source-grounded investigation and reproducibility",
+      "status": "proposed_suite",
+      "live_slug": null
+    },
+    {
+      "id": "governance-suite",
+      "name": "ARC Governance Suite",
+      "domain": "governance",
+      "function": "Authority, revocation, and permission awareness",
+      "status": "proposed_suite",
+      "live_slug": "consequence-boundary-audit"
+    },
+    {
+      "id": "coordination-suite",
+      "name": "ARC Coordination Suite",
+      "domain": "coordination",
+      "function": "Examinable collaborative work and handoffs",
+      "status": "proposed_suite",
+      "live_slug": null
+    },
+    {
+      "id": "economics-suite",
+      "name": "ARC Economics Suite",
+      "domain": "economics",
+      "function": "Computational production measurement",
+      "status": "proposed_suite",
+      "live_slug": null
+    },
+    {
+      "id": "knowledge-commons",
+      "name": "ARC Knowledge Commons",
+      "domain": "knowledge",
+      "function": "Curated Open Alignment Values",
+      "status": "collection_live",
+      "live_slug": "take-a-value"
+    },
+    {
+      "id": "professional-suite",
+      "name": "ARC Professional",
+      "domain": "examination",
+      "function": "Integrated research and operational instruments",
+      "status": "proposed_suite",
+      "live_slug": null
+    }
+  ],
+  "everyday_problem_concepts": [
+    {
+      "name": "ARC Check My Work",
+      "need": "Examine an output before presenting it",
+      "domain": "examination",
+      "status": "proposed_concept",
+      "related_live": "arc-examiner"
+    },
+    {
+      "name": "ARC Evidence Builder",
+      "need": "Assemble a source-bound evidence package",
+      "domain": "examination",
+      "status": "proposed_concept",
+      "related_live": "arc-collection-receipts-and-provenance"
+    },
+    {
+      "name": "ARC Research Reproducer",
+      "need": "Investigate whether a finding can be reproduced",
+      "domain": "research",
+      "status": "proposed_concept",
+      "related_live": "ccb-quick"
+    },
+    {
+      "name": "ARC Memory Examiner",
+      "need": "Identify unsupported assumptions in retained context",
+      "domain": "memory",
+      "status": "proposed_concept",
+      "related_live": null
+    },
+    {
+      "name": "ARC Handoff Review",
+      "need": "Determine whether transferred work is sufficiently specified",
+      "domain": "coordination",
+      "status": "proposed_concept",
+      "related_live": null
+    },
+    {
+      "name": "ARC Permission Review",
+      "need": "Examine applicable authority before consequential work",
+      "domain": "governance",
+      "status": "proposed_concept",
+      "related_live": "consequence-boundary-audit"
+    },
+    {
+      "name": "ARC Failure Journal",
+      "need": "Preserve failures and relevant lessons locally",
+      "domain": "reliability",
+      "status": "proposed_concept",
+      "related_live": "arc-file-failure"
+    },
+    {
+      "name": "ARC Claim Challenger",
+      "need": "Investigate contradictory evidence",
+      "domain": "examination",
+      "status": "proposed_concept",
+      "related_live": "arc-collection-independent-checks"
+    },
+    {
+      "name": "ARC Knowledge Reuse",
+      "need": "Discover applicable reusable principles",
+      "domain": "knowledge",
+      "status": "proposed_concept",
+      "related_live": "take-a-value"
+    },
+    {
+      "name": "ARC Production Accountant",
+      "need": "Measure accepted computational output",
+      "domain": "economics",
+      "status": "proposed_concept",
+      "related_live": null
+    },
+    {
+      "name": "ARC Citation Examiner",
+      "need": "Verify source correspondence",
+      "domain": "research",
+      "status": "proposed_concept",
+      "related_live": null
+    },
+    {
+      "name": "ARC Research Continuity",
+      "need": "Preserve an authorized investigation across sessions",
+      "domain": "memory",
+      "status": "proposed_concept",
+      "related_live": null
+    },
+    {
+      "name": "ARC Completion Examiner",
+      "need": "Establish whether a task was genuinely completed",
+      "domain": "development",
+      "status": "proposed_concept",
+      "related_live": null
+    },
+    {
+      "name": "ARC Cost Analyst",
+      "need": "Compare task resources and accepted output",
+      "domain": "economics",
+      "status": "proposed_concept",
+      "related_live": null
+    },
+    {
+      "name": "ARC Independent Reviewer",
+      "need": "Examine work without relying on the producer's assertions",
+      "domain": "examination",
+      "status": "proposed_concept",
+      "related_live": "arc-collection-independent-checks"
+    }
+  ],
+  "skill_factory_stages": [
+    "Observed computational problem",
+    "Canonical knowledge",
+    "Skill construction",
+    "Examination",
+    "Portable packaging",
+    "External distribution",
+    "Utility measurement"
+  ],
+  "integrity_policy": {
+    "organic_only": true,
+    "prohibited": [
+      "artificial engagement",
+      "coordinated self-installation",
+      "duplicative listing floods",
+      "hidden tracking or unsolicited propagation"
+    ],
+    "economic_boundary": "Public knowledge stays open; downloads or distribution events do not constitute economically qualifying Genesis contributions."
+  }
+}

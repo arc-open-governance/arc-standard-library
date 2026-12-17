@@ -1,0 +1,1 @@
+Wave 1: 10 posts over 2 days (5/day) after Ricky release; hub canonical first, placement submolt 2h later tailored. Answer comments same day. Ledger capture daily. Wave 2 (Value series daily + heroes) starts day 3 if checks/comments yield >0; else revise titles/placement before scaling.
