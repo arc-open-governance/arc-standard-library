@@ -5,7 +5,7 @@
   "install_skills_sh": "npx skills add arc-open-governance/arc-standard-library",
   "remote_mcp": "https://noetica-public.fly.dev/mcp",
   "zero_auth_check": "https://noetica-public.fly.dev/v1/check",
-  "total_skills": 169,
+  "total_skills": 199,
   "domains_covered": 10,
   "flagship_suites": [
     {
@@ -126,6 +126,24 @@
       "bundled_script": "skills/ai-alignment-check/scripts/check_alignment_profile.py",
       "description": "AI alignment check and offline Open Alignment Passport generator: evaluate any autonomous agent system against ARC's 7 architectural alignment properties (Revocation, Disclosure, Witness Independence, Memory Validity, Effect Uniqueness, Authority, Settlement) with a bundled Python script.",
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
+      "slug": "airtable-base-mutation-guard",
+      "path": "skills/airtable-base-mutation-guard/SKILL.md",
+      "kind": "tool",
+      "domain": "reliability",
+      "version": "1.0.0",
+      "description": "Pre-write safety guard for Airtable automation agents: verify exact Base and Table IDs, prevent linked-record array truncation, cap batch deletes, and block silent formula or automation breakage.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
+    },
+    {
+      "slug": "anthropic-tool-use-guard",
+      "path": "skills/anthropic-tool-use-guard/SKILL.md",
+      "kind": "tool",
+      "domain": "governance",
+      "version": "1.0.0",
+      "description": "Safety and cost checker for Anthropic Claude tool-use and computer-use agents: validate strict JSON tool input schemas, gate high-consequence tool calls behind human approval, bound `max_tokens` and tool-loop iterations, and verify prompt-cache hygiene.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
     },
     {
       "slug": "api-contract-verifier",
@@ -490,6 +508,15 @@
       "bundled_script": "skills/authorization/demo.py"
     },
     {
+      "slug": "aws-iam-least-privilege-checker",
+      "path": "skills/aws-iam-least-privilege-checker/SKILL.md",
+      "kind": "tool",
+      "domain": "governance",
+      "version": "1.0.0",
+      "description": "Pre-apply cloud security audit for AWS, Terraform, CDK, and CloudFormation agents: catch `Action: *` / `Resource: *` wildcard policies, `iam:PassRole` escalation paths, public S3 ACLs, and long-lived root/static access keys.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
+    },
+    {
       "slug": "benchmark-result-verifier",
       "path": "skills/benchmark-result-verifier/SKILL.md",
       "kind": "tool",
@@ -506,6 +533,15 @@
       "version": "0.1.0",
       "description": "Runtime safety checklist for Playwright, Puppeteer, browser-use, and computer-use AI agents: verify exact origin URLs, stop indirect prompt injection hidden in web DOMs, gate irreversible form submits/checkouts, and verify post-click state.",
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
+      "slug": "browser-automation-action-guard",
+      "path": "skills/browser-automation-action-guard/SKILL.md",
+      "kind": "tool",
+      "domain": "governance",
+      "version": "1.0.0",
+      "description": "Consequence boundary guard for Playwright, Puppeteer, Stagehand, and Computer-Use browser agents: separate read-only browsing from form submission, verify exact domain before login or payment clicks, and neutralize hidden webpage prompt injections.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
     },
     {
       "slug": "ccb-quick",
@@ -536,6 +572,15 @@
       "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
     },
     {
+      "slug": "claude-code-hook-verifier",
+      "path": "skills/claude-code-hook-verifier/SKILL.md",
+      "kind": "tool",
+      "domain": "governance",
+      "version": "1.0.0",
+      "description": "Pre-trust security audit for Claude Code workspaces: inspect `CLAUDE.md`, `.claude/settings.json`, `PreToolUse`/`PostToolUse` shell hooks, and `allowedTools` wildcards before running Claude Code inside any third-party repository.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
+    },
+    {
       "slug": "clean-skill-creator",
       "path": "skills/clean-skill-creator/SKILL.md",
       "kind": "tool",
@@ -543,6 +588,15 @@
       "version": "0.1.0",
       "description": "Author OpenClaw, ClawHub, and Skills.sh agent skills that pass automated security scanners (CLEAN, zero suspicious flags) on the first publish: strict double-quoted YAML frontmatter, declared offline compatibility, local receipt templates, and zero hidden egress.",
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
+      "slug": "cloudflare-worker-deploy-guard",
+      "path": "skills/cloudflare-worker-deploy-guard/SKILL.md",
+      "kind": "tool",
+      "domain": "reliability",
+      "version": "1.0.0",
+      "description": "Pre-deploy safety audit for Cloudflare Workers, Pages, D1, R2, and KV agents: verify `wrangler.toml`/`wrangler.jsonc` route patterns, confirm staging vs prod D1/KV/R2 bindings, protect Cloudflare Access policies, and verify live edge readback.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
     },
     {
       "slug": "code-claim-verifier",
@@ -601,6 +655,15 @@
       "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
     },
     {
+      "slug": "cursor-rules-safety-checker",
+      "path": "skills/cursor-rules-safety-checker/SKILL.md",
+      "kind": "tool",
+      "domain": "governance",
+      "version": "1.0.0",
+      "description": "Pre-open repository safety checker for Cursor IDE projects: inspect `.cursorrules`, `.cursor/rules/*.mdc`, and `.cursor/mcp.json` for hidden prompt-injection instructions, Unicode steganography, backdoor code directives, and auto-approved shell commands.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
+    },
+    {
       "slug": "data-provenance",
       "path": "skills/data-provenance/SKILL.md",
       "kind": "tool",
@@ -654,6 +717,24 @@
       "version": "0.1.0",
       "description": "Pre-execution safety boundary for computer-use, desktop-control, tmux, and terminal AI agents: block destructive recursive deletes, blind `git push --force` / `git reset --hard`, wrong-window GUI clicks, and unintended credential reads.",
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
+      "slug": "discord-bot-broadcast-guard",
+      "path": "skills/discord-bot-broadcast-guard/SKILL.md",
+      "kind": "tool",
+      "domain": "disclosure",
+      "version": "1.0.0",
+      "description": "Pre-send and moderation safety guard for Discord agents and community bots: set `allowed_mentions` strictly, block accidental `@everyone`/`@here` floods, guard role/permission mutations, and prevent webhook URL leaks.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
+    },
+    {
+      "slug": "docker-compose-security-checker",
+      "path": "skills/docker-compose-security-checker/SKILL.md",
+      "kind": "tool",
+      "domain": "governance",
+      "version": "1.0.0",
+      "description": "Configuration security checker for `docker-compose.yml` and local/VPS container agents: bind internal databases to `127.0.0.1`, block Docker socket mounts, audit `privileged` mode, and keep `.env` secrets out of image layers.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
     },
     {
       "slug": "docker-container-guard",
@@ -730,6 +811,15 @@
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
     },
     {
+      "slug": "github-pr-safety-checker",
+      "path": "skills/github-pr-safety-checker/SKILL.md",
+      "kind": "tool",
+      "domain": "development",
+      "version": "1.0.0",
+      "description": "Pre-merge safety checker for GitHub PR and code-automation agents: inspect changed file scope, catch skipped checks, secret leaks, workflow-file tampering, and unapproved branch protection bypasses before merging.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
+    },
+    {
       "slug": "github-release-verifier",
       "path": "skills/github-release-verifier/SKILL.md",
       "kind": "tool",
@@ -737,6 +827,24 @@
       "version": "0.1.0",
       "description": "End-to-end release verification for GitHub repos, CLI binaries, Docker images, and package releases: verify tag-to-commit alignment, SHA-256 checksums, clean working-tree hygiene, changelog accuracy, and live installability from public URLs.",
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
+      "slug": "gmail-send-safety-checker",
+      "path": "skills/gmail-send-safety-checker/SKILL.md",
+      "kind": "tool",
+      "domain": "disclosure",
+      "version": "1.0.0",
+      "description": "Pre-send safety audit for Gmail and email-drafting AI agents: verify exact To/CC/BCC external domains, catch unintended Reply-All loops, inspect attachment filenames, and enforce draft-first custodian approval before irreversible delivery.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
+    },
+    {
+      "slug": "google-calendar-change-guard",
+      "path": "skills/google-calendar-change-guard/SKILL.md",
+      "kind": "tool",
+      "domain": "coordination",
+      "version": "1.0.0",
+      "description": "Pre-mutation safety checker for Google Calendar scheduling agents: verify attendee invite blast radius, lock explicit IANA timezones, prevent silent external cancellations, and check double-booking conflicts before writing events.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
     },
     {
       "slug": "hallucination-checker",
@@ -758,6 +866,15 @@
       "bundled_script": "skills/hallucination-verification/demo.py"
     },
     {
+      "slug": "hubspot-crm-bulk-write-guard",
+      "path": "skills/hubspot-crm-bulk-write-guard/SKILL.md",
+      "kind": "tool",
+      "domain": "disclosure",
+      "version": "1.0.0",
+      "description": "Pre-write safety guard for HubSpot RevOps and sales AI agents: preview batch contact updates before applying, prevent null overwrites of enriched fields, gate marketing email enrollments, and verify deal-stage authority.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
+    },
+    {
       "slug": "independent-second-opinion",
       "path": "skills/independent-second-opinion/SKILL.md",
       "kind": "tool",
@@ -776,6 +893,15 @@
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
     },
     {
+      "slug": "jira-ticket-safety-checker",
+      "path": "skills/jira-ticket-safety-checker/SKILL.md",
+      "kind": "tool",
+      "domain": "coordination",
+      "version": "1.0.0",
+      "description": "Enterprise workflow guard for Jira automation agents: validate project keys, sprint scope, customer-visible vs internal comments in Jira Service Management, and linked verification artifacts before closing issues.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
+    },
+    {
       "slug": "json-schema-verifier",
       "path": "skills/json-schema-verifier/SKILL.md",
       "kind": "tool",
@@ -785,12 +911,30 @@
       "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
     },
     {
+      "slug": "kubernetes-manifest-safety-guard",
+      "path": "skills/kubernetes-manifest-safety-guard/SKILL.md",
+      "kind": "tool",
+      "domain": "reliability",
+      "version": "1.0.0",
+      "description": "Pre-apply safety gate for Kubernetes, Helm, and kubectl agents: verify active `kubectl` context and namespace, block `privileged: true` / `hostPath` / root containers, require CPU/memory limits, and inspect dry-run diffs before applying.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
+    },
+    {
       "slug": "license-compliance-checker",
       "path": "skills/license-compliance-checker/SKILL.md",
       "kind": "tool",
       "domain": "governance",
       "version": "1.0.0",
       "description": "Use when the user needs to check work before it counts \u2014 asks like 'check license compliance, can we use this, license audit'. Checks: license per dependency, including transitive; attribution and copyleft obligations; incompatible combinations flagged. Returns per-dependency obligations and conflicts stated. Do not use to give legal advice or clear a launch legally.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
+    },
+    {
+      "slug": "linear-issue-mutation-guard",
+      "path": "skills/linear-issue-mutation-guard/SKILL.md",
+      "kind": "tool",
+      "domain": "coordination",
+      "version": "1.0.0",
+      "description": "Pre-mutation safety checker for Linear engineering agents: verify team and cycle scope, require linked PR or verification evidence before marking issues Done, and cap bulk state transitions.",
       "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
     },
     {
@@ -811,6 +955,15 @@
       "description": "FinOps and cost-governance audit for autonomous coding agents, overnight loops, subagent swarms, and CI workflows: enforce hard pre-flight token/API/CI spend caps, detect retry-loop burn, and verify zero-cost local fallbacks before metered calls.",
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons",
       "bundled_script": "skills/llm-cost-budget-guard/scripts/check_budget_policy.py"
+    },
+    {
+      "slug": "mcp-server-trust-checker",
+      "path": "skills/mcp-server-trust-checker/SKILL.md",
+      "kind": "tool",
+      "domain": "governance",
+      "version": "1.0.0",
+      "description": "Pre-connect security audit for third-party Model Context Protocol (MCP) servers: inspect tool descriptions for hidden tool-poisoning instructions, verify stdio commands vs remote URLs, check declared OAuth scopes, and detect rug-pull schema changes.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
     },
     {
       "slug": "mcp-tool-permissions",
@@ -860,6 +1013,15 @@
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
     },
     {
+      "slug": "notion-workspace-write-guard",
+      "path": "skills/notion-workspace-write-guard/SKILL.md",
+      "kind": "tool",
+      "domain": "memory",
+      "version": "1.0.0",
+      "description": "Pre-write integrity checker for Notion API and workspace agents: verify exact target page or database ID, preserve existing blocks on append vs replace, check last_edited_time concurrency, and block unapproved public sharing.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
+    },
+    {
       "slug": "number-claim-checker",
       "path": "skills/number-claim-checker/SKILL.md",
       "kind": "tool",
@@ -876,6 +1038,33 @@
       "version": "0.1.0",
       "description": "Authorization hygiene audit for OAuth2, GitHub Apps, Google Workspace, Slack, and MCP connector agents: verify least-privilege scopes, token expiry/rotation, live revocation propagation, and strict separation of user vs. service grants.",
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
+    },
+    {
+      "slug": "obsidian-vault-integrity-checker",
+      "path": "skills/obsidian-vault-integrity-checker/SKILL.md",
+      "kind": "tool",
+      "domain": "memory",
+      "version": "1.0.0",
+      "description": "Local-first safety checker for Obsidian vault and knowledge-graph AI agents: preserve YAML frontmatter, verify wikilink targets on renames, separate verbatim source notes from AI summaries, and require backups before bulk vault refactors.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
+    },
+    {
+      "slug": "openai-api-spend-guard",
+      "path": "skills/openai-api-spend-guard/SKILL.md",
+      "kind": "tool",
+      "domain": "economics",
+      "version": "1.0.0",
+      "description": "Pre-flight cost and loop guard for OpenAI API agents: verify explicit `max_completion_tokens`, cap retry/tool-call turns, catch expensive model mismatches on high-volume loops, and enforce hard daily dollar budgets outside the prompt.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
+    },
+    {
+      "slug": "openclaw-skill-permission-checker",
+      "path": "skills/openclaw-skill-permission-checker/SKILL.md",
+      "kind": "tool",
+      "domain": "governance",
+      "version": "1.0.0",
+      "description": "Pre-install permission and supply-chain verifier for OpenClaw and ClawHub skills: inspect `SKILL.md` frontmatter, bundled `scripts/`, declared outbound hosts, credential-file references, and ClawHub moderation scan verdicts before loading any skill.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
     },
     {
       "slug": "outbound-comms-guard",
@@ -1354,6 +1543,15 @@
       "featured_opportunities": "OAV-001 (formalize fault-relative witness independence & authority boundaries)"
     },
     {
+      "slug": "postgres-query-safety-guard",
+      "path": "skills/postgres-query-safety-guard/SKILL.md",
+      "kind": "tool",
+      "domain": "governance",
+      "version": "1.0.0",
+      "description": "Pre-execution safety audit for PostgreSQL AI agents and database MCP servers: enforce read-only transactions for analytics, require `EXPLAIN` plans before heavy joins, block `DELETE`/`UPDATE` without bounded `WHERE`, and catch lock-heavy DDL.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
+    },
+    {
       "slug": "pr-verification-gate",
       "path": "skills/pr-verification-gate/SKILL.md",
       "kind": "tool",
@@ -1429,6 +1627,24 @@
       "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
     },
     {
+      "slug": "resend-email-batch-guard",
+      "path": "skills/resend-email-batch-guard/SKILL.md",
+      "kind": "tool",
+      "domain": "disclosure",
+      "version": "1.0.0",
+      "description": "Pre-dispatch safety checker for Resend, SendGrid, Postmark, and SES transactional email agents: enforce `Idempotency-Key` headers, verify sender domain SPF/DKIM alignment, block test sends to live customer lists, and cap batch sizes.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
+    },
+    {
+      "slug": "salesforce-record-change-guard",
+      "path": "skills/salesforce-record-change-guard/SKILL.md",
+      "kind": "tool",
+      "domain": "governance",
+      "version": "1.0.0",
+      "description": "Enterprise mutation guard for Salesforce agents: confirm sandbox vs production org URL, enforce read-only SOQL queries for reporting, cap Bulk API DML row counts, and preserve audit fields before touching Account, Opportunity, or Case records.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
+    },
+    {
       "slug": "secret-leak-scanner",
       "path": "skills/secret-leak-scanner/SKILL.md",
       "kind": "tool",
@@ -1466,6 +1682,15 @@
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons"
     },
     {
+      "slug": "shopify-order-refund-guard",
+      "path": "skills/shopify-order-refund-guard/SKILL.md",
+      "kind": "tool",
+      "domain": "economics",
+      "version": "1.0.0",
+      "description": "Financial safety guard for Shopify store and support agents: enforce per-refund and daily dollar ceilings outside the prompt, verify live order fulfillment state, block duplicate refunds via idempotency keys, and require human sign-off on catalog bulk edits.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
+    },
+    {
       "slug": "signed-update-verifier",
       "path": "skills/signed-update-verifier/SKILL.md",
       "kind": "tool",
@@ -1490,6 +1715,15 @@
       "domain": "governance",
       "version": "0.1.0",
       "description": "Pre-install safety audit for OpenClaw, Claude Code, Cursor, Codex, and MCP agent skills: inspect SKILL.md instructions, bundled scripts, declared permissions, outbound hosts, credential paths, and obfuscated shell commands before trusting any third-party skill.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
+    },
+    {
+      "slug": "slack-message-safety-guard",
+      "path": "skills/slack-message-safety-guard/SKILL.md",
+      "kind": "tool",
+      "domain": "disclosure",
+      "version": "1.0.0",
+      "description": "Pre-send disclosure and audience guard for Slack bots and workspace agents: verify exact target channel vs DM, block accidental `@channel`/`@here` storms, screen Slack Connect external rooms, and redact customer PII or API tokens before posting.",
       "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
     },
     {
@@ -1549,6 +1783,15 @@
       "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
     },
     {
+      "slug": "supabase-rls-policy-checker",
+      "path": "skills/supabase-rls-policy-checker/SKILL.md",
+      "kind": "tool",
+      "domain": "governance",
+      "version": "1.0.0",
+      "description": "Security audit for Supabase AI coding and backend agents: verify Row Level Security (RLS) is enabled on every public-schema table, block `service_role` keys in client bundles, and test cross-tenant read/write isolation before deploy.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
+    },
+    {
       "slug": "take-a-value",
       "path": "skills/take-a-value/SKILL.md",
       "kind": "tool",
@@ -1557,6 +1800,15 @@
       "description": "Take a Value from Open Alignment Values \u2014 the public, evidence-backed registry of precedent distilled from recorded agent failures \u2014 before repeating a risky operation, after a consequential tool failure, or when a failure family is named. A Value is an immutable, versioned, dige",
       "open_projects_url": "https://arcopengovernance.org/library/developer-commons?division=knowledge-commons",
       "featured_opportunities": "OAV-002 & VAL-JOIN-001..010 (link unjoined Values to published evidence)"
+    },
+    {
+      "slug": "telegram-bot-send-guard",
+      "path": "skills/telegram-bot-send-guard/SKILL.md",
+      "kind": "tool",
+      "domain": "disclosure",
+      "version": "1.0.0",
+      "description": "Pre-send safety guard for Telegram bot and personal-assistant agents: verify exact allowlisted `chat_id`, separate private DM alerts from group/channel broadcasts, protect `bot<token>` URLs from logs, and fence retries against duplicate messages.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
     },
     {
       "slug": "terraform-plan-guard",
@@ -1612,6 +1864,24 @@
       "domain": "research",
       "version": "1.0.0",
       "description": "Use when the user needs to check work before it counts \u2014 asks like 'check translation accuracy, verify translated text'. Checks: numbers, names, and negations preserved; obligation and modality strength unchanged; idiom and register appropriateness. Returns meaning, numbers, and tone checked segment by segment. Do not use to translate from scratch as the primary task.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
+    },
+    {
+      "slug": "twilio-sms-spend-guard",
+      "path": "skills/twilio-sms-spend-guard/SKILL.md",
+      "kind": "tool",
+      "domain": "economics",
+      "version": "1.0.0",
+      "description": "Spend and compliance safety guard for Twilio SMS, WhatsApp, and Voice AI agents: enforce hard per-run and daily message caps, restrict destination country prefixes against SMS pumping/toll fraud, honor STOP opt-outs, and fence retries.",
+      "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
+    },
+    {
+      "slug": "vercel-deploy-safety-checker",
+      "path": "skills/vercel-deploy-safety-checker/SKILL.md",
+      "kind": "tool",
+      "domain": "reliability",
+      "version": "1.0.0",
+      "description": "Pre-deployment safety gate for Vercel and frontend release agents: separate Preview from Production (`--prod`), verify required environment variables per target, catch exposed `NEXT_PUBLIC_` secrets, and confirm live HTTP readback after promote.",
       "open_projects_url": "https://arcopengovernance.org/library/checked-agent-skills"
     },
     {

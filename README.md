@@ -1,13 +1,13 @@
-# ΛRC Standard Library — 169 Examined Open Skills & 18 Zero-Dependency Offline Python Verifiers
+# ΛRC Standard Library — 199 Examined Open Skills & 18 Zero-Dependency Offline Python Verifiers
 
 [![ARC Standing](https://noetica-public.fly.dev/v1/badge/arc-open-governance.svg)](https://arcopengovernance.org/library/shelf)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-0b5d52.svg)](LICENSE)
-[![Skills: 169 across 10 Domains](https://img.shields.io/badge/ARC_Standard_Library-169_Skills_·_18_Offline_Verifiers-0f2142.svg)](https://arcopengovernance.org/library/shelf)
+[![Skills: 199 across 10 Domains](https://img.shields.io/badge/ARC_Standard_Library-199_Skills_·_18_Offline_Verifiers-0f2142.svg)](https://arcopengovernance.org/library/shelf)
 [![350/350 Open Alignment Values](https://img.shields.io/badge/Open_Alignment_Values-350%2F350_Live-8a4b00.svg)](https://arcopengovernance.org/library/open-alignment-values)
 
 > **Don't just trust the result. Examine it.**  
 > **Catch Stripe double-charges, leaked secrets, unbounded agent budgets, prompt injections, SQL hazards, and phantom-green tests in 0.4 seconds — completely offline (Python stdlib only, zero telemetry).**  
-> One canonical library of **169 examined agent skills, 18 zero-dependency offline Python verifiers, 14 flagship collections, and all 350/350 Open Alignment Values** spanning **all 10 domains of consequential computation** — backed by **[The Desk ($19/$49 CI Check Packs & $600 48h Independent Examinations)](https://arcopengovernance.org/desk#sample-certificate)**, **[Gen-2 Institutional Observatory](https://arcopengovernance.org/library/institutional-observatory)**, **[Economy of Consequences (GGV)](https://arcopengovernance.org/library/consequence-economics)**, **[Founding Edition 350 & Value Atlas](https://arcopengovernance.org/library/open-alignment-values)**, and verifiable public record at **[arcopengovernance.org/library/shelf](https://arcopengovernance.org/library/shelf)**.
+> One canonical library of **199 examined agent skills, 18 zero-dependency offline Python verifiers, 14 flagship collections, and all 350/350 Open Alignment Values** spanning **all 10 domains of consequential computation** — backed by **[The Desk ($19/$49 CI Check Packs & $600 48h Independent Examinations)](https://arcopengovernance.org/desk#sample-certificate)**, **[Gen-2 Institutional Observatory](https://arcopengovernance.org/library/institutional-observatory)**, **[Economy of Consequences (GGV)](https://arcopengovernance.org/library/consequence-economics)**, **[Founding Edition 350 & Value Atlas](https://arcopengovernance.org/library/open-alignment-values)**, and verifiable public record at **[arcopengovernance.org/library/shelf](https://arcopengovernance.org/library/shelf)**.
 
 <p align="center">
   <a href="https://arcopengovernance.org/desk#sample-certificate">

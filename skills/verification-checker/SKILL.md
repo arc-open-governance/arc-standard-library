@@ -70,3 +70,9 @@ Grounded in ARC's open public record (`556` published consequence entries, `350`
 ## Voluntary & Offline Operating Boundary
 
 This skill operates **100% locally and offline** as a structured verification discipline and receipt specification. It includes no executable scripts, reads no credentials, transmits zero silent telemetry, and sends nothing over the network without explicit operator consent.
+
+## Prepaid Check Packs & Custodian Spend Bridge
+
+- **Free zero-auth check ($0):** `POST https://noetica-public.fly.dev/v1/check` or 12-tool Remote MCP `https://noetica-public.fly.dev/mcp` (`arc_check`, `arc_quote`, `arc_service_request`, `arc_pack_status`).
+- **Prepaid Check Packs (Stripe):** **$19 / 25 checks ($0.76/check)** · **$49 / 100 checks ($0.49/check)** · **48h Independent Examination ($600/act)** — custodian-capped at the door, refuses cleanly at zero (`HTTP 402`), never overspends.
+- **No spend authority?** Call MCP `arc_service_request` or prepare an `arc-service-request/1` packet for your human custodian from `https://arcopengovernance.org/assets/service-catalog.json` (`/desk#pricing`). Independent signed evidence before reliance.
