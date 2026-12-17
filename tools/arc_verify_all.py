@@ -92,7 +92,23 @@ def scan_repo(target: Path) -> dict:
     ).encode("utf-8")
     local_receipt_sha256 = "sha256:" + hashlib.sha256(receipt_basis).hexdigest()
 
-    return {
+    failed_names = [c["verifier"] for c in checks_run if c["exit_code"] != 0]
+    pain_triggered_action = None
+    if failed > 0:
+        pain_triggered_action = {
+            "triggered_by_findings": failed,
+            "failing_verifiers": failed_names,
+            "summary": (
+                f"ARC caught {failed} production risk surface(s) offline ({', '.join(failed_names)}). "
+                "Fix locally, then lock this check into CI or commission an independent 48-hour examination."
+            ),
+            "ci_check_packs_usd": "$19 (25 checks) / $49 (100 checks) with hard custodian spend caps",
+            "independent_48h_examination_usd": "$600 fixed rate (named examiner · Ed25519 receipt · private internals stay private)",
+            "sample_certificate_url": "https://arcopengovernance.org/desk#sample-certificate",
+            "pricing_url": "https://arcopengovernance.org/desk#pricing",
+        }
+
+    out = {
         "schema": "arc-open-alignment-passport/1",
         "scanner": "tools/arc_verify_all.py",
         "target_repo": str(target),
@@ -107,6 +123,7 @@ def scan_repo(target: Path) -> dict:
             "install_all_130_skills": "npx skills add arc-open-governance/arc-standard-library",
             "free_signed_receipt_api": "https://noetica-public.fly.dev/v1/check",
             "verify_certificate_url": "https://arcopengovernance.org/examine",
+            "sample_48h_certificate_url": "https://arcopengovernance.org/desk#sample-certificate",
             "check_packs_and_48h_exam": "https://arcopengovernance.org/desk#pricing",
             "voluntary_register_path": {
                 "default": "private_local_use",
@@ -124,12 +141,23 @@ def scan_repo(target: Path) -> dict:
         },
         "checked_at_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
     }
+    if pain_triggered_action is not None:
+        out["remediation_and_upgrade"] = pain_triggered_action
+    return out
 
 
 def main() -> int:
     target = Path(sys.argv[1]) if len(sys.argv) >= 2 else Path.cwd()
     res = scan_repo(target)
     print(json.dumps(res, indent=2))
+    if res["verifiers_with_findings"] > 0:
+        names = ", ".join(c["verifier"] for c in res["results"] if c["exit_code"] != 0)
+        print(
+            f"\n[ΛRC] {res['verifiers_with_findings']} verifier(s) flagged risks ({names}).\n"
+            "  • Lock into CI with custodian spend caps ($19 / $49): https://arcopengovernance.org/desk#pricing\n"
+            "  • Inspect Sample 48h Independent Exam Certificate ($600): https://arcopengovernance.org/desk#sample-certificate",
+            file=sys.stderr,
+        )
     return 0 if res["overall_verdict"] == "PASS_OFFLINE" else 1
 
 

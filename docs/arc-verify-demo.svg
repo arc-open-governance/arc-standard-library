@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" width="920" height="430" role="img" aria-label="ARC Open Alignment Offline Verifier catching 3 production agent bugs in 0.38 seconds">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1322"/>
+      <stop offset="100%" stop-color="#111d35"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, "Cascadia Code", "Geist Mono", Menlo, Consolas, monospace; }
+      .title { font: 700 13px/1 ui-monospace, Menlo, monospace; fill: #b4c4e0; }
+      .cmd { font: 700 14px/1 ui-monospace, Menlo, monospace; fill: #f8fafc; }
+      .dim { font: 500 13px/1 ui-monospace, Menlo, monospace; fill: #93a6c8; }
+      .fail { font: 700 13px/1 ui-monospace, Menlo, monospace; fill: #fda4af; }
+      .pass { font: 700 13px/1 ui-monospace, Menlo, monospace; fill: #6ee7d0; }
+      .gold { font: 700 13px/1 ui-monospace, Menlo, monospace; fill: #ffd98a; }
+      .ink { font: 500 13px/1 ui-monospace, Menlo, monospace; fill: #e2e8f0; }
+      .badge { font: 700 11.5px/1 ui-monospace, Menlo, monospace; fill: #081320; }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="916" height="426" rx="14" fill="url(#bg)" stroke="#2b3d63" stroke-width="2"/>
+  <rect x="2" y="2" width="916" height="38" rx="14" fill="#0d172a"/>
+  <rect x="2" y="24" width="916" height="16" fill="#0d172a"/>
+  <line x1="2" y1="40" x2="918" y2="40" stroke="#233457" stroke-width="1"/>
+  <circle cx="24" cy="21" r="6" fill="#ef4444"/>
+  <circle cx="44" cy="21" r="6" fill="#f59e0b"/>
+  <circle cx="64" cy="21" r="6" fill="#10b981"/>
+  <text x="86" y="25" class="title">ΛRC Open Alignment Verifier · 18 Zero-Dependency Offline Python Verifiers (0 Network Calls)</text>
+  <rect x="752" y="10" width="150" height="22" rx="11" fill="#6ee7d0"/>
+  <text x="766" y="25" class="badge">OFFLINE · 0.38s</text>
+
+  <text x="26" y="72" class="pass">$</text>
+  <text x="42" y="72" class="cmd">python tools/arc_verify_all.py ./my-production-agent</text>
+  <text x="26" y="96" class="dim">[ΛRC] Auto-detected 6 applicable Open Alignment surfaces (Stripe, Secrets, Budget, SQL, MCP, Tests)</text>
+
+  <text x="26" y="128" class="fail">✗ stripe-payment-guard</text>
+  <text x="270" y="128" class="fail">FAIL</text>
+  <text x="320" y="128" class="ink">Missing idempotency_key on stripe.Charge.create (payments.py:42)</text>
+
+  <text x="26" y="154" class="fail">✗ security-boundary-scan</text>
+  <text x="270" y="154" class="fail">FAIL</text>
+  <text x="320" y="154" class="ink">Hardcoded live secret pattern detected (config.py:11)</text>
+
+  <text x="26" y="180" class="fail">✗ llm-cost-budget-guard</text>
+  <text x="270" y="180" class="fail">FAIL</text>
+  <text x="320" y="180" class="ink">Unbounded agent retry loop without max_tokens / spend cap (agent.py:88)</text>
+
+  <text x="26" y="206" class="pass">✓ sql-query-safety-check</text>
+  <text x="270" y="206" class="pass">PASS</text>
+  <text x="320" y="206" class="dim">All SQL queries parameterized; 0 interpolation hazards</text>
+
+  <text x="26" y="232" class="pass">✓ mcp-tool-permissions</text>
+  <text x="270" y="232" class="pass">PASS</text>
+  <text x="320" y="232" class="dim">Explicit tool allow-list &amp; approval boundary declared</text>
+
+  <text x="26" y="258" class="pass">✓ testing-phantom-green-audit</text>
+  <text x="270" y="258" class="pass">PASS</text>
+  <text x="320" y="258" class="dim">0 empty/skipped assertions masking failures</text>
+
+  <rect x="24" y="280" width="872" height="126" rx="10" fill="#09101f" stroke="#293d66" stroke-width="1"/>
+  <text x="40" y="305" class="gold">VERDICT: FINDINGS_REQUIRE_REVIEW  (3/6 passed · 3 production bugs caught offline)</text>
+  <text x="40" y="328" class="dim">LOCAL RECEIPT: sha256:9d4f2c8b1e7a03f1a6b4e9c21d8074e5...  (private local use · 0 silent telemetry)</text>
+  <text x="40" y="354" class="pass">→ Free Signed Ed25519 Receipt:</text>
+  <text x="285" y="354" class="ink">POST https://noetica-public.fly.dev/v1/check</text>
+  <text x="40" y="376" class="gold">→ Lock into CI ($19 / $49 Check Packs):</text>
+  <text x="348" y="376" class="ink">https://arcopengovernance.org/desk#pricing</text>
+  <text x="40" y="396" class="gold">→ 48h Independent Exam Certificate ($600):</text>
+  <text x="372" y="396" class="ink">https://arcopengovernance.org/desk#sample-certificate</text>
+</svg>
