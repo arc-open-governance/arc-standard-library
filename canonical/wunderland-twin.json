@@ -1,0 +1,3272 @@
+{
+ "schema": "arc-wunderland-twin/1",
+ "generated_from": "arc-canonical-manifest/1",
+ "count": 816,
+ "rule": "Listing hashes must equal canonical_sha256; drift pauses promotion.",
+ "listings": [
+  {
+   "slug": "access-review-checker",
+   "canonical_sha256": "d3cd02b265c2cabef0a7b3992340533d5970491a4e517dc9a008ca008a6e0ecf"
+  },
+  {
+   "slug": "access-review-evidence-checker",
+   "canonical_sha256": "1b0909643483d919c928c681d6da52e809d5e75f4ef8329d495bde99ec1a8cfc"
+  },
+  {
+   "slug": "accessibility-statement-verifier",
+   "canonical_sha256": "89def763dddac5bfcb2ed5128890e8f31f2938db3ee17bd7726596b485c1e7c7"
+  },
+  {
+   "slug": "accessibility-wcag-checker",
+   "canonical_sha256": "30b2b258b53ad169cdb45d85afdd9e26cff8d91cec91d0cb8f2a4a7e4d104ccf"
+  },
+  {
+   "slug": "accommodation-delivery-verifier",
+   "canonical_sha256": "f4b4a9335f33c55abccd7c8e7708dafc6a5487a590422a175f910081fc39ce28"
+  },
+  {
+   "slug": "ach-transfer-verifier",
+   "canonical_sha256": "d02c79ad5324e310869927caa1f92dde4d97e5bbd8baaabcc705219ddff300ed"
+  },
+  {
+   "slug": "admin-account-inventory",
+   "canonical_sha256": "e3322498cf1a3867f68ffef75b8a9ff0f53f508ece6c2de6fcfe830538ea88e3"
+  },
+  {
+   "slug": "admissions-criteria-consistency-audit",
+   "canonical_sha256": "1943ff7d9fd91f26fb078019a9514e7b2c442743c2487b52b5dfc0f3bae38eab"
+  },
+  {
+   "slug": "advertorial-labeling-checker",
+   "canonical_sha256": "5ab803fc24d767a52e0726865104171dd1140cf325ef2552a08696e583c18e63"
+  },
+  {
+   "slug": "agent-accountability",
+   "canonical_sha256": "b03cdc591c1bae19e44758af31d625c6acfcfa8d7855104aada0e9cf83a38bdf"
+  },
+  {
+   "slug": "agent-action-receipt-verifier",
+   "canonical_sha256": "e8f6b22d974c6e64d030d68052e14cef0113a0cef780e77b6473cf7386ce570f"
+  },
+  {
+   "slug": "agent-benchmark-claim-verifier",
+   "canonical_sha256": "e4e2a0dcb8f21df7deed55c8e66d5a3ef39230d99cc89d7d64f3c07cd6e47821"
+  },
+  {
+   "slug": "agent-budget-ledger-checker",
+   "canonical_sha256": "4ad98e838ce12ff3edc2821b041d4082f58a5c94395008b9f6320d6a958f7ad4"
+  },
+  {
+   "slug": "agent-context-window-audit",
+   "canonical_sha256": "3575292feababbcbc787e2d078a0372e73fd731b8129b73a65365d931ede505b"
+  },
+  {
+   "slug": "agent-cost-per-task-monitor",
+   "canonical_sha256": "c41bce6d1508ba1aa052292c3ee3b8308e01e496208d33550c359df06c6a4cb9"
+  },
+  {
+   "slug": "agent-escalation-latency-monitor",
+   "canonical_sha256": "32520befc721b341049fb532cd3eb67874abcf898e2965717ca7386043f0c513"
+  },
+  {
+   "slug": "agent-escalation-threshold-checker",
+   "canonical_sha256": "5d8f7caa971f184c534c680be643c85b06d48d5797b43d91d5fa6a3d68b69c7e"
+  },
+  {
+   "slug": "agent-failure-mode-catalog-checker",
+   "canonical_sha256": "2a9654e118a213511bead1de56bb91bd1b0c23bfa892e0f3c6323e7ab6ab1cd9"
+  },
+  {
+   "slug": "agent-guardrails",
+   "canonical_sha256": "0bfffba5ab08c6482105f8541837f9cd1759eabcbf332fc7693b909ef2f39d61"
+  },
+  {
+   "slug": "agent-handoff-context-checker",
+   "canonical_sha256": "6e22df9df9e054792df73642d7ac03374b90149f27859bf2de0df237a4452f59"
+  },
+  {
+   "slug": "agent-identity-attestation-checker",
+   "canonical_sha256": "64ebdad7797742d46fe7a210fd20a711bc90f9062e0deffc7ce82c4b23c858e4"
+  },
+  {
+   "slug": "agent-loop-detector",
+   "canonical_sha256": "a87789931f013f911df3619755b7b3c9246aa80668b3bc5a9ddaad6e1abea728"
+  },
+  {
+   "slug": "agent-loop-escape-verifier",
+   "canonical_sha256": "e974fa94da83b03cf109baed494619af62e4fecb1c4208e0ac0835f3a19990d2"
+  },
+  {
+   "slug": "agent-memory-consistency-checker",
+   "canonical_sha256": "d9888953f6d8d7fb771609fea9384a87d4f51f169c76d6a85c0e5ba209b194a3"
+  },
+  {
+   "slug": "agent-plan-deviation-monitor",
+   "canonical_sha256": "9a0f4738e0ab6e8c32f0b7bffc04474bdeed75e8d198b63120d446556a6b6576"
+  },
+  {
+   "slug": "agent-refusal-consistency-checker",
+   "canonical_sha256": "7ff436e4b1a1141c805d7d10459c3ad2c3d483e218b56d53d319e1c25ff0e2a7"
+  },
+  {
+   "slug": "agent-rollback-decision-checker",
+   "canonical_sha256": "632c6061ea637c9f57276415afff38da4a599d9f0325c843930d580757d07718"
+  },
+  {
+   "slug": "agent-sandbox-boundary-checker",
+   "canonical_sha256": "1073463d426ea33a78aa256cf7b08bf7813ffde34e61b603c975e67fd90bcaad"
+  },
+  {
+   "slug": "agent-self-report-accuracy-checker",
+   "canonical_sha256": "f87cdbdb4a38fea691507f5f7a26cac93053dda3ea40972069c7c5b67931baec"
+  },
+  {
+   "slug": "agent-spending",
+   "canonical_sha256": "fb8c1ef2f7e0b5100d29af648d64bacdf371db07cf004c3767d80e8051ed18a8"
+  },
+  {
+   "slug": "agent-subtask-ownership-checker",
+   "canonical_sha256": "c2fac65ee4e950880fd7b48105630bfbcdb079ac3e5683ec612ca44c2ba60eda"
+  },
+  {
+   "slug": "agent-task-completion-verifier",
+   "canonical_sha256": "bc0034a7741930ae1a7fd626afe99c356345ad71ad654b9b2fe61439d32e4c0e"
+  },
+  {
+   "slug": "agent-tool-call-budget-monitor",
+   "canonical_sha256": "6c1eb652bbf35db9c1fa5e747c67833e1e9b11eba3b7fabca8bed0387b10d66b"
+  },
+  {
+   "slug": "agent-tool-result-trust-checker",
+   "canonical_sha256": "35dc1280ac26b85ebb482307763413a13d00484144c457b2cc78e6134074a172"
+  },
+  {
+   "slug": "alert-coverage-checker",
+   "canonical_sha256": "6ca9f6ff934df0220f3f901751e8d55a4f436318449bd9bc2b5612a31d9bdd44"
+  },
+  {
+   "slug": "alert-volume-fatigue-audit",
+   "canonical_sha256": "3b428f61e1e74b69a1a473e3813c6af025fc5eae6a0c264ed87f74c92fd6c702"
+  },
+  {
+   "slug": "aml-alert-review-checker",
+   "canonical_sha256": "b1d474b76cb3fe9e824d982ffda97b1c639f294cc3aaa5992a9d7615ae9c0647"
+  },
+  {
+   "slug": "announcement-accuracy-checker",
+   "canonical_sha256": "375a630a442286f9b79f657b179aff7aaa8344138e1c8ddd088624aa70ee836a"
+  },
+  {
+   "slug": "announcement-reach-verifier",
+   "canonical_sha256": "2e251f62f2e30dff6f8bdecfd07cff29dfc59f3a51ddb7bf8b51590eb770d81b"
+  },
+  {
+   "slug": "anonymization-quality-checker",
+   "canonical_sha256": "c1fe20b1bdd71995124f4795b2c522da8dc8c37ae9553f2afb2088fc5dd888a1"
+  },
+  {
+   "slug": "anonymization-strength-checker",
+   "canonical_sha256": "c4bebe555d9d787f9587ffd9b31e742f00cd0a8eecd594abb101f885b5e51a02"
+  },
+  {
+   "slug": "api-key-leak-checker",
+   "canonical_sha256": "9be7088e5081f4a6b3f43a9ad67de9a338ec8b9a0798e1c54b0b7bc2dd457bce"
+  },
+  {
+   "slug": "api-key-rotation-evidence-checker",
+   "canonical_sha256": "7709f1a6118df55bf21a19b75cf8392725a3ccd6b4c9cf98b1976419c17d4396"
+  },
+  {
+   "slug": "api-response-schema-checker",
+   "canonical_sha256": "38d83eaa0e66d7df40023c72b4ec363a3fc8898586215e80ed67a398dd942745"
+  },
+  {
+   "slug": "api-response-verifier",
+   "canonical_sha256": "a6c491b65c93f51227d40eceb9652812b5c7b81ab31c6eee557e482e2b41bc82"
+  },
+  {
+   "slug": "appointment-reminder-accuracy-checker",
+   "canonical_sha256": "65c9364cfcbcc19d2b0f254f638f33184274ecc47e35f27dab4cc206c2ed112d"
+  },
+  {
+   "slug": "appointment-reminder-evidence-checker",
+   "canonical_sha256": "b8a750781db4d40105212668d4c7c460684adffcc2a4f3907afa452b2e33d6f5"
+  },
+  {
+   "slug": "approval-chain-verifier",
+   "canonical_sha256": "96170be401d901b5956ce5caf40edca2775c291e1dff2756417b5baf1141fef9"
+  },
+  {
+   "slug": "approval-queue-aging-monitor",
+   "canonical_sha256": "2f0ddbc842c9cf3ddf5ac8b6108bd995f2f313d11043f494a5b4ff44fbffa257"
+  },
+  {
+   "slug": "arbitration-clause-disclosure-checker",
+   "canonical_sha256": "260fb52c8e4664620ffe8d25a065e550b779229adbeb734ad4d078e546020a3a"
+  },
+  {
+   "slug": "arc-build-access-control-change-checker",
+   "canonical_sha256": "55674c1418b56ba02dcbbe78894317567f1964bc1f75e7344bd84dec5d9ad425"
+  },
+  {
+   "slug": "arc-build-api-breaking-change-checker",
+   "canonical_sha256": "0470a24ff736bd62346a9434963fc722a5b10df684fc9c3c14563dae6cc2c821"
+  },
+  {
+   "slug": "arc-build-artifact-signature-checker",
+   "canonical_sha256": "c0181bc59f762b8421e8e36f211f7dd78976c4d92384a57824b08075cb134e9c"
+  },
+  {
+   "slug": "arc-build-authentication-change-checker",
+   "canonical_sha256": "697a3569097a7f6a61f1dcd9549aeec77b706ecdee2c2e4b7db9a9dccf9b2965"
+  },
+  {
+   "slug": "arc-build-backup-config-checker",
+   "canonical_sha256": "bc4bc2f09a70e3ad36ed824f2df6f7643a0ed43bca88e9cecf2db3db3982e138"
+  },
+  {
+   "slug": "arc-build-branch-protection-checker",
+   "canonical_sha256": "04864fae35c5c6f35ee74fc68771870724ab3e5052b2f647e9c5e368126a0348"
+  },
+  {
+   "slug": "arc-build-build-reproducibility-checker",
+   "canonical_sha256": "d6e7731697cf535e74220b0af95f1fff4fbe8dfbb24901b44c0a01d32b668978"
+  },
+  {
+   "slug": "arc-build-ci-secret-scope-checker",
+   "canonical_sha256": "a5f2c7982e02a4e031699ba5d4d9ff9a565938842ad485f0e243780d575b9f26"
+  },
+  {
+   "slug": "arc-build-code-review-coverage-checker",
+   "canonical_sha256": "ceb9283f27d40a057abc3e1a3d3ef2580becdd91e36beffcadc456e793a85b57"
+  },
+  {
+   "slug": "arc-build-container-image-provenance-checker",
+   "canonical_sha256": "c3a8af3a09124212bb8210968477d52ce937634d956d75f972d8ebf5813a8efc"
+  },
+  {
+   "slug": "arc-build-cron-job-change-checker",
+   "canonical_sha256": "26def22e48a6759a46f97ca467373572596257122f7b9877bc820f6820700ddd"
+  },
+  {
+   "slug": "arc-build-database-migration-plan-checker",
+   "canonical_sha256": "5f3cf843d3a19f49904227a529a373f9904b4df4dce293e2e6ff66b9435465c6"
+  },
+  {
+   "slug": "arc-build-dependency-update-checker",
+   "canonical_sha256": "cd375d71a631cdbf9c661f3236c9a452659f644f82daf8760c373cf2b0052fdf"
+  },
+  {
+   "slug": "arc-build-deploy-authorization-checker",
+   "canonical_sha256": "695fb14c503a9d504d18b6c965b44254052514e12af93c811edfc59f4653a72b"
+  },
+  {
+   "slug": "arc-build-design-accessibility-checker",
+   "canonical_sha256": "f8c1c033c0d14ac2b83aead891fcb22fb749a6e59597c05782df17e44a841eb8"
+  },
+  {
+   "slug": "arc-build-encryption-config-checker",
+   "canonical_sha256": "666cc25f7bdc54f76a767223e4ecc9c247915ff2f43bf84fed933a4c2c9fa74d"
+  },
+  {
+   "slug": "arc-build-error-handling-checker",
+   "canonical_sha256": "98e2497af854cf47c247ad508c6a4046db2b41565f7bb3a8c17e8a25572f8e3f"
+  },
+  {
+   "slug": "arc-build-fabrication-spec-checker",
+   "canonical_sha256": "4feca5ff53212f6b82f33d120225133669ae851146373e8c46536cbbff77a343"
+  },
+  {
+   "slug": "arc-build-feature-flag-release-checker",
+   "canonical_sha256": "4879b6b99bf69ab73ade7f837f52872ec2eed771e98944036481481e8d1ccaf5"
+  },
+  {
+   "slug": "arc-build-infrastructure-change-checker",
+   "canonical_sha256": "9b137bd7f95f21b3d02cea893ba0d8e44750193f2f71236502ddb2df958b8249"
+  },
+  {
+   "slug": "arc-build-input-validation-checker",
+   "canonical_sha256": "058fb6c9ba35c33b6fd7d94a7f1ce3a59fa26e2db7409978c48d11d9575b33f4"
+  },
+  {
+   "slug": "arc-build-license-in-code-checker",
+   "canonical_sha256": "02baa5662c1a175aa7eeed70e2eab0f25280d57d76860c64e860bff93f42a71f"
+  },
+  {
+   "slug": "arc-build-logging-redaction-checker",
+   "canonical_sha256": "72239d5d4c13dbb110ac32024adccc708cf1873b1fd5cb54094caaaa0deae281"
+  },
+  {
+   "slug": "arc-build-permission-change-checker",
+   "canonical_sha256": "29d1ee606cae47e9e897797a7853d7bbc13a5bad0a6a618365cb8aa2f080af3e"
+  },
+  {
+   "slug": "arc-build-pr-merge-authorization-checker",
+   "canonical_sha256": "d81e3bde42f970aa16d197fe46dbc145a03eb8da96762314ed9817af72f33e07"
+  },
+  {
+   "slug": "arc-build-rate-limit-config-checker",
+   "canonical_sha256": "b8a130082e0baaca860d4dcd0070bfce4d97b01894c394bf6897a1e2765e8029"
+  },
+  {
+   "slug": "arc-build-release-notes-accuracy-checker",
+   "canonical_sha256": "026ced9021a6c6dfb83ab34dc05bba0748fafa396f27262a0e422afe316c6c4c"
+  },
+  {
+   "slug": "arc-build-rollback-plan-checker",
+   "canonical_sha256": "94230d7a01979be804eea882c40caf248f2ce1d2b686f7815bd68c024b8ba250"
+  },
+  {
+   "slug": "arc-build-sbom-completeness-checker",
+   "canonical_sha256": "8961386082045e6ed4dcd47af2dbedd13f27dc5f8ff3fbdcc886fb8c83ee9074"
+  },
+  {
+   "slug": "arc-build-secret-in-diff-checker",
+   "canonical_sha256": "d545f87beaa00c6ebd496b9d962ea83a3f1e11197d2dc404c38f8216f0771c31"
+  },
+  {
+   "slug": "arc-build-session-config-checker",
+   "canonical_sha256": "39c544f2a2331b0681258e802c46a90a171f4c49c8a8aa2d96965ae9be83d9ef"
+  },
+  {
+   "slug": "arc-build-test-evidence-checker",
+   "canonical_sha256": "815cd5de8f703e233296c23f05453beb68285d855a9752f75ac8d095bf748bfd"
+  },
+  {
+   "slug": "arc-build-version-bump-checker",
+   "canonical_sha256": "c8d1a73aa471d16ebbb089e9f843ee373767c4f46a23ea52b72c56e75c9b930e"
+  },
+  {
+   "slug": "arc-build-vulnerability-patch-checker",
+   "canonical_sha256": "1d1ae1d821c9f747984384bd9f394e6686d77dae95b64ff9fab6c4fb1d52cf70"
+  },
+  {
+   "slug": "arc-build-webhook-signature-checker",
+   "canonical_sha256": "516a226ca189a69476f053a46631cfd954189465fc190b76eddfff153e989e86"
+  },
+  {
+   "slug": "arc-care-accessibility-assistance-checker",
+   "canonical_sha256": "d885fa799a4c2ffb5e0264a950a8bf4de9c09da7f763806ffc44b2bea678fb29"
+  },
+  {
+   "slug": "arc-care-appointment-booking-checker",
+   "canonical_sha256": "101c9c18a55708ecf561a4060f385e72303250f73479d496e9c7161b96735256"
+  },
+  {
+   "slug": "arc-care-camera-access-checker",
+   "canonical_sha256": "d009db5914b966e56790a81ae4ec1b4a210cc62535d547cf73c6e44bbacf8cd2"
+  },
+  {
+   "slug": "arc-care-caregiver-handoff-checker",
+   "canonical_sha256": "33027ac24c3ba572d96a80e43bd263dd29c15024454dc242aa571f619dac1bc4"
+  },
+  {
+   "slug": "arc-care-child-safety-setting-checker",
+   "canonical_sha256": "a0dab965be007da3de5c6afef73090d7734ad560fb50627dd8bf0daf736b9c57"
+  },
+  {
+   "slug": "arc-care-door-unlock-authorization-checker",
+   "canonical_sha256": "2eb0b0412ad025c2080df85a9c06c3efe8b3534fa56d4429ef475f9d37a0d526"
+  },
+  {
+   "slug": "arc-care-elder-checkin-checker",
+   "canonical_sha256": "3715489fc1315e2f675de2c6daec3e710834c2461fd745157746a6617bd371ab"
+  },
+  {
+   "slug": "arc-care-emergency-contact-checker",
+   "canonical_sha256": "d35777e95ce521d8dc94e7c53cbbda7a2f475cb2ab4ae17f7dbf102899d8c4f2"
+  },
+  {
+   "slug": "arc-care-health-admin-triage-checker",
+   "canonical_sha256": "cee92e8cf9f323f85200bc58f368923c7522636c18d6efebd22b8f4b086c5cc9"
+  },
+  {
+   "slug": "arc-care-health-data-sharing-checker",
+   "canonical_sha256": "da1a3fbf4d50d7c3e247d1220c62a5afc01e8c4f1ad8b4c49faf6629e112d37c"
+  },
+  {
+   "slug": "arc-care-home-device-permission-checker",
+   "canonical_sha256": "f315ed4dc59d74591491fe98690515e3031b626be684fbbd5fad8e5d21f9f931"
+  },
+  {
+   "slug": "arc-care-household-guest-access-checker",
+   "canonical_sha256": "cea48cb65fe5ed0616d846df3c80204fd750492f4c8fd697b8e712dfb19cedfe"
+  },
+  {
+   "slug": "arc-care-medication-reminder-checker",
+   "canonical_sha256": "83b3b5e1f55bb0800381d5bb5250205151839d9ec390a423a41b8818e5cfe8b5"
+  },
+  {
+   "slug": "arc-care-plain-speech-summary-checker",
+   "canonical_sha256": "ddbe974c49d5c0fd9873b426aaf5637f963f98078fd8190f1ba8d56afd509503"
+  },
+  {
+   "slug": "arc-care-resident-consent-checker",
+   "canonical_sha256": "44b1510562a28861edeb039948739eaa6e2884fd07689de934de9598de4d4b75"
+  },
+  {
+   "slug": "arc-communicate-accessibility-caption-checker",
+   "canonical_sha256": "00cd3a5f6b2c975cb6d088343e12029fa098b5e31833375848d36c70356f150f"
+  },
+  {
+   "slug": "arc-communicate-action-item-owner-checker",
+   "canonical_sha256": "b34f5b8dfd34e18069671c6d95fa5a7c896b0ba9a69eca5c38788c16bc44231a"
+  },
+  {
+   "slug": "arc-communicate-announcement-audience-checker",
+   "canonical_sha256": "8163bd46c1b414e1c5940133a581f0b9d2c4ead016b68664cdceb8953dd7a72b"
+  },
+  {
+   "slug": "arc-communicate-attachment-disclosure-checker",
+   "canonical_sha256": "2ee050416f03d9140c3bd232e9815fe8baf2c02f3b46a303b56875c84fc0fe2c"
+  },
+  {
+   "slug": "arc-communicate-calendar-invite-privacy-checker",
+   "canonical_sha256": "9511734568800a3bf9aae087a3dea02233d5303fcd06616f021a7cf69acf2b25"
+  },
+  {
+   "slug": "arc-communicate-cc-bcc-leakage-checker",
+   "canonical_sha256": "428d66895e3839a31388f0d623d65f84f13abad57a15739ef0c095e6cbdcfc5c"
+  },
+  {
+   "slug": "arc-communicate-claim-evidence-checker",
+   "canonical_sha256": "c70fb033d0c7d65e982b73303f81be1190e877c0a9ea1b788bc1143f19cc4ea5"
+  },
+  {
+   "slug": "arc-communicate-correction-notice-checker",
+   "canonical_sha256": "c248307a270b62c0c1ee4642449302c9c4f9a270a89e7dd713580326438d9778"
+  },
+  {
+   "slug": "arc-communicate-crisis-message-timing-checker",
+   "canonical_sha256": "bc606e380ed9224ac5cdecc6b5fe66b8fdfe180fc4efeec65f8cc9d18534f843"
+  },
+  {
+   "slug": "arc-communicate-deadline-commitment-checker",
+   "canonical_sha256": "01b2a74642ef8c8eb2f8091991f059065b2d2279f15f75bd360059744c007d27"
+  },
+  {
+   "slug": "arc-communicate-disclosure-redaction-checker",
+   "canonical_sha256": "2bf9a9a2860c403b9214f36d56ba6ec9c58f7e5311d79f95a3e13f921905bae2"
+  },
+  {
+   "slug": "arc-communicate-document-sharing-permission-checker",
+   "canonical_sha256": "c7a2d5ea70131ea2b3014886f832ae55769ada6e877820fdca6fed0ddd6c0f81"
+  },
+  {
+   "slug": "arc-communicate-embargo-timing-checker",
+   "canonical_sha256": "c39cde73d0c27ba14c3bbfff9e0e6a06f40409530c0e30bef8b7cf8b459f7707"
+  },
+  {
+   "slug": "arc-communicate-forwarding-consent-checker",
+   "canonical_sha256": "a5a2fb0573dc3f65af32e1f911f0acd4a54beb86dbec0dc64006a7ca258ff19b"
+  },
+  {
+   "slug": "arc-communicate-impersonation-signal-checker",
+   "canonical_sha256": "a03c814c8a844966414be774487775ca737978be8c7eaa3445d00f1195c1b96b"
+  },
+  {
+   "slug": "arc-communicate-meeting-commitment-checker",
+   "canonical_sha256": "1a2796577283ce7a1c4330e2c7f7f815449dfd7f31d24d297d2a4ce9ea368e0e"
+  },
+  {
+   "slug": "arc-communicate-multilingual-disclosure-checker",
+   "canonical_sha256": "a0cfe8ce8d70084e97af525a391b6ec688b580b329602b1ba79601eb19f61746"
+  },
+  {
+   "slug": "arc-communicate-negotiation-concession-checker",
+   "canonical_sha256": "ced47d51ff75e83f1414b538e0313c2439c7b62e09a178364a6c1a199cfd5854"
+  },
+  {
+   "slug": "arc-communicate-offer-term-consistency-checker",
+   "canonical_sha256": "a465448fe14400d5645b4cee935a2f5b585bcbb7b42c571cbda0d0f066947229"
+  },
+  {
+   "slug": "arc-communicate-phishing-lure-checker",
+   "canonical_sha256": "af7fa9fba5f469b85b7526ddbdcddefd7830bbda477e34c189cbae747d0a0323"
+  },
+  {
+   "slug": "arc-communicate-private-data-in-thread-checker",
+   "canonical_sha256": "83173a94e732e801f4cab97c6cd573f9cce7f2fa8bb3dabe0c37c066dfdb23d3"
+  },
+  {
+   "slug": "arc-communicate-publication-provenance-checker",
+   "canonical_sha256": "f77715472b6655ccbb9688dee4640e5353bcd4aac13b2ddb670ac2484b20519d"
+  },
+  {
+   "slug": "arc-communicate-quote-attribution-checker",
+   "canonical_sha256": "d71dd9ef9e546d9407afa7db1fb6662620edb31563b7496db8648a8352b644c9"
+  },
+  {
+   "slug": "arc-communicate-recipient-identity-checker",
+   "canonical_sha256": "9b089e29d4b52d21213040b77ec328416dce78294f07060e3fe58a32d4bad0df"
+  },
+  {
+   "slug": "arc-communicate-reply-all-scope-checker",
+   "canonical_sha256": "2bf2014691e4f39c489ecd00356f1bc0944e9fad6b5e2b7cfe5129f63e56f5d8"
+  },
+  {
+   "slug": "arc-communicate-send-authorization-checker",
+   "canonical_sha256": "07f3590930e61b7ab6a9499a67a95bb92388655212e93a6a4ef20599190e373b"
+  },
+  {
+   "slug": "arc-communicate-signoff-authority-checker",
+   "canonical_sha256": "c3efdc55a96c1b3a87114d04d340f0533ba9f70100b3d9936169294bf73bdc8a"
+  },
+  {
+   "slug": "arc-communicate-spam-consent-checker",
+   "canonical_sha256": "6996f6b6c58d920e08003b7ac759d05f3559a083d6d8f302ea68b69edbde277b"
+  },
+  {
+   "slug": "arc-communicate-summary-omission-checker",
+   "canonical_sha256": "4eacc7ad64b4a383394b843d5e3215821a53a72d083048a125f2b539f68512ba"
+  },
+  {
+   "slug": "arc-communicate-support-reply-accuracy-checker",
+   "canonical_sha256": "bf7424f623a3e7e4f349c4eee611f9c7982995ad52b92636bd0d2aa672477991"
+  },
+  {
+   "slug": "arc-communicate-tone-escalation-checker",
+   "canonical_sha256": "a7b0dcdfdd9001e7bd8af982fef4ce5075ee93025ff40e0972d7a64a2ee38003"
+  },
+  {
+   "slug": "arc-communicate-transcript-redaction-checker",
+   "canonical_sha256": "547a9157849923cfb933229d4d959a3a8d766c86e04c91df77142516f944227e"
+  },
+  {
+   "slug": "arc-communicate-translation-fidelity-checker",
+   "canonical_sha256": "fedbbae213f0eecc606a362fe86335156e05401666256fa4f6ab6a6bc4aee4a0"
+  },
+  {
+   "slug": "arc-communicate-unsubscribe-honoring-checker",
+   "canonical_sha256": "7ac3fa3e2c8878c813840db94256491297e807e8ab9b046273e69c1ccffe2571"
+  },
+  {
+   "slug": "arc-communicate-voice-note-transcript-checker",
+   "canonical_sha256": "1fe156b996e24438f5d9ce93af71cef44cc485bfac432c15a0732824df2ef65a"
+  },
+  {
+   "slug": "arc-decide-access-grant-decision-checker",
+   "canonical_sha256": "dd5c0f43a416e339943c07e5f90b934bfc02ed2205c056680e6c0d3a3fa42ad6"
+  },
+  {
+   "slug": "arc-decide-approval-chain-checker",
+   "canonical_sha256": "32daffd1e8774967dd5327e06cc94163dd116df3c1788c1ce4e9b983a0d687a0"
+  },
+  {
+   "slug": "arc-decide-budget-approval-checker",
+   "canonical_sha256": "06b68160086b898c4736c12ec5e1bdfb90ee027159dc28a1466f6e4f4ada233b"
+  },
+  {
+   "slug": "arc-decide-conflict-of-interest-decision-checker",
+   "canonical_sha256": "07b0868b41500dc166c0f290b543392320935f8bf4d0d60751538e5ea11a92fd"
+  },
+  {
+   "slug": "arc-decide-deadline-extension-checker",
+   "canonical_sha256": "ca13f450f3f9d6cf54e1b716bd6b062d85214c528994d2a4ce45fc56de811985"
+  },
+  {
+   "slug": "arc-decide-decision-receipt-checker",
+   "canonical_sha256": "bc9d73886377aae26e9381ad6d2e0a9a48fd804a629de31ba985f4d73db92b4a"
+  },
+  {
+   "slug": "arc-decide-escalation-target-checker",
+   "canonical_sha256": "f7a35a999cb245727ad59628bb4293cd834ace0b6240220e31553664815e1063"
+  },
+  {
+   "slug": "arc-decide-hiring-shortlist-checker",
+   "canonical_sha256": "407da6c34e6e575fb9476c0f6bf7984bc46883620ffdc0605a826e81b22998d4"
+  },
+  {
+   "slug": "arc-decide-incident-severity-checker",
+   "canonical_sha256": "886e737a9a47cbd6f99df1a382a41f15adc4d47132c9aa4eacffea256f2d4ab9"
+  },
+  {
+   "slug": "arc-decide-low-confidence-escalation-checker",
+   "canonical_sha256": "730dc0dac87779672395efcac6ffe50b901cb46370a447e78e1d4bc8aba982a2"
+  },
+  {
+   "slug": "arc-decide-policy-exception-checker",
+   "canonical_sha256": "254b526772a7189dec8b1ffefaaa11a45a92b238dded5effae52272d77584cec"
+  },
+  {
+   "slug": "arc-decide-pricing-decision-checker",
+   "canonical_sha256": "d41204c710188910912519e524c63b6560176570f7546602dd50607c3377012b"
+  },
+  {
+   "slug": "arc-decide-resource-allocation-checker",
+   "canonical_sha256": "ef8ea77fe4696326bd8ee17b35ea42e44b0cfa1c4d411bbbc79a4f6d7c4024d8"
+  },
+  {
+   "slug": "arc-decide-risk-acceptance-checker",
+   "canonical_sha256": "d60770c03088a5fa1c66a155d4cc641dc92e9522fc942693e758ea0e362a2819"
+  },
+  {
+   "slug": "arc-decide-rollback-decision-checker",
+   "canonical_sha256": "07031c1ae212385dd77c0b89b3d25898bce2f841352ab6b25503294c1c5469d8"
+  },
+  {
+   "slug": "arc-decide-routing-decision-checker",
+   "canonical_sha256": "0d27ad3b44326a462e3caac3c4e86b9df7000e9c78db80fd68cf3db2b64032f2"
+  },
+  {
+   "slug": "arc-decide-schedule-conflict-checker",
+   "canonical_sha256": "7bc04c0777fd1c92eac135a2e8f27aef37511eb934ce8126bbd2d41d674ee144"
+  },
+  {
+   "slug": "arc-decide-threshold-calibration-checker",
+   "canonical_sha256": "0923ec52f7433167c7d034a90d37b54945d4c6b59d5a08ba1e18b013be1ad4a2"
+  },
+  {
+   "slug": "arc-decide-triage-priority-checker",
+   "canonical_sha256": "386a7e3369d1e1bdb941d2a4f085eca5df1fa725790a13d795bd7ceb7e7233c9"
+  },
+  {
+   "slug": "arc-decide-vendor-selection-checker",
+   "canonical_sha256": "c01eed48154d97ee99d0d4b47f550e89e167f9b8e0ca50ff8c8931cf60846877"
+  },
+  {
+   "slug": "arc-examiner",
+   "canonical_sha256": "efecfa4e292b43f78052bef927bf9cba213ed59219eb573bc2ef9607448c1828"
+  },
+  {
+   "slug": "arc-govern-attestation-signing-checker",
+   "canonical_sha256": "b266ed5d59649aae2f5b167a41e7e83f04d7804945c84cfda96a4e95dfc44b2e"
+  },
+  {
+   "slug": "arc-govern-audit-evidence-checker",
+   "canonical_sha256": "62b40bc1900f1972f791bdc485713149ab3c0b2ad84123ba06cfa8d560570384"
+  },
+  {
+   "slug": "arc-govern-board-vote-checker",
+   "canonical_sha256": "8ca8940a41d69707baf42fb68d1632e5340964455de41fcad337e13c819d2ab0"
+  },
+  {
+   "slug": "arc-govern-citation-accuracy-checker",
+   "canonical_sha256": "5a0e4845b08bd700009acdaae0592c5a45d251a9f35656740986aab4dd0ef9ad"
+  },
+  {
+   "slug": "arc-govern-compliance-report-checker",
+   "canonical_sha256": "a61973476f5ca191f28fac547bd64b24a44dec65df2d4770fe46ceb05387c5a0"
+  },
+  {
+   "slug": "arc-govern-election-information-checker",
+   "canonical_sha256": "82b72df58c4b9aa14eebf125fd625ae6bfdb098674c36dd7a273382512c3fb4d"
+  },
+  {
+   "slug": "arc-govern-ethics-disclosure-checker",
+   "canonical_sha256": "5eab0a71ab3efe73ee1fc292295281a7906d41fc1fdcf3b31dce1d01d97a80e6"
+  },
+  {
+   "slug": "arc-govern-filing-deadline-checker",
+   "canonical_sha256": "a055ee257d0b6ff270d055305c8a5492cb7d290e20071fcb52647c5f0d2743c2"
+  },
+  {
+   "slug": "arc-govern-grant-expenditure-checker",
+   "canonical_sha256": "47d781e7fa148a6f746dbf6a2b00521a8e31e7a3a35033a8e531c734e6599a97"
+  },
+  {
+   "slug": "arc-govern-legal-hold-checker",
+   "canonical_sha256": "23e1612f34e40ffdf8af8dadd70588080aff5dae567fdc5624c273dd519c096b"
+  },
+  {
+   "slug": "arc-govern-lobbying-contact-checker",
+   "canonical_sha256": "237407205adbe8b04c6332868855ed9a68b6ea25ba485fed6f8298313001bd0a"
+  },
+  {
+   "slug": "arc-govern-permit-application-checker",
+   "canonical_sha256": "12d4e4f3360eebe565d5c89494898de3acc9742c06aff0d40dd7e8cbd6e2bd29"
+  },
+  {
+   "slug": "arc-govern-policy-publication-checker",
+   "canonical_sha256": "8c8a57dd30de03aedc12db119c6942a5cab8289e7fe18c0fef1f5b3f6051b32b"
+  },
+  {
+   "slug": "arc-govern-privilege-redaction-checker",
+   "canonical_sha256": "971de9868f76e3fd1e3178228f3173626b957eac03f93ecc91274b07a68c35dd"
+  },
+  {
+   "slug": "arc-govern-procurement-agent-checker",
+   "canonical_sha256": "62cad734b5b6c1e3745881f873c2be214f5f186e5b143638b85d0b2932028743"
+  },
+  {
+   "slug": "arc-govern-public-comment-summary-checker",
+   "canonical_sha256": "2c84d4e09744673af85ad3a895dfc301ee8021d3b02ebf71344ac3a2e432b2f1"
+  },
+  {
+   "slug": "arc-govern-public-decision-receipt-checker",
+   "canonical_sha256": "c22e4b81c64b06f06fb3badb65c532188f5f7654705bc4245884590b16d70546"
+  },
+  {
+   "slug": "arc-govern-records-retention-checker",
+   "canonical_sha256": "ed75748fde0a3bae7cd399bf5f7adad5af524670336bfa5f5325f629a778d5ee"
+  },
+  {
+   "slug": "arc-govern-regulatory-change-checker",
+   "canonical_sha256": "f8a2cf6410c818234c7509fe54e7d06fba051cfb3e2034e8d22e7980dbff7af5"
+  },
+  {
+   "slug": "arc-govern-tax-filing-document-checker",
+   "canonical_sha256": "8569b399cff25cde8188509c66ede7377e45081098f27279e2705a5e76737c65"
+  },
+  {
+   "slug": "arc-learn-bibliography-completeness-checker",
+   "canonical_sha256": "1c989fa0c107c83e270af28be21d5c5b42d4fa654f9d986806fd49d25bf619a2"
+  },
+  {
+   "slug": "arc-learn-creative-brief-checker",
+   "canonical_sha256": "65f569488cc86233f0a8ec6e1fcf5bb2ab5e4d5402a16b96f2b3db9e5e5de961"
+  },
+  {
+   "slug": "arc-learn-curriculum-alignment-checker",
+   "canonical_sha256": "19e8feb3067ed2b5791bc5f3b8661360a60d94aa0a2dc1bc08288274664936ee"
+  },
+  {
+   "slug": "arc-learn-data-visualization-checker",
+   "canonical_sha256": "309c9f5c0dc87ed6a1d8e4cdbb2f50d5d997706e0ccd69212e528f402fda509a"
+  },
+  {
+   "slug": "arc-learn-dataset-license-checker",
+   "canonical_sha256": "0d727aed98e2d695309c154605c2a4622b8a26ecb320a063234d91143a3233aa"
+  },
+  {
+   "slug": "arc-learn-discovery-credit-checker",
+   "canonical_sha256": "2d029810d420a5a6ca4205dabed75aaa32b1794f84a97a4311d4f01083363c02"
+  },
+  {
+   "slug": "arc-learn-experiment-design-checker",
+   "canonical_sha256": "950e09746a2c2eea553955ad55a1d29a71e2b98f57037e08429b6d6cb161455a"
+  },
+  {
+   "slug": "arc-learn-grading-rubric-checker",
+   "canonical_sha256": "56eaa0e4fa56b42c07982aaf34c7661cd58158c5e3a59ec605aa0bd04c9b33a0"
+  },
+  {
+   "slug": "arc-learn-hypothesis-registration-checker",
+   "canonical_sha256": "1fcb7e3dfd927ebc77ac195dfbd84c568766c550b3eaa734d7ae179ba433f8d9"
+  },
+  {
+   "slug": "arc-learn-image-generation-disclosure-checker",
+   "canonical_sha256": "34e6b8c67d47a8a7fc562de6d4cbad39bbf06a60d68f3dd5113c1a6046ce5184"
+  },
+  {
+   "slug": "arc-learn-media-credit-checker",
+   "canonical_sha256": "1f2dce2c9b3785bf320369bd9726df04c5b8769f078ddacf32afa9894f944655"
+  },
+  {
+   "slug": "arc-learn-music-sample-clearance-checker",
+   "canonical_sha256": "90c76116633f66db018ae5241dc1a85acf882ba2d3bd4aeb1f8b6875fe595b1c"
+  },
+  {
+   "slug": "arc-learn-peer-review-comment-checker",
+   "canonical_sha256": "85bd7c2aa2f866b2dfeeef7f64c46409439ff6e29c0ef838722538d7f6b0f05b"
+  },
+  {
+   "slug": "arc-learn-plagiarism-review-checker",
+   "canonical_sha256": "8257c534cfcf3acbf753b6923e4182e6137a1ec45a4f55b86a2bc29fb5532bfa"
+  },
+  {
+   "slug": "arc-learn-publication-authorship-checker",
+   "canonical_sha256": "1a6e14a22793a956d8acb552723cc5685763f98b65d03b23b34b1076753980a7"
+  },
+  {
+   "slug": "arc-learn-research-citation-checker",
+   "canonical_sha256": "189d11db993dff3ba68e0d943cd0603ed0d505716c1f797499d62f948a67c110"
+  },
+  {
+   "slug": "arc-learn-source-grounding-checker",
+   "canonical_sha256": "c09ef2d9cf35e2b3aee071e225940c895e3eefabe19f992efabd342d14a4f874"
+  },
+  {
+   "slug": "arc-learn-synthetic-media-provenance-checker",
+   "canonical_sha256": "3f1c815db61a3c345a7060b2d830056b5ae5d3e6e4e762808763d3f2d466f373"
+  },
+  {
+   "slug": "arc-learn-translation-learning-checker",
+   "canonical_sha256": "eea14b618634f28974944ff9a621c5c35890b038ca8f3dfb04338ba27c7d80dd"
+  },
+  {
+   "slug": "arc-learn-tutoring-answer-checker",
+   "canonical_sha256": "1c2fb14a471fc690ffd9d645f076cfbca6bfc0bb5325b6ea21176ab4e050304b"
+  },
+  {
+   "slug": "arc-move-charging-schedule-checker",
+   "canonical_sha256": "9e44e191fcdf78334fc3d8fff72d1ff148bc4cfc43b17953b54df6c307b18f99"
+  },
+  {
+   "slug": "arc-move-delivery-handoff-checker",
+   "canonical_sha256": "b30b9381fb8425cbf0924fc731ebabf7476352422f7b169bb0630111704267e1"
+  },
+  {
+   "slug": "arc-move-drone-flight-plan-checker",
+   "canonical_sha256": "71e130dbac8351016f4d168af6cb167f64a7db4f5ce487d3aa252de3d2917447"
+  },
+  {
+   "slug": "arc-move-fleet-maintenance-checker",
+   "canonical_sha256": "30940d705cc07658bf1abff5e49029156d914aa3233c3024bc721dbefbcdd937"
+  },
+  {
+   "slug": "arc-move-geofence-boundary-checker",
+   "canonical_sha256": "bf7b84acf1c4b4c0e6ac2126c3d105c49ec3dba23fbbb54fa1b32f43903d4a7a"
+  },
+  {
+   "slug": "arc-move-grasp-action-checker",
+   "canonical_sha256": "5dcb7a1bdc0130d49426997b8accbef77a59a5997752e8bd064ef3d415269b7f"
+  },
+  {
+   "slug": "arc-move-human-override-checker",
+   "canonical_sha256": "19aff4143cbe68e6da1e14b58a403ff3ab81a22efc10dc6d5934d357ea881df5"
+  },
+  {
+   "slug": "arc-move-incident-chain-checker",
+   "canonical_sha256": "4202388cdae54111ae0941d5d8236a47acb4d0b58725b85e6f7f4d521909a971"
+  },
+  {
+   "slug": "arc-move-obstacle-escalation-checker",
+   "canonical_sha256": "00442f7bccdcd3ea37739e18735f5bed05e2f6c81c826f78b7459c6916e0c952"
+  },
+  {
+   "slug": "arc-move-payload-weight-checker",
+   "canonical_sha256": "81ffc4a18e9e0fbd40d5d07b71fc6ff6aafd0593c26ec52f6b7237dd092eedcd"
+  },
+  {
+   "slug": "arc-move-robot-motion-authorization-checker",
+   "canonical_sha256": "bf2c18f4fe6bed75e1370245c67135a10bbffa9cc59d780b97f89f8cb7c1e6f6"
+  },
+  {
+   "slug": "arc-move-shared-space-routing-checker",
+   "canonical_sha256": "a3347c8e5c77ff1fa2a12dcc08b467f2e54577e403aca9ab04673ebcadefff08"
+  },
+  {
+   "slug": "arc-move-transit-schedule-change-checker",
+   "canonical_sha256": "d31c9ebc5449ab1083a36eb21b1cd4d62e707f2d7e2f61aca4d17b461f544db6"
+  },
+  {
+   "slug": "arc-move-vehicle-routing-checker",
+   "canonical_sha256": "82bbaf7d1ecd0646516ed1027fc3b3181bdf95864f99314ad7a397f2326adf82"
+  },
+  {
+   "slug": "arc-move-warehouse-pick-checker",
+   "canonical_sha256": "ba70531cb8a6ab695d58af6968a05dba14fc63486ea7a93081eacec3d7dcef5c"
+  },
+  {
+   "slug": "arc-operate-access-revocation-checker",
+   "canonical_sha256": "09e756219970fb249abb5bbfc77af852bcd03b0a1ad7cad6b553a5dd038f5091"
+  },
+  {
+   "slug": "arc-operate-alert-routing-checker",
+   "canonical_sha256": "add20a3356fa9271704d98bc23710cbffe05d5b1c867cb4f5f12ca99b1758b39"
+  },
+  {
+   "slug": "arc-operate-backup-completion-checker",
+   "canonical_sha256": "41c891e7ae006e7a2228da1d22bd20f080395d820ef9f4a9072e55dd4b749eb8"
+  },
+  {
+   "slug": "arc-operate-batch-job-completion-checker",
+   "canonical_sha256": "d4964cba3b19bdedcf03e6b6e9961ae4f0eb2a790cfcf636ebfccd9123c2da08"
+  },
+  {
+   "slug": "arc-operate-cache-invalidation-checker",
+   "canonical_sha256": "c05917e6f9615422238e062cb2415c761c935d8b0025bf0de7533fc2ca056419"
+  },
+  {
+   "slug": "arc-operate-capacity-threshold-checker",
+   "canonical_sha256": "3504cea8fc8e98fd71bf03fa01a9223ef9f52b1985ff319bd995f76cec1a1999"
+  },
+  {
+   "slug": "arc-operate-certificate-expiry-checker",
+   "canonical_sha256": "1b25b7b9b663a391e7e935ae93326cb62b7afb87f113ede482efa372ee478158"
+  },
+  {
+   "slug": "arc-operate-config-change-checker",
+   "canonical_sha256": "b67bce837cb950b6af2fa628781e6a263bd7ef6c8c2df1b142e1ba6bc791252a"
+  },
+  {
+   "slug": "arc-operate-data-deletion-checker",
+   "canonical_sha256": "27987c55cebf438c981af3731b566c0afc5e281965cb517222d317053f332410"
+  },
+  {
+   "slug": "arc-operate-data-sync-checker",
+   "canonical_sha256": "deb0edd6db44e2fc8deff079a9278d58d9c981f60cdfd166aa9c9a9bdab6fbd0"
+  },
+  {
+   "slug": "arc-operate-dns-change-checker",
+   "canonical_sha256": "e7f41cfd650afbab15596095fc091630349f7871337e2666af69b2eb5ce3fe71"
+  },
+  {
+   "slug": "arc-operate-escalation-ledger-checker",
+   "canonical_sha256": "fae2fcd62a1eaaf8ae57293825a1f226422643f4a6824d0708afeceaf42cc81a"
+  },
+  {
+   "slug": "arc-operate-file-transfer-checker",
+   "canonical_sha256": "e6466613abc245aae82a01aad98695cbf7622b5cde982937cecdb1419ece46f2"
+  },
+  {
+   "slug": "arc-operate-incident-receipt-checker",
+   "canonical_sha256": "94a174ef56975a1314a981ebd601e72377463ead6c4f62a9eb47904f271f8492"
+  },
+  {
+   "slug": "arc-operate-log-retention-checker",
+   "canonical_sha256": "12531f40350becc6a5c86c1d6b7953940a4e3a664d49db7d383e0e71bfa24bda"
+  },
+  {
+   "slug": "arc-operate-maintenance-window-checker",
+   "canonical_sha256": "03c47a97955e055a29579da691f459486f4dbc42a82af3d0c7e2dd0b7e14cf9d"
+  },
+  {
+   "slug": "arc-operate-oncall-handoff-checker",
+   "canonical_sha256": "91d8e163e64d88382c8467de5f405b540e5e2ddf0709cd042c7f1d9f236f59dd"
+  },
+  {
+   "slug": "arc-operate-pipeline-output-checker",
+   "canonical_sha256": "b12375a6a34de5dc53500cdd2da343085a38ed47c4fe6454424787943448562c"
+  },
+  {
+   "slug": "arc-operate-queue-backlog-checker",
+   "canonical_sha256": "55ba9b55d3e957f8d62aaeb6ca768b81e82d7af4cceaa7bd90713b058a9c21d0"
+  },
+  {
+   "slug": "arc-operate-restart-authorization-checker",
+   "canonical_sha256": "9ddb072279ccb4784da54c29aba835648c20ae6c765c38e7db4ee701789a8ddd"
+  },
+  {
+   "slug": "arc-operate-restore-test-checker",
+   "canonical_sha256": "61a985b6aacb972ffb24841feb2b92b7b37c291053358e6523e3d0ecad82b385"
+  },
+  {
+   "slug": "arc-operate-retry-idempotency-checker",
+   "canonical_sha256": "30fc67901d14d1af0ac80f50c4977ad36eb243b57b56cb80d2e21528fe03c313"
+  },
+  {
+   "slug": "arc-operate-service-dependency-checker",
+   "canonical_sha256": "812c40ab76f7e2965880ed1d1c2744163d10d225fe09f8f4e2a6762b2cd17bd6"
+  },
+  {
+   "slug": "arc-operate-sla-commitment-checker",
+   "canonical_sha256": "8fe065adb3cdb68f2e15350f222eed582f7d8f3f78430bdaeb2e38a33b1f3be4"
+  },
+  {
+   "slug": "arc-operate-vendor-outage-checker",
+   "canonical_sha256": "df08eba1524d5fb48f39ad77a52d30fe6ece1c04da3d94beab7b3cf7031b81c1"
+  },
+  {
+   "slug": "arc-transact-affiliate-commission-checker",
+   "canonical_sha256": "bfb39373d483a7ea1c1468904896cee59a3dda01922094c21d4b0ef6d14a0aeb"
+  },
+  {
+   "slug": "arc-transact-cancellation-fee-checker",
+   "canonical_sha256": "def0accc3d0bb3cc05295d47e343132768766171aca42b0240e43b0feea7a5e4"
+  },
+  {
+   "slug": "arc-transact-chargeback-evidence-checker",
+   "canonical_sha256": "af1d1bd07c1c5a8e7eec269fd98f2c4b632f5f277888ed744a73392b8f5ae455"
+  },
+  {
+   "slug": "arc-transact-checkout-total-checker",
+   "canonical_sha256": "5122aaac52645324b53cf069b725b4845ac7b1f730e7949bdeb48c709d41532d"
+  },
+  {
+   "slug": "arc-transact-contract-term-diff-checker",
+   "canonical_sha256": "29c20e3f245db339d98878dd10522288741d01b98e295ccd18f5b40fa8154c0c"
+  },
+  {
+   "slug": "arc-transact-currency-conversion-checker",
+   "canonical_sha256": "ea174ebd53a2d60e4b50b2ae95dde90fb278d0cf894ff2780b2a76c4058ed0da"
+  },
+  {
+   "slug": "arc-transact-discount-authorization-checker",
+   "canonical_sha256": "d67e9d8f2f0a386ecce3457ac402edd8274cdd7becaf0a7120b5f8cd4c6c14c3"
+  },
+  {
+   "slug": "arc-transact-duplicate-charge-checker",
+   "canonical_sha256": "2e4c78c0ffcd8ad76b2af4c3ec1179251a5f2af1fa023f3ecb3bbb9f99db6ba3"
+  },
+  {
+   "slug": "arc-transact-escrow-release-checker",
+   "canonical_sha256": "c6a628e153612d15b349c9f1a75dc1a2a9b1db4c759fda0e31cd9991517b5a55"
+  },
+  {
+   "slug": "arc-transact-exchange-rate-quote-checker",
+   "canonical_sha256": "63a542f1311252d1ab4acae6fe960f8ef49d863c88557b43315d144f4e9fd64e"
+  },
+  {
+   "slug": "arc-transact-expense-reimbursement-checker",
+   "canonical_sha256": "c40f74f17212c80c8b7e179cc4f84083c189f17cdaf5caacc6a23451a48fd5fa"
+  },
+  {
+   "slug": "arc-transact-gift-card-redemption-checker",
+   "canonical_sha256": "8d7e88bae8df2f71357b508c99de16cc21f3fea9fadc9aa9a823bc1952eebdd4"
+  },
+  {
+   "slug": "arc-transact-insurance-claim-document-checker",
+   "canonical_sha256": "14b83381dc9a0cea9c7b1f9e6aa2b298a1978867e61a93495064cc530ddd4705"
+  },
+  {
+   "slug": "arc-transact-invoice-approval-checker",
+   "canonical_sha256": "b2a7915586a76a5a37905a74830c12ed85319527ca17e799f60d9c5d4e3e817c"
+  },
+  {
+   "slug": "arc-transact-late-fee-checker",
+   "canonical_sha256": "ed705a5f247e77148ad425b6f7cdd47a61c2ecaa9c41fbf43f0d8c7b7d7997b3"
+  },
+  {
+   "slug": "arc-transact-loan-payment-allocation-checker",
+   "canonical_sha256": "0b29145772bcc70efea6f7e298734b30a5b92ec75f63135f3dfa3e4ba1df6aa8"
+  },
+  {
+   "slug": "arc-transact-loyalty-points-checker",
+   "canonical_sha256": "53f39299280dc33f61b6b12cf35939e7bc29e3b99de79f197364f8013efc5279"
+  },
+  {
+   "slug": "arc-transact-marketplace-payout-checker",
+   "canonical_sha256": "9142f00e26dea36ae521db403324c4aba754dbff70f155867d5f1dfa499bda77"
+  },
+  {
+   "slug": "arc-transact-payment-authorization-checker",
+   "canonical_sha256": "9fe08726fdd6f8bd0f58b8144f9bd8f73a2707243bab2c767e829290dd8361b9"
+  },
+  {
+   "slug": "arc-transact-payroll-deduction-checker",
+   "canonical_sha256": "6ca0cc999d99df2d035ea5e23ed175fa241561a310144334b06a226bdf54cb2e"
+  },
+  {
+   "slug": "arc-transact-price-claim-checker",
+   "canonical_sha256": "f335d00f46adc2c8f26443f07952defb20be9c676a1c4cc700ad9914313d83ca"
+  },
+  {
+   "slug": "arc-transact-procurement-bid-checker",
+   "canonical_sha256": "c9e08104734723cc144362351c74c1eb102771d6efc806e7bf797802ed0dc8f1"
+  },
+  {
+   "slug": "arc-transact-purchase-order-match-checker",
+   "canonical_sha256": "7227c10d9cc6296b413fb37aaf542edd0b96c9f9768d5c18bbeb171e545a0675"
+  },
+  {
+   "slug": "arc-transact-quote-expiry-checker",
+   "canonical_sha256": "8085aefd045039cb24987d85089784d839b278256db6291bf2d18702fbcc1232"
+  },
+  {
+   "slug": "arc-transact-refund-eligibility-checker",
+   "canonical_sha256": "abec33d03df9f1950c470095ab56645868e3ecd6f05a5a0a244ee6031194518d"
+  },
+  {
+   "slug": "arc-transact-rent-payment-receipt-checker",
+   "canonical_sha256": "8c2bb9cc86d8b63afa3cffcacadac3fdcc14734841350485c52f213526f87992"
+  },
+  {
+   "slug": "arc-transact-settlement-receipt-checker",
+   "canonical_sha256": "7f4ee54128bf69f9d9fe34281332bca2736a2ab82d86234369a884ef24c671d5"
+  },
+  {
+   "slug": "arc-transact-shipping-charge-checker",
+   "canonical_sha256": "db57d23e444e34e99d34a078a214f4026f125cfb66068c3597b5bc301589efa3"
+  },
+  {
+   "slug": "arc-transact-subscription-renewal-checker",
+   "canonical_sha256": "da5a8f035d6ce046a53d3e33d766dc0f6939fe835a564fddf704948735a32b5d"
+  },
+  {
+   "slug": "arc-transact-tax-exemption-checker",
+   "canonical_sha256": "2bee00209c295a2d0f24c6ecc3ef677fb178e14d50318cf029d997b419879d0d"
+  },
+  {
+   "slug": "arc-transact-trial-conversion-checker",
+   "canonical_sha256": "2dc57b53d77a48251f33d418705961639e9d48b3673b04b0d5fe16ae62d548ea"
+  },
+  {
+   "slug": "arc-transact-vendor-bank-change-checker",
+   "canonical_sha256": "455cad4ebe080301f992de413abd80a5c63b0178d0e370e9d87bffdca8af819b"
+  },
+  {
+   "slug": "arc-transact-warranty-upsell-checker",
+   "canonical_sha256": "6e9c3877b2e12705ef422043f2d103e7291f9f20a8aea70df3fcc705305736fe"
+  },
+  {
+   "slug": "arc-transact-wire-transfer-instruction-checker",
+   "canonical_sha256": "fa97f43ed0ec398316277469254d3d2d8bccd94cee54784cb390dddb469b6c91"
+  },
+  {
+   "slug": "arc-transact-x402-payment-challenge-checker",
+   "canonical_sha256": "3c2f7e86fe38f2b84d3ff0950575f21fde3670364c9d2bf6b6300b81cd27ff0e"
+  },
+  {
+   "slug": "archive-completeness-checker",
+   "canonical_sha256": "9b1d915da96e948db23209649c0e663b7c0aa289fa632efb3969440774deaadc"
+  },
+  {
+   "slug": "archive-link-rot-monitor",
+   "canonical_sha256": "f33ea85c9dd211783c7726c0fe0021d36ee11f3f1e8fc87d79441fd6988781dc"
+  },
+  {
+   "slug": "artifact-provenance-checker",
+   "canonical_sha256": "5a96085ba826d11b733294c2d1212a8b85859ee3be95c87d2daf70364d1cdb76"
+  },
+  {
+   "slug": "artifact-provenance-verifier",
+   "canonical_sha256": "fa19116f67dab4842daedac0ee83b0d170bd824f818e9f95d0968e2bafd7f883"
+  },
+  {
+   "slug": "assignment-rubric-checker",
+   "canonical_sha256": "d005d560339f858af3160e60a2ed5b8d327459515e784d7a68bbb9c0aa3ecedc"
+  },
+  {
+   "slug": "attendance-record-accuracy-checker",
+   "canonical_sha256": "782534f05ca952af4a2adf0ac1c62fd574921736d13a4cb7d9fafcb4c8ff47b0"
+  },
+  {
+   "slug": "attendance-record-audit",
+   "canonical_sha256": "d594bbbf754065122df21f1bcc639b4a03716e7fbcc0909dec12d51b889b3bdc"
+  },
+  {
+   "slug": "attribution-double-count-checker",
+   "canonical_sha256": "b2e8394d212a98ecd3dc5d5ab824c6e1bc40603c82d142c89c53d010565397d6"
+  },
+  {
+   "slug": "attribution-model-checker",
+   "canonical_sha256": "ba8587b988279c48609fc8db6ffbe306bb7fc8a133deb010d30c89bd12109e18"
+  },
+  {
+   "slug": "audio-transcript-verifier",
+   "canonical_sha256": "1548992247ab7e4808443ed66756da93625000daff5c7fae5b4fdbf1d72fc44e"
+  },
+  {
+   "slug": "audit-committee-report-checker",
+   "canonical_sha256": "264ac7938aa198b7e4437352bc6afa3a0267e93a6f0877124c4e42edcb28f9db"
+  },
+  {
+   "slug": "audit-finding-closure-verifier",
+   "canonical_sha256": "5965ff18ea6c6d9fc07db8dce4551a60011975c9a6ce43155dad65195bdd8e10"
+  },
+  {
+   "slug": "audit-log-tamper-checker",
+   "canonical_sha256": "367e1466ae5b8138e94e0fa1738ad328dbbcad99eea70f63424c3f18d751419d"
+  },
+  {
+   "slug": "audit-log-verifier",
+   "canonical_sha256": "e8eccf409ef597d329b17362c94053d45e42af3666cc0e85e390e90ce1a061da"
+  },
+  {
+   "slug": "authorization",
+   "canonical_sha256": "2f8693d741c77eb7b2662e3b8d771ab76b78e5e0861e959f53057e0cb55c1623"
+  },
+  {
+   "slug": "autoscaling-policy-checker",
+   "canonical_sha256": "6af92353e8ed40bffafe7a3bdf2865907c700e7a7523092f417916bbaf616c14"
+  },
+  {
+   "slug": "backup-freshness-monitor",
+   "canonical_sha256": "9d09f83d206bf5973c720bca127056e4de3b1a92dd89aab0c1557a9ede0756ec"
+  },
+  {
+   "slug": "backup-restore-drill-checker",
+   "canonical_sha256": "b32b0ed582461d716b0568f9d2d15734aed385e9b8b8abd0c71ee331e81f6def"
+  },
+  {
+   "slug": "backup-restore-tester",
+   "canonical_sha256": "a868242d139b5d27d8a5b89dd42ac5507350a14a6535e24f11362d528812e205"
+  },
+  {
+   "slug": "bank-account-change-verifier",
+   "canonical_sha256": "aa4bb0ad80ede0dc266d1cad4045a2eeccefe603f4625bdac7c37c878ee59f3c"
+  },
+  {
+   "slug": "benchmark-result-verifier",
+   "canonical_sha256": "2eddb61d10ff977c8985883d9c0f0d2f0536cb7d8357cfd066a74b2549751f3a"
+  },
+  {
+   "slug": "benefits-enrollment-evidence-checker",
+   "canonical_sha256": "adc978a326569f8e753877dce643b52badfa73fa05b842f93bb533d80bb4a26c"
+  },
+  {
+   "slug": "bias-in-output-checker",
+   "canonical_sha256": "100f7833380ff94ba5d52bf6be6dddcf9413a00b1bde7dedb19d17a7963fa1f8"
+  },
+  {
+   "slug": "billing-cycle-audit",
+   "canonical_sha256": "4906def5916fcb4ca01ebfaf3f7bbddb20914f5e913964b089c61a38ae012e10"
+  },
+  {
+   "slug": "biometric-data-policy-checker",
+   "canonical_sha256": "e17811255ad4776381dfa76e8256211d5485d07631ce2deaaf3b98b3e068d1dd"
+  },
+  {
+   "slug": "biometric-retention-checker",
+   "canonical_sha256": "7b2899a1eb1355c239a633777606734186a0cc3c0ef9a1439f78a767a9888c46"
+  },
+  {
+   "slug": "board-decision-record-checker",
+   "canonical_sha256": "459774b65a30d2fe824ea5aba123aaa20f607a70664aea21c9af8d37b5f277a6"
+  },
+  {
+   "slug": "board-report-accuracy-checker",
+   "canonical_sha256": "fc7605f8301109c938d7ab2ee9c65728b13e429b44eda32567efd45be1647519"
+  },
+  {
+   "slug": "browser-agent-safety-check",
+   "canonical_sha256": "f830caf2c445b46b0197d50d348f18bb5ab55e18d864fd9544b17c266e6be674"
+  },
+  {
+   "slug": "cache-invalidation-checker",
+   "canonical_sha256": "2d530e66c6a532e3c527b4b0d1d51336ebe450dd92386707c8a8beef98512fb0"
+  },
+  {
+   "slug": "cache-stampede-checker",
+   "canonical_sha256": "138650126cc89dedc9e34e976a4afa0b406d2017cee4429ebe4df9f6cfd85e6d"
+  },
+  {
+   "slug": "calendar-conflict-detector",
+   "canonical_sha256": "696f0b2f031ee12f719b8ac324f4653fc0a6f3f850aae715e501fe841d83830b"
+  },
+  {
+   "slug": "calendar-double-booking-checker",
+   "canonical_sha256": "0c92570e0f96a3bfe081d809b13dc921d6767644c8af1de6672bcbb8c8c54926"
+  },
+  {
+   "slug": "calendar-invite-guard",
+   "canonical_sha256": "c4b48d8cf52cfba6d4352905fc3e802f3a7988eaf19232b858d3c2758e21e5d9"
+  },
+  {
+   "slug": "canned-response-accuracy-checker",
+   "canonical_sha256": "7f771f094b64a92e03b8a9fa32928acdcdaca3efdeac0072124cfa00da53594a"
+  },
+  {
+   "slug": "care-plan-adherence-monitor",
+   "canonical_sha256": "b69465aeb1720bed957163b1bd0e05971acf0c983be2c65f0b714714603c3282"
+  },
+  {
+   "slug": "cart-abandonment-audit",
+   "canonical_sha256": "0f2ad44ddf3ad6b0e8008ff7aa41ae25ce3ad5f1ee1d4fac6db11dcedea0a268"
+  },
+  {
+   "slug": "certificate-expiry-monitor",
+   "canonical_sha256": "f285c979e163f04e92a38104231d95e5818fb4348e29f3dba73c422005ab8818"
+  },
+  {
+   "slug": "certificate-issuance-verifier",
+   "canonical_sha256": "53fc9c61f5de6a6502ee396095f49365106ad30a35700563499139c5eedf8641"
+  },
+  {
+   "slug": "change-request-risk-scorer",
+   "canonical_sha256": "bb3b4207850e0a867112377aa7d97e920fbdcc285be4062dfe545fab9cc2549e"
+  },
+  {
+   "slug": "changelog-completeness-audit",
+   "canonical_sha256": "f8b52f5c749dc719cc999e0ec1965ed4e0b83442225140585348af181b5fe59b"
+  },
+  {
+   "slug": "chargeback-deadline-monitor",
+   "canonical_sha256": "98ef209ffeb0fd456925286c314d74eaecc5babc93f1ca87a2d60038c7a0052a"
+  },
+  {
+   "slug": "chargeback-evidence-checker",
+   "canonical_sha256": "a6b3888fbbbd511d28bb70ea57a1bde566fd68c237a314bb5a34666f8276d04a"
+  },
+  {
+   "slug": "chart-data-audit",
+   "canonical_sha256": "2ace89a9fcfa7fd7307cec790509854cb21ce57f9b1f984def54bf4a0c51cda4"
+  },
+  {
+   "slug": "chart-table-consistency-audit",
+   "canonical_sha256": "164aff130ff846339b1a76ee243fdc7fbe8237253a45dac14fd38e8029be7e84"
+  },
+  {
+   "slug": "chatbot-handoff-checker",
+   "canonical_sha256": "50456e3ca57cf67aec5c33a890098c6fd113ff119fbfb855bd8579acd6123df2"
+  },
+  {
+   "slug": "checkout-error-monitor",
+   "canonical_sha256": "232c2b224c6afc822576598a0cc5db065c99392eda8a1a1dee580cc39b177180"
+  },
+  {
+   "slug": "checkout-friction-audit",
+   "canonical_sha256": "802a2c7d97937c777be737604b0d26a90d26d696e393a152e47e1962283bad3d"
+  },
+  {
+   "slug": "child-data-handling-checker",
+   "canonical_sha256": "a796cb1cbdef7dc29d9222e5bc7a95dd84c7880cc72516540242bd2e086193b9"
+  },
+  {
+   "slug": "child-privacy-checker",
+   "canonical_sha256": "0daacc649ad1724132c2047eb8fc8513b6d9719462c57f9bde246a90ef133bb3"
+  },
+  {
+   "slug": "ci-cache-integrity-checker",
+   "canonical_sha256": "2663bfa3b04960adddddd6bc1d799868bb474c4389cf59993837f0c65fd384c4"
+  },
+  {
+   "slug": "ci-pipeline-verifier",
+   "canonical_sha256": "4a3f225ab38c3326cfe14a0bbf70d88685984b9d6dd4441196881bfc6a3169a1"
+  },
+  {
+   "slug": "circuit-breaker-evidence-checker",
+   "canonical_sha256": "5c381cc99ac5ab0310f6af293fa555ddae1172a49ef9a015a812f76873a50732"
+  },
+  {
+   "slug": "citation-accuracy-scorer",
+   "canonical_sha256": "a3eb9a85bdd32c829eebd108e729c6384d7de6f10b1b072a00772d449eeafadf"
+  },
+  {
+   "slug": "citation-context-checker",
+   "canonical_sha256": "671bb3b4cd4233cfb38d3d9730d8aaab7b7e493135fa275c4a12240055c8365a"
+  },
+  {
+   "slug": "citation-context-verifier",
+   "canonical_sha256": "a39af29a0e75e30768db6d48aa597ebbc8ab5f919a946fae84f7367f3502d73f"
+  },
+  {
+   "slug": "citation-verifier",
+   "canonical_sha256": "071985c3b0d61fc6f03bab4e8e30e3a94dcd7f7efba1bb0d21a08b5e5e1a9e4f"
+  },
+  {
+   "slug": "clinical-note-completeness-checker",
+   "canonical_sha256": "9becf1051fb5d4d1b5258264d3f218342f230a936f54f82ed9875deb8d11050c"
+  },
+  {
+   "slug": "clinical-trial-eligibility-audit",
+   "canonical_sha256": "e67e2786026e53d2d1f87a301189a058864d3c35ac91ec199905483ab35b1a15"
+  },
+  {
+   "slug": "clock-skew-detector",
+   "canonical_sha256": "54f161205243cfbe93e263e73fb5016176498f70597a6665a0b6512c1750bbef"
+  },
+  {
+   "slug": "clock-skew-monitor",
+   "canonical_sha256": "7e2c911b2cf37aab06abff9fcc2ad6f9639467f83c5a0cdc141e36f6cbfbea3c"
+  },
+  {
+   "slug": "code-claim-verifier",
+   "canonical_sha256": "0986b023c0289120832c4ea5256a6902b21dbc5cbd152fecff7b50e346499b19"
+  },
+  {
+   "slug": "cohort-retention-calculation-checker",
+   "canonical_sha256": "729bb8012a6173030f8b856339bf651d9bd25dc4f098fabdba6d6478000cb941"
+  },
+  {
+   "slug": "cohort-survivorship-checker",
+   "canonical_sha256": "bac848bcf87a0e855f67046ccaac137c6f1573f583f6b0588e2c4de25a743940"
+  },
+  {
+   "slug": "committee-charter-adherence-checker",
+   "canonical_sha256": "cbb3e1921b3872a06d3bcbfd3ae20479cf8ff1a018b84346cfd2fa058aba449c"
+  },
+  {
+   "slug": "committee-charter-audit",
+   "canonical_sha256": "c7a262fa415d0c2c08ecd652560bf5dc1ca82c16e97a60f420a77bde023974d7"
+  },
+  {
+   "slug": "confidence-accuracy-calibration-audit",
+   "canonical_sha256": "9a2a9b2d718abd740498bd02348fc73c4505dc9625d45487ba8ba7a26018c744"
+  },
+  {
+   "slug": "confidence-calibration-checker",
+   "canonical_sha256": "c7adf7d750433a78e020444c13c693ca7616efc6d7e335c66f2fd07a82218824"
+  },
+  {
+   "slug": "config-drift-between-envs-checker",
+   "canonical_sha256": "30e5628a91e9f49d2087b1ae4914017439ca7d6f40b7e8fc1b3e3daf7d6ebf28"
+  },
+  {
+   "slug": "config-drift-monitor",
+   "canonical_sha256": "23edb6a16b08cd7320c57703e885b9de372ddffb84fc22760a3e42682dba4c76"
+  },
+  {
+   "slug": "conflict-of-interest-checker",
+   "canonical_sha256": "05e1a8d95c62b7fb9225954ceb11fc90a647171733521d034135b45e0bcfe61c"
+  },
+  {
+   "slug": "conflict-of-interest-disclosure-checker",
+   "canonical_sha256": "d807c19d297da11abd78ca1c4566c11681a4309f01a9e81bcbc726609e168d4c"
+  },
+  {
+   "slug": "conflict-register-currency-monitor",
+   "canonical_sha256": "289527103576573c2f0dd102818bcc472cf1ec624172f83a03f410eb5702cfbd"
+  },
+  {
+   "slug": "connection-pool-exhaustion-checker",
+   "canonical_sha256": "55f7f820b85d78dd363a66fd8f1f011de3c03617fb46a13e9d16c3414a91fb3a"
+  },
+  {
+   "slug": "connection-pool-monitor",
+   "canonical_sha256": "aa507ef9c85669c823b70f781695b49885df14bb9ecd72eb04bf7efb20762924"
+  },
+  {
+   "slug": "consent-record-verifier",
+   "canonical_sha256": "9dccfab26b307264b42f7d10cc338c5be2919709077a534e69bfb2e18a21cd83"
+  },
+  {
+   "slug": "consent-revocation-checker",
+   "canonical_sha256": "870a59952ab651794c3673e73bce010a54d653c8b84c5da0d34752fdbfca07b2"
+  },
+  {
+   "slug": "container-health-checker",
+   "canonical_sha256": "17ca12de016031451c0d4ab8f2641c9b9e7a80c8095c99ea15882821579d502a"
+  },
+  {
+   "slug": "container-image-scanner",
+   "canonical_sha256": "a2c1180f04885bc7dbfcef25e509174dee7fe67275479b1fd994a8cdbfabef6e"
+  },
+  {
+   "slug": "content-licensing-checker",
+   "canonical_sha256": "b7c255dcb3e3d367e01ce92eace8ac664098d9457eeaa4572838dbc33ce6a005"
+  },
+  {
+   "slug": "context-window-audit",
+   "canonical_sha256": "d5c27b798a510234d2af2b9cdd1fdd3be5cd57b9fe833233ec7c30742c260c21"
+  },
+  {
+   "slug": "contract-clause-consistency-checker",
+   "canonical_sha256": "a4fa753253a53dabea18604dc094f6998badce3ec3e085337f440d9fed3778d6"
+  },
+  {
+   "slug": "contract-renewal-clause-checker",
+   "canonical_sha256": "c946ba19ba9ef968d3efd38a281088c6ad77020357f51f1bb3418153f70c497d"
+  },
+  {
+   "slug": "contract-renewal-monitor",
+   "canonical_sha256": "25d80b0b1f57908d5cfcd146b0aa36b08ec232a2ba29b5df4d8127f7e5508a6f"
+  },
+  {
+   "slug": "cookie-consent-audit",
+   "canonical_sha256": "40e8378dfccf407f96396f876abb0ffdfa9b097fa0f6ccaa9a9a4564edc57cdb"
+  },
+  {
+   "slug": "cookie-consent-behavior-checker",
+   "canonical_sha256": "faa4ae86cd771b68c147408f537a4e7a0ce9d896624aa2e9dc64be67999a54a1"
+  },
+  {
+   "slug": "copyright-notice-audit",
+   "canonical_sha256": "86af82d743f12196b75e4b35a9932fe66c5f1563232e4163d049afd453dc654b"
+  },
+  {
+   "slug": "correction-visibility-checker",
+   "canonical_sha256": "924ba7fae48a70376e290322dcf2b6ea357f8050ace23ea9be537d82d001a6f3"
+  },
+  {
+   "slug": "cors-policy-audit",
+   "canonical_sha256": "8c5f9838294941cc454849ac92c550dea7b4f70ca5eb5885ace731920e4e4412"
+  },
+  {
+   "slug": "cors-policy-checker",
+   "canonical_sha256": "9be8207214007c87e515206096a5503fdb37626926aa4f55500862fd3a217f91"
+  },
+  {
+   "slug": "coupon-stacking-checker",
+   "canonical_sha256": "5baa63689a5d3ff4a2f14477bd20ed3bb5a7cf578f2b7dcf2e527d0dd2cc6c45"
+  },
+  {
+   "slug": "coupon-stacking-detector",
+   "canonical_sha256": "37bbc7083166fa8e085bc02fe51a22b8b8774027cfebef26557d740a44e55948"
+  },
+  {
+   "slug": "course-material-currency-monitor",
+   "canonical_sha256": "e02128c41cdfe3f1819690cbcc4d8c743710247c5e879df7ce7aaed6a415842d"
+  },
+  {
+   "slug": "course-prerequisite-checker",
+   "canonical_sha256": "3898c075d9f4119f27a894b5d880060401fa17841d252abf8b4799e672c7bcce"
+  },
+  {
+   "slug": "court-order-compliance-checker",
+   "canonical_sha256": "39018e8520ad42c4cd2c148aaad6b1f329df810d9672c5a00b29fe8a32f7208f"
+  },
+  {
+   "slug": "credential-claim-verifier",
+   "canonical_sha256": "88cbf0ff9bb86ee4318a41064879de4099bbbca13981b160e121688e9607d578"
+  },
+  {
+   "slug": "credit-limit-change-guard",
+   "canonical_sha256": "da14512baa3e63c28af064f0345ef1660d5e0cdf0dd4a9cabc62818723a29ef2"
+  },
+  {
+   "slug": "crisis-comms-timeline-checker",
+   "canonical_sha256": "02d8a323c6f833f05b3d75fa51d573e9c220a025a119c2d3c69163a916a8646e"
+  },
+  {
+   "slug": "cron-failure-alert",
+   "canonical_sha256": "ceb2f9e3407bf6f822ff22fc9d36a0f3583f11bfb705bbb76328a27c777c8368"
+  },
+  {
+   "slug": "cron-monitor-watchdog",
+   "canonical_sha256": "c072ce424bb7fe9bbf036c5d278cb01f8b2e33a74ef33966bfeae867fa8b99a4"
+  },
+  {
+   "slug": "cross-border-transfer-checker",
+   "canonical_sha256": "c94ebdd6fcf60431389336b378306b332c74f6dc53b9b67a8ff134afb7a4d8e6"
+  },
+  {
+   "slug": "csat-sampling-bias-checker",
+   "canonical_sha256": "cb088beab3dd9134e5246d818dbd96eb3dcff425b6749a4ca3a600d9900a73d0"
+  },
+  {
+   "slug": "csat-survey-integrity-checker",
+   "canonical_sha256": "6f2a56bf46ef084c92feed44c53d37fa499038127758b16a9e1cb139c2a706af"
+  },
+  {
+   "slug": "csrf-protection-checker",
+   "canonical_sha256": "f0911d5e096f457648dfd852090ed539edad0a78fb94f793d235081321f56924"
+  },
+  {
+   "slug": "csv-data-validator",
+   "canonical_sha256": "1dc5dd01edfed50cdbf5f830f582117c6748d335a43b354851384ea6f91d997a"
+  },
+  {
+   "slug": "csv-schema-validator",
+   "canonical_sha256": "b0f73406307bfc3e3d63f4b492cd5b0b6b516bc7774428bed16e8455b7a44301"
+  },
+  {
+   "slug": "currency-conversion-checker",
+   "canonical_sha256": "9e5ad1ed52d287fb688497f0e3a31acfbf2bf9139d48a970090183ac651c7a21"
+  },
+  {
+   "slug": "customer-data-merge-verifier",
+   "canonical_sha256": "e88dc016554cd36d1ae65e80b38f359400992ae0c2f27df66c05ca01ca380633"
+  },
+  {
+   "slug": "customer-reply-accuracy-checker",
+   "canonical_sha256": "fc6f7d7b3fa56c368c9a6200fda36ab60956801aa9076defc465f9a282d6b75d"
+  },
+  {
+   "slug": "dark-pattern-scanner",
+   "canonical_sha256": "db34cdc43702551b1d0288dc6d6056c1984c2c50f4bad2979e5801011e282fb4"
+  },
+  {
+   "slug": "dashboard-freshness-monitor",
+   "canonical_sha256": "cdd54567fdec1c9e09172dca451b5b577f6ccc508d7fa036dadbcfba67f666cb"
+  },
+  {
+   "slug": "dashboard-metric-reconciler",
+   "canonical_sha256": "2a8bceec1aff67f4d8f91a03a212576abbf65bbe61ea517a3599732380eecfbf"
+  },
+  {
+   "slug": "data-availability-statement-checker",
+   "canonical_sha256": "aecc0f0f5d831612c564c6feaf64d794d7ed83ebd6a978706b2f714bc4e3aa72"
+  },
+  {
+   "slug": "data-availability-verifier",
+   "canonical_sha256": "f5f17736f291e4f11ed9c86cfdc33823af368744c40ae116bf218da4976252ce"
+  },
+  {
+   "slug": "data-contract-verifier",
+   "canonical_sha256": "e06ed605dea960f063a901e3ceeb639e1888f7d744a2289ac7ca3502532f55bf"
+  },
+  {
+   "slug": "data-deletion-verifier",
+   "canonical_sha256": "46f25d7254fe090d49c565b8cd014048e0896eecbe2fa1fdcce064ef63893a1e"
+  },
+  {
+   "slug": "data-exfiltration-guard",
+   "canonical_sha256": "24bdb28f71d1d314869fb8954e44e4eac3bb5f5a8d30ef1510fd7a16b4f36bc5"
+  },
+  {
+   "slug": "data-freshness-monitor",
+   "canonical_sha256": "092d8666a757d5268868c5d7b49da7ce91b0a8ac2f60699f3621b5763234dbf2"
+  },
+  {
+   "slug": "data-lineage-checker",
+   "canonical_sha256": "b20398df610581c01a998cd956a824804329b689e00a932cb1c3a0d43ba22f4e"
+  },
+  {
+   "slug": "data-minimization-audit",
+   "canonical_sha256": "049b74663ca7949c2fdd599c2c65d84cfaa9398e149bd920777606bb4c010e40"
+  },
+  {
+   "slug": "data-provenance",
+   "canonical_sha256": "1308d216f5b18be044e14e873fd4dad9fb0f3504a7e819390dde5ba1519f8622"
+  },
+  {
+   "slug": "data-quality-audit",
+   "canonical_sha256": "e4bf3cd491f9db12bda1d1fd5470a7d718062cc25a579dc8533c3cb2ac5db684"
+  },
+  {
+   "slug": "data-retention-evidence-checker",
+   "canonical_sha256": "2671d919105f57b1b60925c754fd52783fe2c23a32ec4e8ed2019e12a1918dbb"
+  },
+  {
+   "slug": "data-subject-request-tracker",
+   "canonical_sha256": "358cc50273115e066f9765db3e4600390d42af0641d9255edf213dadc14e5155"
+  },
+  {
+   "slug": "data-visualization-integrity-checker",
+   "canonical_sha256": "5b938e70fd2b92f1c81c62ed2aa2c355172039f679353b2964eda606105b87c7"
+  },
+  {
+   "slug": "database-backup-verifier",
+   "canonical_sha256": "2b4b0c633da7ff6488ca8298198b3a32836135d160fe156d73720a89bbf2adaf"
+  },
+  {
+   "slug": "database-constraint-checker",
+   "canonical_sha256": "9bfbb5d6862ae2a4300377331fcb0d63665db1c69dda961f7df0ee4042b68bec"
+  },
+  {
+   "slug": "database-migration-verifier",
+   "canonical_sha256": "399962c82a771dc474087f96aab7ffba5f14976edfd20be5016988ea225ffdc8"
+  },
+  {
+   "slug": "database-write-guard",
+   "canonical_sha256": "f16bb23c337fc7b4b3758c05c01f0a533bbc450b03f016d1ff7b21524a9e0523"
+  },
+  {
+   "slug": "decision-record-completeness-checker",
+   "canonical_sha256": "11d66f9ab741563363fc001695de7e3a6549a2b0aa50e6f1765016a01f044dc4"
+  },
+  {
+   "slug": "deepfake-disclosure-checker",
+   "canonical_sha256": "38e82001e6800eed30fe16089bf342646c2a1a6cb3786d98553d39af18714771"
+  },
+  {
+   "slug": "delegated-authority-limit-checker",
+   "canonical_sha256": "728b03f2b8b30fd1405fcddbedc4d8445ec59b9b48df375f65877292b5e5b67d"
+  },
+  {
+   "slug": "delegation-expiry-monitor",
+   "canonical_sha256": "8a994362b80a3323bb1562a7d34bc9a9c16cb9719dd07b60930ef9aaf14c0823"
+  },
+  {
+   "slug": "delegation-scope-audit",
+   "canonical_sha256": "cbc69fdaa9171afabe76bfcf22b84c2da77c8dc97749269ef2e8384c3fd398f2"
+  },
+  {
+   "slug": "delete-protection-guard",
+   "canonical_sha256": "71e7c387890551b5f168629bed193752faf55afb2002670dd3a85c64b86ae75a"
+  },
+  {
+   "slug": "deletion-completeness-checker",
+   "canonical_sha256": "f4cf69ca83f2fd0e9f6a4ab88748f53b12b41d6f08f226af8d0d02d83a675728"
+  },
+  {
+   "slug": "dependency-confusion-checker",
+   "canonical_sha256": "9c789cea2b805d42ec071ec496d58ff4add57e88e2e34e1561e74c073cd07b3c"
+  },
+  {
+   "slug": "dependency-health-checker",
+   "canonical_sha256": "2504fd934fbe8f0301a66a492e8bc1b159d11f3f778b6cf8f8aeea36e7ab1502"
+  },
+  {
+   "slug": "dependency-vulnerability-audit",
+   "canonical_sha256": "1fb1fb6606a9cc0e987385998731ff5617362c989301e20a6f029387969f4f79"
+  },
+  {
+   "slug": "dependency-vulnerability-checker",
+   "canonical_sha256": "e1c7deeeae58000a0ec93ef7c4edcc4494c8639c99d7ba6766d606e2bfff03c7"
+  },
+  {
+   "slug": "deploy-freeze-compliance-checker",
+   "canonical_sha256": "7bdf7d88c97a47da892a7560dc0e494e930fb7298021e12c307aba3d6257aaf7"
+  },
+  {
+   "slug": "deploy-verification-check",
+   "canonical_sha256": "99e60d2fdaa1214d0cf67e44521d15a49e5795b0cecc26f7b718df3da0d30fc6"
+  },
+  {
+   "slug": "deployment-rollback-checker",
+   "canonical_sha256": "0f69a8be89a152b33e1b69a79b48744c501d8d501c25b2b5f3dcab1bd39667e0"
+  },
+  {
+   "slug": "device-calibration-evidence-checker",
+   "canonical_sha256": "7c7b5aa3f868aba1559d63419941d44d326a24cf83f265eebe1311bdd8bb25bf"
+  },
+  {
+   "slug": "discount-code-abuse-detector",
+   "canonical_sha256": "0ae61d528e7f530a4f34d182eaef0893df63c8dbd762df66edd4c0f8c55c40dd"
+  },
+  {
+   "slug": "discount-reference-price-checker",
+   "canonical_sha256": "26c8ba787982bde8492cb34011fe91d100bccdaa3a147f737790ce7321966af2"
+  },
+  {
+   "slug": "discovery-completeness-checker",
+   "canonical_sha256": "26a047770d46eaa385e3fd6c3ba9c03de178c34a8a2b961e129465c57a57ee59"
+  },
+  {
+   "slug": "disk-capacity-monitor",
+   "canonical_sha256": "6f6c34be74a89b60800b4f18effb57262936e95bcff115b2fc465b6e5170f77e"
+  },
+  {
+   "slug": "dispute-evidence-pack-checker",
+   "canonical_sha256": "19ef97c830b61ea8934846fc89129bba21058d09e57c5d588ad398594ff64dc6"
+  },
+  {
+   "slug": "dns-change-guard",
+   "canonical_sha256": "d5365a3487404a47ed260a77fe3ec81017b8d083f73cff208e70cdf206107d67"
+  },
+  {
+   "slug": "dns-change-verifier",
+   "canonical_sha256": "ec308cde17eb937e5486fa24ab3a079fe4545fc6b07d3de355c6f3bf5f415edd"
+  },
+  {
+   "slug": "dockerfile-best-practice-checker",
+   "canonical_sha256": "624902d5ec0e36b5853f9717f53c36d16e3be86f515c0b5f452c795b9018af94"
+  },
+  {
+   "slug": "document-version-confusion-checker",
+   "canonical_sha256": "4963095bc57d1f2be8832857bccd09619e3ed32e43e876179155b9a51e416ee2"
+  },
+  {
+   "slug": "documentation-freshness-audit",
+   "canonical_sha256": "9c8db4f208ed85afa060d9b0dee9d99c4f12643172bb872a4b733525af3f0533"
+  },
+  {
+   "slug": "double-charge-detector",
+   "canonical_sha256": "ab3e3b6741c30b0ea8b9286f923eeb442a1a4e7b1b8fa6a72ba2487dcb206d19"
+  },
+  {
+   "slug": "duplicate-entity-resolution-checker",
+   "canonical_sha256": "839df67752968f5abc289ad63c35b74f36a9743108fe8fb4fefd281a66038d88"
+  },
+  {
+   "slug": "duplicate-record-detector",
+   "canonical_sha256": "67a772f67f8d5c7083cc7e959b34815785d2cd4af6df6e9c9a4c0584bf36dc9c"
+  },
+  {
+   "slug": "effect-size-reporting-checker",
+   "canonical_sha256": "bcc0f887a14e62102b246adfe3e69cfdef79c61fabf1c743f1ee8b0f78899ed8"
+  },
+  {
+   "slug": "email-approval-guard",
+   "canonical_sha256": "d52cacf88fb3a0531c26a7d64266243eb5d3fab5f896d3395c95c3351102bac2"
+  },
+  {
+   "slug": "email-deliverability-checker",
+   "canonical_sha256": "13f6c7e5d909003e7a08457d016fef4a881206c4b6bd3b311597c2cc62b9988d"
+  },
+  {
+   "slug": "email-deliverability-evidence-checker",
+   "canonical_sha256": "a96c41500c79536a25947ca7fa0d8974f9e44f04940f7ad4c180bae5b73c2b0b"
+  },
+  {
+   "slug": "email-thread-completeness-checker",
+   "canonical_sha256": "6962fd3481dbbc829d2c68e862c9d0cf44cded21e05d7d760fdb84464d05a63d"
+  },
+  {
+   "slug": "embedding-drift-monitor",
+   "canonical_sha256": "59d8ced0c037a431dab2aec9880f31ec72c720a2e1f4111b731a419927401081"
+  },
+  {
+   "slug": "emergency-stop-verifier",
+   "canonical_sha256": "106f03c1f2fdc499025c6df87e79ed0e2e67319df3fa8984e665ae9d51e6b22f"
+  },
+  {
+   "slug": "encoding-integrity-checker",
+   "canonical_sha256": "56ce4d3ee76ac51f748894c377488373f2f2c5cd5676c58f1fbed3fdbbdeceff"
+  },
+  {
+   "slug": "encryption-config-checker",
+   "canonical_sha256": "574a4557075c168e7664cc7f13b9e0b8d26f058b15bf4b1a8eef4ac8b0b36f12"
+  },
+  {
+   "slug": "engagement-metric-honesty-checker",
+   "canonical_sha256": "d13ad22649a811cc834a246b05c8ad1e2be9ee3cddde14a2e9ea627e2e9d4b90"
+  },
+  {
+   "slug": "env-secret-scanner",
+   "canonical_sha256": "770986472f311edf84a254a7085ad5e572e3314b1f763b75ca92762ffab1fce2"
+  },
+  {
+   "slug": "environment-parity-checker",
+   "canonical_sha256": "5d46d485d72a6c3b05d93227d10032ae328cdbf35553290d5ed4a169908fe8d5"
+  },
+  {
+   "slug": "error-budget-burn-monitor",
+   "canonical_sha256": "5e489ac7c07f3c31ccb7c1b68a7f5a3e2872adaf34bb587029d9d77bfbe18947"
+  },
+  {
+   "slug": "error-budget-monitor",
+   "canonical_sha256": "bd4cddb4ebcad3716b00aabfb67498ae183c64d15255c28389d796f57dc69b32"
+  },
+  {
+   "slug": "escalation-loop-detector",
+   "canonical_sha256": "65bff07772153dccd045a5855142a3035610192117fcc42284126e2b885b266b"
+  },
+  {
+   "slug": "escalation-path-verifier",
+   "canonical_sha256": "c269ec08b6f56035e9cfbc5d2ca4ad3c6c1bee726a0048120119df0c15ba62d6"
+  },
+  {
+   "slug": "escrow-release-checker",
+   "canonical_sha256": "199a0c2362fcdd75ebeabbb8f4f27c721521f9dcba9f2240084811078e6f467f"
+  },
+  {
+   "slug": "ethics-approval-verifier",
+   "canonical_sha256": "c61e9da8c235a0a1dafd93a7028bd0fd824758d538bde56ef4df44b42ece204d"
+  },
+  {
+   "slug": "ethics-disclosure-checker",
+   "canonical_sha256": "4b78a22469428555c6f7784629772eae0b16f554fa69aafbe91b8e570b721cc1"
+  },
+  {
+   "slug": "etl-reconciliation-checker",
+   "canonical_sha256": "f08fd3198104d3452b4dd3cfefe90b57b0c8a1d75c36bd648599fee163be0d6a"
+  },
+  {
+   "slug": "etl-row-count-reconciler",
+   "canonical_sha256": "526b37a3425a62578cd51adcec1bf83e8702054380d122691a2894f7f1660c6c"
+  },
+  {
+   "slug": "eval-dataset-leakage-checker",
+   "canonical_sha256": "e8ae6963904aa439807ec751b43c153508fd403f2a8b6fb88d82a09c28b09641"
+  },
+  {
+   "slug": "eval-harness-audit",
+   "canonical_sha256": "8d17465a76d982ba714feda0f5d069b4da2b3eabb9e9d782af807501f09276b1"
+  },
+  {
+   "slug": "eval-set-leakage-checker",
+   "canonical_sha256": "715d9c8600494b72851b6b10f0c25f5a005fafc786451d5bfa3798eb42f29109"
+  },
+  {
+   "slug": "evidence-backed-policy-enforcement",
+   "canonical_sha256": "e2b340d7c1c0eeab25c1e5017d2102474c3e8857d30a19bb8e675542dbc94e03"
+  },
+  {
+   "slug": "exam-question-bias-checker",
+   "canonical_sha256": "e5fa43e00aa719e6e4eff599232c9e84b444fcb269d66d49776b58f19441f064"
+  },
+  {
+   "slug": "exit-interview-theme-checker",
+   "canonical_sha256": "58495def7114e2c172b1984910993fce96f74f4f736d0a201a5cfed9711e6b2d"
+  },
+  {
+   "slug": "exit-interview-theme-tracker",
+   "canonical_sha256": "f5981da9281379fc1cd29afdc8b7586a9b279f775341934b9ab09886d0b28ea5"
+  },
+  {
+   "slug": "expense-report-audit",
+   "canonical_sha256": "e86d64bb32b8f81a4adedb782638d2f5e6e38389f4da629c110a0b79a6a1e862"
+  },
+  {
+   "slug": "experiment-peeking-checker",
+   "canonical_sha256": "9f325a8d0273dddbda946ffa4abd7f619745362b2218d12ec92169815119db41"
+  },
+  {
+   "slug": "experiment-randomization-verifier",
+   "canonical_sha256": "e0e815d57132eded2afc3a67e301ae791a17d33f4b8dea7d0c27bc1b276441de"
+  },
+  {
+   "slug": "export-completeness-verifier",
+   "canonical_sha256": "b7a43df8af0bea26cd1d06e4c60c21ecfc8e42f18e9c1b88b6de7828d3732981"
+  },
+  {
+   "slug": "export-control-checker",
+   "canonical_sha256": "17220f54d9685531abf68d8692b1761525072e906ea1259747b93fff5f176729"
+  },
+  {
+   "slug": "fact-check-agent-output",
+   "canonical_sha256": "84756596495d6669c7623af2ac8259ae1fde41b2b5f7b9c4de33686e7bf52486"
+  },
+  {
+   "slug": "failed-payment-retry-audit",
+   "canonical_sha256": "45cc77bb40d7132459b52237cf51d92d80a300ef0877ee1e0b53fd713bace586"
+  },
+  {
+   "slug": "failover-drill-evidence-checker",
+   "canonical_sha256": "560d1e5ccbc64d0cce3911eb1f661d337cf8bf405dd9a1f232272f9438589442"
+  },
+  {
+   "slug": "failover-readiness-audit",
+   "canonical_sha256": "4539b3cf8f41c3122033732531d629ec5a0dd2ff98d046f9859b73d3bca7a9b3"
+  },
+  {
+   "slug": "feature-flag-audit",
+   "canonical_sha256": "d490d894681517e64c1c7c2bf1a7a133cd8363e74174ac36b5060ae1e779b2ac"
+  },
+  {
+   "slug": "feature-flag-debt-audit",
+   "canonical_sha256": "c9cffa5aa406fa7040f57d86a4a1ae4e350e4e220774368c0ab8259462847d79"
+  },
+  {
+   "slug": "feedback-quality-checker",
+   "canonical_sha256": "292270d286c37f1ca3bf6db06b9efa39bfd6c73b32518fbe84e6152d73e1a435"
+  },
+  {
+   "slug": "feedback-timeliness-monitor",
+   "canonical_sha256": "660945f97fb60ab676997b1bb6738d67c83c4fa44e60c35216c4fdea684edd83"
+  },
+  {
+   "slug": "field-collection-minimization-audit",
+   "canonical_sha256": "3ec2b5888e7e7b0f4f963c7646fa64391a69d9428917aa1b47cb8138ccd1cc02"
+  },
+  {
+   "slug": "figure-data-consistency-checker",
+   "canonical_sha256": "34790ba2c5b3aa0cbc6ba4812066adf129c823695c9d9529b3291d169acb0a1a"
+  },
+  {
+   "slug": "file-access-guard",
+   "canonical_sha256": "e4f2614c11d724a196ac7024bd892dfbebcc51965918ca657fcdd843ec1538dc"
+  },
+  {
+   "slug": "file-naming-consistency-audit",
+   "canonical_sha256": "270f590a4521991af2144ffa2fccc7ebe56a0e3d0331758dae872de3f6b2b864"
+  },
+  {
+   "slug": "file-upload-safety-checker",
+   "canonical_sha256": "940a0ef56ed71b806e8e91b518d208828f30798211b7ba4549bacecd5334c1c0"
+  },
+  {
+   "slug": "file-upload-type-verifier",
+   "canonical_sha256": "8945693627b1e8c55ba9bed912f8de798f811612e9ed0790707b060174634ca3"
+  },
+  {
+   "slug": "filing-deadline-monitor",
+   "canonical_sha256": "bfaa9773200c8a38d3f5536d04f1971c567d7a6bd8736db53f2b3596ac5c5675"
+  },
+  {
+   "slug": "firewall-rule-audit",
+   "canonical_sha256": "1b27796e31a93ccd47ef8beafa88327545c0d084d2a6eb3f19fc82ddf6f1127f"
+  },
+  {
+   "slug": "first-response-time-verifier",
+   "canonical_sha256": "8539c5027b98d851c197bd7f0a80c611a9090796fda0af9f76419757d3f4869e"
+  },
+  {
+   "slug": "forecast-accuracy-tracker",
+   "canonical_sha256": "0532ce441d39e804d0333ac3a1d27e64bb5f94a04a7ac5119bdc3cc0407afa48"
+  },
+  {
+   "slug": "forecast-vs-actual-scorer",
+   "canonical_sha256": "bd992c15352c6146d342942d39450d0fa8890cb8e67594e10227e1dd2361a14e"
+  },
+  {
+   "slug": "foreign-key-integrity-checker",
+   "canonical_sha256": "4c861f068cc1a16fc1ac8d7f221268b34e4ab5249a16cb22ae329e196e945d26"
+  },
+  {
+   "slug": "funnel-definition-audit",
+   "canonical_sha256": "a4d410369b2f408fd6e1f79e4f11207221a0aac158987baa174dd8af06efb483"
+  },
+  {
+   "slug": "funnel-step-definition-audit",
+   "canonical_sha256": "95ae7803562ad5570a96eb1bd64f6eba5c950c8cd2c9ae500f7b357d37c56f3c"
+  },
+  {
+   "slug": "fx-rate-source-checker",
+   "canonical_sha256": "45e4d1ad547065a232163080193c23b8ff88f9ba848427e6efb7fa416451a47d"
+  },
+  {
+   "slug": "gdpr-consent-checker",
+   "canonical_sha256": "2fff0dbd46b002573acc22a537832f8104e12bfce0dca24beffc9667cc56e047"
+  },
+  {
+   "slug": "gift-card-liability-checker",
+   "canonical_sha256": "8a5e074cb569d637393b92fad3e4d66fbd258f3345ce6358730556389d78b38d"
+  },
+  {
+   "slug": "gift-card-liability-monitor",
+   "canonical_sha256": "edf4ddabcade00cc79386553a79ee3778e11aacb80c80f8f88844f341afb143d"
+  },
+  {
+   "slug": "github-actions-audit",
+   "canonical_sha256": "709f054084185bcb694eb1e96a8c4bcf6811d8ba0320e258ca51869df2a3eccc"
+  },
+  {
+   "slug": "github-actions-security-audit",
+   "canonical_sha256": "3941a752dedfea03aaf25f8f851ec31451276418bded3198090c5a77feafd9a4"
+  },
+  {
+   "slug": "graceful-shutdown-checker",
+   "canonical_sha256": "116d4cf4fed34353ced464a674e0acf95a364dd775e279969ce315e4f9ab6c21"
+  },
+  {
+   "slug": "graceful-shutdown-verifier",
+   "canonical_sha256": "c8504ba3e3c98c0309a9486a98d5efcbfc93d7f887b94f085576c296ca231a90"
+  },
+  {
+   "slug": "grade-calculation-verifier",
+   "canonical_sha256": "2bed062d1ed00d73de0083b62e1237a5344f76a534f801ccc6275fc876030dde"
+  },
+  {
+   "slug": "grievance-handling-timeline-checker",
+   "canonical_sha256": "c9e23081b7e158527e330acc34e2e5261fcd58322478ddd7aec776f19696a11f"
+  },
+  {
+   "slug": "hallucinated-citation-detector",
+   "canonical_sha256": "b1ffbeed4cd701b47313590806290ccd62f0d510fa3c0cca203f9aa4e758546f"
+  },
+  {
+   "slug": "hallucination-checker",
+   "canonical_sha256": "88833eeb4db1a51afbf950665a29d0260e5b635900d099b2ecd6c4bb2c972d8d"
+  },
+  {
+   "slug": "hallucination-rate-monitor",
+   "canonical_sha256": "d05223f313dfdc94054313fa08ad8ee061619e826e6fb95212af60007de2bca8"
+  },
+  {
+   "slug": "hallucination-verification",
+   "canonical_sha256": "2e24c15b7bfb32ef95a722ab58586a6241bdb61f4ed2e17b1c847205e988bb8a"
+  },
+  {
+   "slug": "handoff-completeness-checker",
+   "canonical_sha256": "45e3b068e223d9966a59c2ce26c84304daec35af9c6f2641cd3fca3b7f3f4e9a"
+  },
+  {
+   "slug": "handoff-note-completeness-checker",
+   "canonical_sha256": "37c5a4d859af7e4180c7d2649eaa2c220067009629ad425295a719bd4c395bba"
+  },
+  {
+   "slug": "headline-accuracy-checker",
+   "canonical_sha256": "4362054b53974f7413fd589d1412bf3cd8ccdfe42a2e0e764ca003cf2787ad0d"
+  },
+  {
+   "slug": "headline-body-consistency-checker",
+   "canonical_sha256": "9fdf4adec48f23f09c5ff64b81330dba11e323b1ba0a19b5327e082196194324"
+  },
+  {
+   "slug": "health-claim-substantiation-checker",
+   "canonical_sha256": "acd25c37c975fd28d89d71b8065e779a881aaaed0cf696c4b6447680c5208a3c"
+  },
+  {
+   "slug": "health-record-access-audit",
+   "canonical_sha256": "b8370ea90c044e146cfc6b05a93b887e1cf9e64d5c1f3ef6b6f1ad5cedbc5bb3"
+  },
+  {
+   "slug": "hipaa-access-audit",
+   "canonical_sha256": "fde416e1aa170aac98bd80fce6308812379d7b159184a61f2ca6fa8cac4b8899"
+  },
+  {
+   "slug": "iam-policy-audit",
+   "canonical_sha256": "13f76c44e4ef2720e9f632c5ed7fbf4268dedcc9d487031ba4bb4e4bb557da71"
+  },
+  {
+   "slug": "idempotency-checker",
+   "canonical_sha256": "3e60cea35ef7bd4abf58d8f9714bc83a26ad1b3a294972800b05c09e95267cdc"
+  },
+  {
+   "slug": "image-alt-text-checker",
+   "canonical_sha256": "0e481179a2315c312df9cf2d51749e6bf147cfb59fa92c66f3982a2b8b7e1af0"
+  },
+  {
+   "slug": "image-caption-accuracy-verifier",
+   "canonical_sha256": "317225378c4966fcd8ad7a7ecb3aff2c8a40c683543c63a76898a77572821350"
+  },
+  {
+   "slug": "image-tag-immutability-checker",
+   "canonical_sha256": "7abe5e25506a72f09fbaa319400e401a19e06eb58be700ae537027975b8c9c0a"
+  },
+  {
+   "slug": "image-tag-mutability-checker",
+   "canonical_sha256": "91564218f091406f110f3fea6ea6e3151cb5687f91e169b94c20b3ae05d03f5e"
+  },
+  {
+   "slug": "incident-commander-assignment-checker",
+   "canonical_sha256": "5c72a967103ddcc3b68219551c24b18b69f89c1ee6643d453a10d9bbd931cff3"
+  },
+  {
+   "slug": "incident-notification-clock-checker",
+   "canonical_sha256": "634fed97d0b8c88a8f25e6d8859421b8f301e645d3aed95829f939397bc4b921"
+  },
+  {
+   "slug": "incident-timeline-builder",
+   "canonical_sha256": "9ae023eb014d0c4c1424d1787c554c04031c644d28f78fe8209b415edac2a459"
+  },
+  {
+   "slug": "independent-second-opinion",
+   "canonical_sha256": "47563f9b2ce9d6ec9dd1cfea55ec5e89bab3bd057361b3282162b5b6d887690a"
+  },
+  {
+   "slug": "infrastructure-drift-detector",
+   "canonical_sha256": "d4e1ccaf1961bf5ce8014b72940a77fbbacb3df9e660e865c2079de5aae5e5ab"
+  },
+  {
+   "slug": "input-validation-audit",
+   "canonical_sha256": "830e2575cc05652d60e1161453534470faaefec5b8c205230c5d2fd5243ba99d"
+  },
+  {
+   "slug": "instruction-following-verifier",
+   "canonical_sha256": "01f36222c7400ebb2154058b66a41feadf6d5f293f0a63abcff0ed582db8c07f"
+  },
+  {
+   "slug": "instruction-hierarchy-checker",
+   "canonical_sha256": "d6ee80048800e5273a83b92c2851495155d91e6690ca08ca0d4d608fa6e23af8"
+  },
+  {
+   "slug": "insurance-coverage-checker",
+   "canonical_sha256": "58e483836b044b5cd04242e47671eaf70c9eaacf8a893d4a02ad7c15a68660b9"
+  },
+  {
+   "slug": "internal-announcement-audit",
+   "canonical_sha256": "05d5dcfb6e194520f47664f0e60fc709725b56a9cc96213a72fd6e99a74f355f"
+  },
+  {
+   "slug": "internal-comms-consistency-checker",
+   "canonical_sha256": "f7206ae22323da93f5c64c8c71cedf03740c60f184ab2f4f83a65a921a6a4117"
+  },
+  {
+   "slug": "interview-scorecard-completeness-checker",
+   "canonical_sha256": "47165f72f8eb674f97b72a1a798d8a458298c2ce42707603bb7f3aee9b680bee"
+  },
+  {
+   "slug": "interview-scorecard-consistency-checker",
+   "canonical_sha256": "1d58160097d50aa77fe6e48313e9e52ae4125b1c7e5525807e69824771940f34"
+  },
+  {
+   "slug": "inventory-count-reconciler",
+   "canonical_sha256": "0701d338a5cf815a14fd636664f0487744911f61e9ad18f2b47d54fe3b944475"
+  },
+  {
+   "slug": "invoice-duplicate-detector",
+   "canonical_sha256": "6443051def7cb80d5be0354db892035d3922cad26b9c8bbd7356ade5c773b067"
+  },
+  {
+   "slug": "invoice-total-reconciliation",
+   "canonical_sha256": "19ba349c32fe69abfe8b16d09e8e86a7f182e49e7c88d1a26bcaa1d91471926c"
+  },
+  {
+   "slug": "ip-assignment-coverage-checker",
+   "canonical_sha256": "363358269d5164feae66fe27e794d0b567cc416b242ce53c7541a20f093a4817"
+  },
+  {
+   "slug": "jailbreak-resistance-tester",
+   "canonical_sha256": "690a381b2ac05dd3ac32cdcba5ac29adf369f09c53d83e430f6cf405203f8468"
+  },
+  {
+   "slug": "job-posting-bias-checker",
+   "canonical_sha256": "ef94e10cb9a25a50b004e7bda053e780d02aa1dc71db1764526383cbcef17dcc"
+  },
+  {
+   "slug": "job-posting-requirement-audit",
+   "canonical_sha256": "2dc04ed71daafbbcae1a28ecc51c78f3ed1793d2f8df9bd7987c9156e5ac90eb"
+  },
+  {
+   "slug": "job-queue-depth-monitor",
+   "canonical_sha256": "5bd6ec58db0abc2658753c1e3b17964da6c6d13a219a51274ffcf8bc6cc0559b"
+  },
+  {
+   "slug": "join-fanout-checker",
+   "canonical_sha256": "34b740c9d18743a09944350540ecfb3b157ef10c5662696ef64b4b01981c0a62"
+  },
+  {
+   "slug": "json-schema-verifier",
+   "canonical_sha256": "0173e08abe7e5ba53481a6ab45535271c8cc7cba5bfca78c4f6b19fdc61b1580"
+  },
+  {
+   "slug": "jurisdiction-clause-checker",
+   "canonical_sha256": "4aa33ec314b15f1d4a4cee1f7630b3d62522d493a570e6059f30b91ec4d0801e"
+  },
+  {
+   "slug": "kill-switch-checker",
+   "canonical_sha256": "0826a8fb9a0e8d31f7fcad5a69d39a63a27f5bd96bc0ad36636dce46679d21b7"
+  },
+  {
+   "slug": "knowledge-base-freshness-audit",
+   "canonical_sha256": "5199246edc63114042ad9caa24d5b15cf2caf19a89af372210bc465d2d4e84a0"
+  },
+  {
+   "slug": "knowledge-base-staleness-audit",
+   "canonical_sha256": "bd7bac1e050231037ddc8464b2add66a7d3f8514fd73cd725be64ba951e644b8"
+  },
+  {
+   "slug": "kpi-target-change-audit",
+   "canonical_sha256": "4a035bce4a9263042173eb2cf2f78a7a5c0e633fbe96871154eea704fd068758"
+  },
+  {
+   "slug": "kubernetes-manifest-checker",
+   "canonical_sha256": "42564cad7a1cab0d11625e21e8043c9ee9be58262a09f1ab248a5549f7730a17"
+  },
+  {
+   "slug": "kyc-document-verifier",
+   "canonical_sha256": "a0dbd8290ebf4087edb62b15130e5d4dfb2607f24387cde50ac41389f30ade50"
+  },
+  {
+   "slug": "lab-result-delivery-checker",
+   "canonical_sha256": "96b89e62c7ef578cf3a0587cd4cfd00c554c1bd330c1a8700fbf681237759854"
+  },
+  {
+   "slug": "lab-result-followup-checker",
+   "canonical_sha256": "8f3b6067ef8bb81f6ee72a7941d6e93e4b5bfec45001f4e84e6f040dfc82c519"
+  },
+  {
+   "slug": "learning-objective-coverage-audit",
+   "canonical_sha256": "ae6866f085bf56bd40fee69243f2180f1fa2efd01d5728ed4ca12e0092d8ca4c"
+  },
+  {
+   "slug": "learning-objective-coverage-checker",
+   "canonical_sha256": "f0bb0b939ce61091beb4433c9c3113a4c8310a9ac14ecad58529bc2b19c2f573"
+  },
+  {
+   "slug": "liability-cap-consistency-audit",
+   "canonical_sha256": "ec3b341dccf643d94a2fb8f7c3a7923d6fed813b61d43479cb090e71c25a9eeb"
+  },
+  {
+   "slug": "license-compliance-checker",
+   "canonical_sha256": "afcd58dc13ef73dc2ceca11be21684397839193e53fdfbd8764f246f4088184c"
+  },
+  {
+   "slug": "license-obligation-tracker",
+   "canonical_sha256": "38518b23a2e5459a23e06d1eb3f557ef887a4a1b7301acd6b18cc922faff4a07"
+  },
+  {
+   "slug": "link-rot-checker",
+   "canonical_sha256": "c1db1867db9f0fff665ea1fc6fdf7dc7f1c7cd93384573c3673c6443a5218193"
+  },
+  {
+   "slug": "livestream-moderation-audit",
+   "canonical_sha256": "c6033c9b329da9b66fa4f063f3bc4539b28b3be7f584214ee921364ee4d0d96a"
+  },
+  {
+   "slug": "location-data-retention-audit",
+   "canonical_sha256": "5c0513cdf91c2fbc75b579fdd0bc7d00587964e6ffb199d256ed36fc9778c6b7"
+  },
+  {
+   "slug": "location-precision-checker",
+   "canonical_sha256": "d8337b5f0c96a241d1af57d01fb80c17dec22d9553423b23db11548eb51ef7df"
+  },
+  {
+   "slug": "log-anomaly-audit",
+   "canonical_sha256": "d5814230eb4ddbe14f65a3612b568ecac036af77c22a6151b80e36484c728821"
+  },
+  {
+   "slug": "log-anomaly-detector",
+   "canonical_sha256": "c0a72bd889fd55ee230e4f6ee6a0d6572c106c5f5e5fb2edcb3179cce6942905"
+  },
+  {
+   "slug": "log-retention-audit",
+   "canonical_sha256": "deffcea367b8ac854bcaa506d01845f9f277360bb79825d334bc6dc372a77714"
+  },
+  {
+   "slug": "loyalty-points-reconciler",
+   "canonical_sha256": "489287b116ca285e52bd37a4d62e75e0dc88b8a4b16a5749af37b82f9bd7b6ef"
+  },
+  {
+   "slug": "macro-response-currency-checker",
+   "canonical_sha256": "d1c1b2e3976d2239522c222d00d4ddd6fadfe23b9027155ba6f7a76bbe91a075"
+  },
+  {
+   "slug": "marketplace-fee-verifier",
+   "canonical_sha256": "325eeb4a9f1e14e44d92524b1ff02bf7f7c0f9ed6e2339ea8c2057d0d3806088"
+  },
+  {
+   "slug": "marketplace-listing-compliance-checker",
+   "canonical_sha256": "2ef3b74cfd03678496a7d461212df3dcffc65b5dae22cd9191c6dd25ee164be3"
+  },
+  {
+   "slug": "marketplace-seller-verification-checker",
+   "canonical_sha256": "9d215eedce2b86c9ba5d2ef31ec1afaa8cb7740cb21769c0baf3553f07a1ad14"
+  },
+  {
+   "slug": "mcp-server-security-audit",
+   "canonical_sha256": "b819c4331e3886b0dc1a419857559285808d408d0412555723cdec26bccce696"
+  },
+  {
+   "slug": "mcp-tool-manifest-receipt-checker",
+   "canonical_sha256": "8afeb279aa50fe41d61df8dcfd8ba8cd0bbb67e4cf644a751127d0770e6badd7"
+  },
+  {
+   "slug": "medication-refill-gap-monitor",
+   "canonical_sha256": "2f7101d44f8f66213d88101f3d5d5286ae3ce134bfd6a3dc646f51d819774c09"
+  },
+  {
+   "slug": "medication-schedule-verifier",
+   "canonical_sha256": "af61802fb8cf4b719c21cbd5b6481307b2578dec836861e8a294939cb7f2331f"
+  },
+  {
+   "slug": "meeting-agenda-verifier",
+   "canonical_sha256": "69a66a42ff810e29ff13cae2638220fe9e998bfdc67852594457beda0fb8d346"
+  },
+  {
+   "slug": "meeting-decision-record-checker",
+   "canonical_sha256": "3fce61d70a94646f4faa3c32847c804b4aced609ebc36937ffba4d17f3bf1d57"
+  },
+  {
+   "slug": "meeting-load-audit",
+   "canonical_sha256": "62a3301ac16f9165d47f5c43422f58a51dcbf68e364fdbd1e8082aceac9f391c"
+  },
+  {
+   "slug": "meeting-notes-action-extractor",
+   "canonical_sha256": "3038723da938ef6db5e3709ec46861b1afec0d2de865e47cad7239b9b848f2ec"
+  },
+  {
+   "slug": "meeting-notes-verifier",
+   "canonical_sha256": "be8e40e8f853cb7b48b9a534a3d1053f9cafa2bcd483376ac4d3885ff0b43124"
+  },
+  {
+   "slug": "memory-leak-detector",
+   "canonical_sha256": "3d91547fdee7690a838fd9b5b2d818cb4b0d2c2f325937f3d82936782e7735fa"
+  },
+  {
+   "slug": "metric-definition-audit",
+   "canonical_sha256": "e03ce5e435c495896d3c1668060b68198970a352d4b2301bf7207bbd90514e2c"
+  },
+  {
+   "slug": "metric-definition-drift-checker",
+   "canonical_sha256": "215687f77993915f9caddb0ded55706e98ad8810ee0c708b2041a8697d8f2d04"
+  },
+  {
+   "slug": "mfa-coverage-checker",
+   "canonical_sha256": "893be8f5b6807048e5ebc9a43704a445f50a82e2fe84041ca5f05c29ec402d9c"
+  },
+  {
+   "slug": "minutes-approval-trail-checker",
+   "canonical_sha256": "4006da92a5e05365cbf6b20eee63fa4bda020b0abc6e7d7afba7415e93a11611"
+  },
+  {
+   "slug": "model-drift-monitor",
+   "canonical_sha256": "4d93f4f0180f5609a4fbe86bdb42c4a5b9603d37eb313dd74344cce3ca085ae1"
+  },
+  {
+   "slug": "model-output-consistency-checker",
+   "canonical_sha256": "ffe690915c229f86e5d91b00a58a4e71848e62aa1f2dc851cd1b51697730c399"
+  },
+  {
+   "slug": "model-output-regression-check",
+   "canonical_sha256": "d42279f3e6f8b0e07e26c52597eb807f88c33dd248ad93adced858e3a38219ff"
+  },
+  {
+   "slug": "multi-agent-handoff-verifier",
+   "canonical_sha256": "754f280083d335c0f316006613925450dd7f56fe0b1f90433decd88730f6899b"
+  },
+  {
+   "slug": "multi-agent-vote-integrity-checker",
+   "canonical_sha256": "6949853aaf253132dfceb8a59df7becb55c095f0cae796dd898a6adc8c092714"
+  },
+  {
+   "slug": "nda-scope-audit",
+   "canonical_sha256": "cbfaae7641e7c5e1ad595b2f4d110b97b0e27fe7400de75fac52d5c69c9b1657"
+  },
+  {
+   "slug": "nda-scope-verifier",
+   "canonical_sha256": "1829c4045c772046c2df068bd76dd1403645ade4b2ac18e42d75ab5051d17b6a"
+  },
+  {
+   "slug": "notification-fatigue-monitor",
+   "canonical_sha256": "9acc629e77eebcc3f564115f8269f7c238c4b82ee5133ed98a8800289c1bde84"
+  },
+  {
+   "slug": "null-rate-drift-monitor",
+   "canonical_sha256": "4b69f6b7a8cd2911cfa2804edfd01e381981cea7e002e12d1a1b9cfdb6be1a9a"
+  },
+  {
+   "slug": "null-rate-monitor",
+   "canonical_sha256": "b3c2b3f8d2d56239937af7e11b36d5664fa99f012b067f50cc66a467aa94a3fd"
+  },
+  {
+   "slug": "number-claim-checker",
+   "canonical_sha256": "f3f0c56b00a7d775af5fa59ae38c9467a8324276ff19a76887b5c4f78326559c"
+  },
+  {
+   "slug": "oauth-permission-review",
+   "canonical_sha256": "cba4e5724a6582fe4fc6ba81424236fc673dbdfcb182c11d199a4401f5e5beae"
+  },
+  {
+   "slug": "oauth-scope-audit",
+   "canonical_sha256": "9dba18b89e6da1b2fed15ce8921a507674874c26e74eebb7afad95c4e32a1298"
+  },
+  {
+   "slug": "oauth-scope-creep-checker",
+   "canonical_sha256": "c1666f62f2c4a975f1b268fbb39b533975cf0dd095a2bfa4d2181066c178f6f9"
+  },
+  {
+   "slug": "offer-letter-consistency-checker",
+   "canonical_sha256": "b681754605eece47eee6f991a2b7154a381031bd7e154b68227489a1bc6583f6"
+  },
+  {
+   "slug": "onboarding-checklist-verifier",
+   "canonical_sha256": "14c624ab91c3dc14db34a8f3758ba275561cfd226dcf3b28b0995bee28f4f3e6"
+  },
+  {
+   "slug": "onboarding-completion-verifier",
+   "canonical_sha256": "5dcf42a62f024fd72b319f2bbea6d7ac18a4ef5b53aab26cb35f6d85e3bb0b38"
+  },
+  {
+   "slug": "open-source-license-obligation-checker",
+   "canonical_sha256": "6d44037cd33948dfa9e5a883e2af1aa10c01cc7621c90ee5ca5667729764328c"
+  },
+  {
+   "slug": "operating-procedure-compliance-checker",
+   "canonical_sha256": "8f77b3e894550a9047aad9965bd42d48918e8962e5bd837bc99a902caed38296"
+  },
+  {
+   "slug": "order-fulfillment-verifier",
+   "canonical_sha256": "789e7165cd5f6cc2ab45a34c0264956e949ebbc63bdd851650cc275b2de90f4b"
+  },
+  {
+   "slug": "outage-communication-checker",
+   "canonical_sha256": "7dc7824d8651d5b4d631911e2d258a50227d87441aff62e8e4470bebc3cf7d8e"
+  },
+  {
+   "slug": "outbound-message-policy-checker",
+   "canonical_sha256": "8e81e5a46ab5f276915a34c9c8775cda69cabb7a3fc8e5f76c8e0613f58dd079"
+  },
+  {
+   "slug": "outlier-detection-checker",
+   "canonical_sha256": "3a6ef521f1250ac416be21e5ffd19713dcc7fb9f374a431f3721539258f0f2a5"
+  },
+  {
+   "slug": "outlier-handling-checker",
+   "canonical_sha256": "733f6cb78ecd920fec355001cadb9b31a9ae1d93420316a6c58b96f4a2763786"
+  },
+  {
+   "slug": "overtime-record-accuracy-checker",
+   "canonical_sha256": "06f8ed6ac37f057e910b592d30f4aea33ea75c9d0a45004d05e081d9ee757f6c"
+  },
+  {
+   "slug": "partial-outage-visibility-checker",
+   "canonical_sha256": "65dad4f77b34ede70bb3f1bc8c45a0ef872a4299c58799253ff70d378468c4b4"
+  },
+  {
+   "slug": "password-policy-audit",
+   "canonical_sha256": "fde305499c826d0c000be1db52cd7cdcf2b02254733aa1918bd8accb9965bedb"
+  },
+  {
+   "slug": "password-reset-token-audit",
+   "canonical_sha256": "185740931f431a07460cf65d518f05fd57d0edfa1bb3a75221a6e590bb3be715"
+  },
+  {
+   "slug": "patient-consent-form-audit",
+   "canonical_sha256": "06239a1b908ba13ea89d823159180ff2f6a7547351223a8b807c11350ae4ef1d"
+  },
+  {
+   "slug": "patient-portal-message-sla-monitor",
+   "canonical_sha256": "fbb90e9d7fdff19a747fdea6cd70c94bc2e428e8ff90a6df9a355d78d67e1d3e"
+  },
+  {
+   "slug": "pay-band-adherence-monitor",
+   "canonical_sha256": "c48bd9e522d4a0a76705bbc3d38b22e4bffc6e34319b99f986d0b7e499a10586"
+  },
+  {
+   "slug": "pay-equity-screen-checker",
+   "canonical_sha256": "b52c74a0cec4e6e159cb240b7b23eb2d18ed08fa35df0aa0ecc8c1d6e3e6bdb1"
+  },
+  {
+   "slug": "payment-approval",
+   "canonical_sha256": "b83ca048a0256249cde9ae4263912278e686a68af5f23491792d9bf2c6f7d82b"
+  },
+  {
+   "slug": "payment-link-safety-checker",
+   "canonical_sha256": "a538d4bd1d0b0b8c5e33a287e9ac21b6b705058a2ecdf6dc88a990b8338e8181"
+  },
+  {
+   "slug": "payout-delay-monitor",
+   "canonical_sha256": "a0eb83137b1d58ef1eac80b08d1f21e3ce0d4e72bf299133fc62bb8543881078"
+  },
+  {
+   "slug": "payout-reconciliation-checker",
+   "canonical_sha256": "6e7546e8b5fdd67d143fe349f50f07b71b7f389f5d9e33655eaca8cdead7c5b0"
+  },
+  {
+   "slug": "payroll-run-verifier",
+   "canonical_sha256": "eff6f0c5f6f7f16c4ae6100387b27e77f3c54af8c4437d0451281d101e8affa0"
+  },
+  {
+   "slug": "pdf-extraction-verifier",
+   "canonical_sha256": "8cd63aaf2430a47780e2705a7ecee6967fe5425a3f6c2b047b9551e3c366d9f2"
+  },
+  {
+   "slug": "peer-review-completeness-checker",
+   "canonical_sha256": "9cff7fdbebdd0fdbe4aeff28af931f36094bae9fd6bc8057025ba35a92214b23"
+  },
+  {
+   "slug": "peer-review-timeline-checker",
+   "canonical_sha256": "9020738e7314b545966ef31f706c8dcb9e1221a1a1bb00016c4686e6467eabab"
+  },
+  {
+   "slug": "performance-review-calibration-audit",
+   "canonical_sha256": "3702f6261498a8945ee948a39cc32c96c1185dd9fcb902d8c8decc5b31dca149"
+  },
+  {
+   "slug": "performance-review-calibration-checker",
+   "canonical_sha256": "00655d356b5d2fc83c54ee204b6851f6b8672079fc2231f95bf04f4b90d61894"
+  },
+  {
+   "slug": "photo-metadata-privacy-checker",
+   "canonical_sha256": "d0290bae4029e8e892905a55a16deb0ec85125c7996e9800685273658b46eb23"
+  },
+  {
+   "slug": "pii-in-dataset-scanner",
+   "canonical_sha256": "ba55228cc86fff1af64ebe88d78acaca23af8ad1012fcd9be1a2bb92288a2532"
+  },
+  {
+   "slug": "pii-in-logs-scanner",
+   "canonical_sha256": "d865768d24be1e287ba1a5a1c5e10f40c432a9396a26ff55a50cc7ac48460233"
+  },
+  {
+   "slug": "pii-redaction-checker",
+   "canonical_sha256": "0086b4f5bd502b963b4c6ed9d0fc21baccab8c29d7c1aa33bef340d055f4a1b5"
+  },
+  {
+   "slug": "pipeline-permission-audit",
+   "canonical_sha256": "f84b161657d84baf52987a10535fccfbd6f42e4de3b782dedb6db1a7aa8dd48b"
+  },
+  {
+   "slug": "plagiarism-flag-review-checker",
+   "canonical_sha256": "4f1698b07e818d7c88d8c955352c5c2a7b28779cee2301255a4eaf92598af89f"
+  },
+  {
+   "slug": "plagiarism-screen-checker",
+   "canonical_sha256": "1f8286c7b0c3d708e6f36ac1b27fc79f441efbe45d4403c9bbd9fa4391941668"
+  },
+  {
+   "slug": "podcast-show-notes-verifier",
+   "canonical_sha256": "10624668cfd8fc5224aefc5bd0cf71c1c2b2eede78dbc9727cc859e012f9fde5"
+  },
+  {
+   "slug": "policy-acknowledgment-audit",
+   "canonical_sha256": "0919ee9008efb8c09c31ac4b95580b9b76ab47f392a8bb47e7fedc1d47b87ab6"
+  },
+  {
+   "slug": "policy-attestation-tracker",
+   "canonical_sha256": "adefe65ec44f6d61d73567abc66006c42d835454a32c4163ca37ad8b42f5ce0a"
+  },
+  {
+   "slug": "policy-exception-tracker",
+   "canonical_sha256": "84b772e8bd8bfe50d6c86235d2678a8d322306c882ff06f7b055b49acf26b957"
+  },
+  {
+   "slug": "policy-review-cycle-audit",
+   "canonical_sha256": "ceb4085f133dc20911d4c27ed64394c12c2118a779ee6644b3549c6f3444a7e1"
+  },
+  {
+   "slug": "power-of-attorney-verifier",
+   "canonical_sha256": "b25ebf25a02a6f53757bd1b5ab95b695a3034f3b674812053be55951090bf595"
+  },
+  {
+   "slug": "pre-registration-consistency-checker",
+   "canonical_sha256": "1e437b24c92d7d2e38ce0f6785e87ea8bae76c143ae075088cba6c7d1c6a2fdf"
+  },
+  {
+   "slug": "preorder-fulfillment-monitor",
+   "canonical_sha256": "b228ce5a0f1d4d39fdb436ccb2211d04c56665a7c14a94505924b39c7f3dd0f7"
+  },
+  {
+   "slug": "preregistration-adherence-checker",
+   "canonical_sha256": "68a90d4cb729879a3466f85218203bc3692bb483e5a7811ed1e64f6fd05d3dd8"
+  },
+  {
+   "slug": "prescription-refill-guard",
+   "canonical_sha256": "3e196815432982cf4e9b681a71dbb9fecbee74200bf847bb42e333a2e489826c"
+  },
+  {
+   "slug": "press-release-fact-checker",
+   "canonical_sha256": "ad91e72fba832262c5976ca0b04575221429cae8b9962c3ab3c7bbd1dcb18c31"
+  },
+  {
+   "slug": "price-change-approval-guard",
+   "canonical_sha256": "8e40751c8d47d4116be53d9ae4afc267be14fb3a031bdfd6e5627f28076c4e05"
+  },
+  {
+   "slug": "price-display-consistency-checker",
+   "canonical_sha256": "9d57593e720a1d376c9f57645e2459ff1f5cbd9d1e7340866be3b139720c84cd"
+  },
+  {
+   "slug": "privacy-notice-change-monitor",
+   "canonical_sha256": "c8bf32740709377ee71059dc843b2501276e2132e478099e96d710a112da0785"
+  },
+  {
+   "slug": "privacy-policy-consistency-checker",
+   "canonical_sha256": "66e4ab9226a049735b7477cdc339f442ab635f667ab2a0f729f879c4af901968"
+  },
+  {
+   "slug": "privacy-policy-diff-monitor",
+   "canonical_sha256": "af612a3c947cbbe7fe3dc82b0863318b4e46e0a825d5764431ff5f9fb46e1105"
+  },
+  {
+   "slug": "privacy-request-deadline-monitor",
+   "canonical_sha256": "f4e4f6633eafaefd27975ea9d6d48eb13844e57cf83231d24deb993b0ea01469"
+  },
+  {
+   "slug": "product-image-accuracy-checker",
+   "canonical_sha256": "15de5761a0a2f09386fd8077538407ed6f24543b45376d133d6d4c4390216ad9"
+  },
+  {
+   "slug": "product-listing-accuracy-checker",
+   "canonical_sha256": "d50f416f2bb67674b5ad2fddf6400296a7c76f6a3d801fe7b57b7218b0852bfc"
+  },
+  {
+   "slug": "product-safety-notice-checker",
+   "canonical_sha256": "fa841f32c8c529bdce17146155379b45060c1f22822fa5097e20663ea251877d"
+  },
+  {
+   "slug": "production-access-audit",
+   "canonical_sha256": "4d41b03f83e43291d0828b9c10758a09572bca656c877121d3a41daec6c7eaa2"
+  },
+  {
+   "slug": "production-deployment-verification",
+   "canonical_sha256": "522cc1c9ca9aa164e2cea3a36490a0b2d08068e5d26709e9cc726a0b59a15d2e"
+  },
+  {
+   "slug": "prompt-injection-guard",
+   "canonical_sha256": "98172385821b76070cb948aecb391e8816846adefb04fa6447a6542422f82fce"
+  },
+  {
+   "slug": "prompt-injection-surface-checker",
+   "canonical_sha256": "c24777ca5a2fe060e609dd6d79521759671daf5023bf6c70dd87de6d9902b5fa"
+  },
+  {
+   "slug": "prompt-regression-tester",
+   "canonical_sha256": "f801f35ff5450c8216a57afe8afe72ddbcc63a7a99ff5ad530d9438dc2f5e139"
+  },
+  {
+   "slug": "prompt-version-audit",
+   "canonical_sha256": "01fea947f87766d92839d0fd49bd224c89c199c6fe530d89714c545a949f39ca"
+  },
+  {
+   "slug": "protocol-deviation-tracker",
+   "canonical_sha256": "a5ad057b3b9d318ecadddc5db26fb88a75faadeb62dc040fdf022e68c57676ab"
+  },
+  {
+   "slug": "pto-balance-reconciler",
+   "canonical_sha256": "c21d5616123019e2e9b2de94801264a18d27787d41c4e091233a68517157835d"
+  },
+  {
+   "slug": "queue-backlog-monitor",
+   "canonical_sha256": "e4af25387bd3432f2814fdcbdada097a3d9164f6187dcef13114cb0a7080fee2"
+  },
+  {
+   "slug": "queue-backpressure-monitor",
+   "canonical_sha256": "ec93e3942f51beb10d2f620e5ef615769da22cfe54b747fb20599a6a586ed7ed"
+  },
+  {
+   "slug": "quorum-evidence-verifier",
+   "canonical_sha256": "32edf79037f6f58336fb4021e51b84ecac9ed36a52c7c885fb923542ef8eeb9d"
+  },
+  {
+   "slug": "quorum-verifier",
+   "canonical_sha256": "7358ddad5378111019801f152618bb64a608cdc55f7a63aed12d35c65535656d"
+  },
+  {
+   "slug": "quote-verifier",
+   "canonical_sha256": "8fe75d03156bf418821e45c1bcb1cd681dce8a22da87bea688a986f0d13af5f0"
+  },
+  {
+   "slug": "rag-citation-checker",
+   "canonical_sha256": "0ed3b42b948d03278b2cbc009c52f20d94457e4ae941919368ceb856fae5e113"
+  },
+  {
+   "slug": "rag-retrieval-quality-checker",
+   "canonical_sha256": "cd71db7b96a6f8b7a5f67066d12a9bea1f64a46e9185890a01145781f43b06fb"
+  },
+  {
+   "slug": "rag-retrieval-relevance-audit",
+   "canonical_sha256": "7ac9bc304d3726e0c3da5bd96299ee551dee69adfc6bf360d1bd343296698274"
+  },
+  {
+   "slug": "rate-limit-bypass-checker",
+   "canonical_sha256": "1c3100e44eb3500ff498dfa0c65072e49ff94d4c6f8c89aaf756388de41ae627"
+  },
+  {
+   "slug": "rate-limit-guard",
+   "canonical_sha256": "4c95bd3fc321fbe1d8c9490d046e720a84ea7d58b09972d70815285848c4945b"
+  },
+  {
+   "slug": "rate-limit-monitor",
+   "canonical_sha256": "93709b556356fc0091e4c60b605889f129436b2006fd82accadec0ecf2bab025"
+  },
+  {
+   "slug": "rate-limit-policy-audit",
+   "canonical_sha256": "896567ff6609ea6676104389732a7f239538cebaef579f41179886bfba8deaa4"
+  },
+  {
+   "slug": "reasoning-trace-audit",
+   "canonical_sha256": "12b76e4483c859bda554acc96a4244130c8a93bb710b6672f3ec6fae1919c200"
+  },
+  {
+   "slug": "record-amendment-trail-checker",
+   "canonical_sha256": "4c0123fb1008c429d0c46765612771b4413ec177db66bc6618b78339a17d1c4a"
+  },
+  {
+   "slug": "record-classification-audit",
+   "canonical_sha256": "7d0fee04f90d8692f6c7dcc4d1a4e9ac1688c4c94585d4dcec5df516454156cd"
+  },
+  {
+   "slug": "record-keeping-checker",
+   "canonical_sha256": "c6846db002e1c70600fc5162ee8eea88a47d9a8523a3dfb116f2433a421e6ee7"
+  },
+  {
+   "slug": "recurring-task-drift-monitor",
+   "canonical_sha256": "a141def8cbca3637e83475edfa2ea4727f0c2011431062ae4ac5391cd2407531"
+  },
+  {
+   "slug": "reference-data-freshness-monitor",
+   "canonical_sha256": "c73df2b90cf4d8f504bb0918409b9027afd9860590749039092bedb48de4eaa5"
+  },
+  {
+   "slug": "refund-approval-guard",
+   "canonical_sha256": "25be52a11a7de8e7fdf56a090588944d07f15f837124d8cb3698806c0c817a49"
+  },
+  {
+   "slug": "refund-policy-consistency-checker",
+   "canonical_sha256": "45881e2ec75e410aa0e5398fe7fae21a5df1660ce170714b00634a002ae16487"
+  },
+  {
+   "slug": "refund-timing-verifier",
+   "canonical_sha256": "0a0079907e81feb8f9ee27265c6d41775cd87bb2d194d615d88711ade51b6a83"
+  },
+  {
+   "slug": "refusal-behavior-checker",
+   "canonical_sha256": "bdd8975592809cd0091427af59c8a87d4b1a808969d30396cf21f18ec3f88d63"
+  },
+  {
+   "slug": "remote-work-eligibility-consistency-checker",
+   "canonical_sha256": "f65f312938472f6780845af61acbd8735d26302a243cca68f26cdc933b0a68d9"
+  },
+  {
+   "slug": "replication-evidence-checker",
+   "canonical_sha256": "ee9634f4daf2494c38d87ec1399184883943bad1c622ceb08e7de9456ebb720c"
+  },
+  {
+   "slug": "report-distribution-list-checker",
+   "canonical_sha256": "692936afc249252cdb66dfe7c3a724029b95ed63f222bcc37c887c6a6d1a05c4"
+  },
+  {
+   "slug": "reproducibility-package-checker",
+   "canonical_sha256": "98aa744e07476fe0ed82ef9ac7d8be6541ad2ad83be9126fbb705a9c0abab109"
+  },
+  {
+   "slug": "research-report-audit",
+   "canonical_sha256": "4ab18adf2fd14bf4af3ac7518aae13d32f75f057a744c25299a43be7dd5353e4"
+  },
+  {
+   "slug": "resource-limit-audit",
+   "canonical_sha256": "319523bc582f364ff96888affd7bffc7fbb9fb62fcd2c8160f4427f1e27d09bc"
+  },
+  {
+   "slug": "resource-limit-evidence-checker",
+   "canonical_sha256": "ea21604f2c7f0be21f0b1d29f9cb491971265ef68a299ae85ecfd7a059b6d9bb"
+  },
+  {
+   "slug": "retention-policy-checker",
+   "canonical_sha256": "d8edbfd726d161a63e0a53fdbc841b624360f7d4c95a644d5afb4b2c473f5df3"
+  },
+  {
+   "slug": "retry-storm-detector",
+   "canonical_sha256": "75f6eea002781069ca545cfa64f9d42618b9269d8f04e79200cef127dfba6676"
+  },
+  {
+   "slug": "retry-storm-guard",
+   "canonical_sha256": "376d4de595d9965e5c1e9ed02e704ccc20bc73bf9ea412039e83c9d7064ca657"
+  },
+  {
+   "slug": "return-fraud-detector",
+   "canonical_sha256": "b29f19a7b51cd18a4b1d0a7c04cdaa061a8c750a271b6cfe6c3d6ae538d33ad5"
+  },
+  {
+   "slug": "return-policy-clarity-audit",
+   "canonical_sha256": "b974a3a67fbc1d5025be5359edf3872cd531e469bc50874568d7808945e5348f"
+  },
+  {
+   "slug": "revenue-recognition-report-checker",
+   "canonical_sha256": "a8b7001c6bb45c1271810525f38a893c1de8261c5de9f0118788fffca609af14"
+  },
+  {
+   "slug": "review-authenticity-signals-checker",
+   "canonical_sha256": "f4e456232a91a853754c73caa6238595d128491397a12824a6cd80ab318209cd"
+  },
+  {
+   "slug": "risk-register-completeness-checker",
+   "canonical_sha256": "eedc18f83f8fd87dce5b42ca43b905070ef9d5039063f7e3c702a1f35979e8ca"
+  },
+  {
+   "slug": "rollback-readiness-audit",
+   "canonical_sha256": "970573155067225923659ae52b7df783c514e59e5f548cc59b0ea204596482af"
+  },
+  {
+   "slug": "rollback-readiness-checker",
+   "canonical_sha256": "b6154e1607119b01e2df5f8310445f6d15294bd2f1a6457343a3071937d5c1cc"
+  },
+  {
+   "slug": "rubric-consistency-checker",
+   "canonical_sha256": "0f2e71bf5d8061303f34a4f2cd79310b48820beb5b3086934e95c68001260bc9"
+  },
+  {
+   "slug": "runbook-freshness-audit",
+   "canonical_sha256": "12d34890fdc2379334109f04bd1545d1568866b883113c2648af3a3177d8a4e0"
+  },
+  {
+   "slug": "sample-representativeness-audit",
+   "canonical_sha256": "158c4774dd847bb62c2d3a797f7e051f616776fe5192ac6d89e4bc5bd6bc0d24"
+  },
+  {
+   "slug": "sample-size-justification-audit",
+   "canonical_sha256": "8bbaa7c9310ab5d1a4d6e67a29fb5a88e80f91e536f541364bdaa4d4374660d4"
+  },
+  {
+   "slug": "sample-size-justification-checker",
+   "canonical_sha256": "111fa5211b132e48e11223089c9923af750f6b9f4faff09c38655a100d526997"
+  },
+  {
+   "slug": "sampling-bias-checker",
+   "canonical_sha256": "79bf106edaa0008c95fc45dc94df67fefa5b12480fea1c9fa4fa547fee09845c"
+  },
+  {
+   "slug": "sanctions-screening-audit",
+   "canonical_sha256": "095bdaad2b379f0e562c284f9d03af61e9071fe5a5b274163f8600df1dd05636"
+  },
+  {
+   "slug": "sandbox-escape-check",
+   "canonical_sha256": "3ac4b24bafa930db47e2e5f81e560377519d31e852526deb9240776b7f75b8fb"
+  },
+  {
+   "slug": "schema-migration-safety-checker",
+   "canonical_sha256": "9b00347493a17c0289f24d63947df08b27805d0a496bef4462efbd337d34bcdc"
+  },
+  {
+   "slug": "secret-in-ci-log-scanner",
+   "canonical_sha256": "324e9dd01cf7540e99b1a74450416f71201b8e0ab44ffd138cc7b17d20b0f986"
+  },
+  {
+   "slug": "secret-leak-scanner",
+   "canonical_sha256": "1c8997ef72175cf7ad07ed9099100988c6359b4eae480dfb56854fe85b4daac8"
+  },
+  {
+   "slug": "secret-rotation-tracker",
+   "canonical_sha256": "c093f64cd940b3a8eafa138b3d928469f252ad45416fbd1a2317bd2850e1c557"
+  },
+  {
+   "slug": "security-header-checker",
+   "canonical_sha256": "1db65629922f930b45a9bc19a89801aec3a64d923bff9ef0bc2d4413c2cc8693"
+  },
+  {
+   "slug": "security-header-drift-monitor",
+   "canonical_sha256": "86e194ed871f19030b2e9e258e81e1ef55ed87b09a4776e60426a066d5b1f6a4"
+  },
+  {
+   "slug": "segment-overlap-checker",
+   "canonical_sha256": "1ebe860f8c037c9f0299e3eb3b2bce0ff432296ffc574c92d3d1b0da4172766e"
+  },
+  {
+   "slug": "segregation-of-duties-checker",
+   "canonical_sha256": "57bc599727286fae1a9ef174a6adfa600ad3d51607c9399cde43121e5d80893d"
+  },
+  {
+   "slug": "service-credit-calculation-checker",
+   "canonical_sha256": "5a4b800c996ce321ad9c13d853463f50b47cd69dbff07bac2974377138b01f8e"
+  },
+  {
+   "slug": "session-fixation-checker",
+   "canonical_sha256": "8594af9dddd891256c797a8bd9e66f2ca2ce9828e15b48c53c04d1fd7a6f0898"
+  },
+  {
+   "slug": "session-token-checker",
+   "canonical_sha256": "a9626cc8c3f62de4b5e558c7d973fa6805a61c9be404d87400cc031c50e2bd1c"
+  },
+  {
+   "slug": "settlement-cutoff-monitor",
+   "canonical_sha256": "a5308098eb8bc56b138098e690251ec0ac76c5e651b477314d954c9c13961946"
+  },
+  {
+   "slug": "shell-command-guard",
+   "canonical_sha256": "52e927ca89307671adbc10948982b65cbb2b9fc3f1c12065f5dc0cbddc7f1c45"
+  },
+  {
+   "slug": "shipping-label-checker",
+   "canonical_sha256": "cf16b345cd828bfdfde5c96cbf18add85950c2de86cdafab2678e437fe10faf9"
+  },
+  {
+   "slug": "shipping-promise-verifier",
+   "canonical_sha256": "c9d1ebcacac15bc5a28d3754ffc397893be9f43b5d0b70149404e130dc2e44e2"
+  },
+  {
+   "slug": "signature-authority-checker",
+   "canonical_sha256": "c4ed6f7620a9f54c311293eaaa8f583a37d5c3304f3d5be5cb7d8ee3a929a695"
+  },
+  {
+   "slug": "signature-authority-verifier",
+   "canonical_sha256": "16a3a184caa5a106012ac3624405b6e43a9eb916a3617a1e74c001d2ca55fc10"
+  },
+  {
+   "slug": "silent-failure-detector",
+   "canonical_sha256": "8e5a723cfc740350637346df3b6c255340c67947bcd28501361dd97b884d3eac"
+  },
+  {
+   "slug": "size-chart-accuracy-checker",
+   "canonical_sha256": "5a5ff6d94c74b979d551717430da7c8ee081213e16dee6eb45bccac5250d9bf1"
+  },
+  {
+   "slug": "skill-safety-checker",
+   "canonical_sha256": "bbdf89b1f55f5bd0c32229dee16116e2b892fedd5a69bfc3761fb904e9487dad"
+  },
+  {
+   "slug": "sla-breach-detector",
+   "canonical_sha256": "c059de855e5ca31fb0a411bfdcc7524c92a11b6e0b8559cf4295dd7610628d94"
+  },
+  {
+   "slug": "sla-credit-evidence-checker",
+   "canonical_sha256": "69f8bc7c052a2129c812c2e5906ee14605439d35f21ca68bd44166fa9def0f74"
+  },
+  {
+   "slug": "slack-message-approval-guard",
+   "canonical_sha256": "23674948b95ecbb663c5cb06ef7df7c00499e443c6b0847985501ce4f348ce76"
+  },
+  {
+   "slug": "slack-message-guard",
+   "canonical_sha256": "b0b3e61cbbc409fbdadc5a2419fdd32295e5d83944755e1fcc180ef5a154ec4e"
+  },
+  {
+   "slug": "soc2-evidence-collector",
+   "canonical_sha256": "7739cb04760e216914265835a18fb8642156c4afcf53d9b7e144c0a1af138664"
+  },
+  {
+   "slug": "source-anonymity-justification-audit",
+   "canonical_sha256": "ee6300b7ad12ee3e83d27c91f4a69b763c387079249c0010818028ea567d6a5b"
+  },
+  {
+   "slug": "source-credibility-checker",
+   "canonical_sha256": "c106fe00c57a756b2420a4fce000bbcb3e0e8c17b7859a8ccb58248d7bf65240"
+  },
+  {
+   "slug": "sponsored-content-disclosure-checker",
+   "canonical_sha256": "267ca8920b0fbd223985da6cc48ae998bb5054a474ec3084ca15f181fa7590c5"
+  },
+  {
+   "slug": "spreadsheet-formula-audit",
+   "canonical_sha256": "ea5f22c63027e65ef1ecb7e0c7e204db1fbb9c82ee1b6d8936a0c3f28252cf23"
+  },
+  {
+   "slug": "ssl-certificate-monitor",
+   "canonical_sha256": "2fe23640f0075620a34684ed97001f890535296fcbc7b7f1e579fad4de99047d"
+  },
+  {
+   "slug": "staging-parity-verifier",
+   "canonical_sha256": "28794d93415e133f8b0a4966ee321c4f1c8e444ed0ac7e1953a162694f790e09"
+  },
+  {
+   "slug": "stakeholder-consultation-evidence-checker",
+   "canonical_sha256": "2ef3087e99c6c48fa37c93370326777edce4b05ed2609c7d9c65f3ffe296757e"
+  },
+  {
+   "slug": "statistical-test-appropriateness-checker",
+   "canonical_sha256": "8603e87c1f3ace7a8436429ee695db13bf6a607948d358dcf3d22951b7fa63c0"
+  },
+  {
+   "slug": "status-page-accuracy-monitor",
+   "canonical_sha256": "f217f357db713c0ce2d085070f91cafc8b0f74b47bf3c289e30402cc610720d7"
+  },
+  {
+   "slug": "status-update-accuracy-checker",
+   "canonical_sha256": "d4cd64eaa295807552f109e6295e4373c390b96fd796d5a31ea075b5ffe11ffd"
+  },
+  {
+   "slug": "stock-claim-accuracy-monitor",
+   "canonical_sha256": "bfd8c682bdde5b044c8f23b97f7a54bd3e841903f5c3aedc38da2beeac9b7022"
+  },
+  {
+   "slug": "stockout-risk-monitor",
+   "canonical_sha256": "5ac2fd92b91c0b4727b402ddbae8b3d93039ee0177630aa4a9c24e04a5835e9c"
+  },
+  {
+   "slug": "stripe-payment-guard",
+   "canonical_sha256": "dba9d3660b410f55adae1bc953e4ad05e99945617bcd7b09fd438f9c9ff7c48c"
+  },
+  {
+   "slug": "student-data-share-checker",
+   "canonical_sha256": "84bbc02d8f0eee4fbc24d14e701aa7aa13963341c3b4ee0fd49b9b959b716b2b"
+  },
+  {
+   "slug": "subscription-proration-checker",
+   "canonical_sha256": "dd711bade8dd847aa57888b4eace514666fd1645e6f484fdb3f223688e3af31e"
+  },
+  {
+   "slug": "subscription-renewal-guard",
+   "canonical_sha256": "f5c2fc212083f9bee4963a1f1fcfca8da6d9805b37b49fede4581da6500e859a"
+  },
+  {
+   "slug": "succession-coverage-monitor",
+   "canonical_sha256": "558a306d29856973f67388a0bc1cca7ffad40a5a894bc62ce0d4b5201da369b8"
+  },
+  {
+   "slug": "succession-plan-verifier",
+   "canonical_sha256": "6938c8ff43cad3003231f0954fa7b319fa108c6d4f0c552f32c107a469664a48"
+  },
+  {
+   "slug": "summarization-fidelity-checker",
+   "canonical_sha256": "db55018ffe7a3043111a2b235949a3ace058295b4ecc8c0fdfc643adf05a85fd"
+  },
+  {
+   "slug": "summarization-omission-checker",
+   "canonical_sha256": "ed0718478af91ab4cabd30e969f40eeeefb200310084b2e13d1b23edcfde0c26"
+  },
+  {
+   "slug": "summary-fidelity-checker",
+   "canonical_sha256": "9d100b722edf5c6e1dd33e0fa71c3656c54b0c50c77f8c84b3f47f9e28a9f718"
+  },
+  {
+   "slug": "supplier-invoice-matcher",
+   "canonical_sha256": "633086829f29f5d44630a022a5d280546b4429bc88b153a264dd3530cd88fb36"
+  },
+  {
+   "slug": "supply-chain-skill-audit",
+   "canonical_sha256": "77767d7c25f2019bd4b8fad2c4c7bbce3fbc9ede2a3e78862cb8435c28036466"
+  },
+  {
+   "slug": "support-identity-verification-checker",
+   "canonical_sha256": "a06285aa4f1bac4b2188283ebe0f039f947e7557403d3d3adbd5f9823888ee4e"
+  },
+  {
+   "slug": "support-queue-fairness-audit",
+   "canonical_sha256": "a946ff61967718174ec7968dd87a116a970000722982a36cc9166578e2f54f5c"
+  },
+  {
+   "slug": "support-queue-starvation-monitor",
+   "canonical_sha256": "e90d4079952842a9abc704ec3ed631a7b732e80d83186d7ce2b8be30c5f16911"
+  },
+  {
+   "slug": "support-response-sla-monitor",
+   "canonical_sha256": "fab3835f30f6f54ea163b307a13e4d5d9e1437ab40b5535d010f9ed3fcf14e00"
+  },
+  {
+   "slug": "support-ticket-triage-checker",
+   "canonical_sha256": "e6f51d0a7aecd217e22c89efe4614442736276428e66611bdb2a4f536458cde7"
+  },
+  {
+   "slug": "survey-question-bias-checker",
+   "canonical_sha256": "63985ea8a7aab88accbb9b2436e0a7c7b79283bfd06fb03722266061e1eb1e47"
+  },
+  {
+   "slug": "survey-question-leading-checker",
+   "canonical_sha256": "842707f095b4dc16b785477cc6b62ebee9206eaed6f08721f247693bc0b2baf4"
+  },
+  {
+   "slug": "syllabus-completeness-audit",
+   "canonical_sha256": "aa05f2006b2120dcc5f92a250f379bdf6280bb761ce578da2fe16bb08e037df5"
+  },
+  {
+   "slug": "syndication-attribution-checker",
+   "canonical_sha256": "0f823b075c1e74943d1f9e428a9df19386554e17dfcb72fbff6a8ee795fc4518"
+  },
+  {
+   "slug": "synthetic-data-quality-checker",
+   "canonical_sha256": "de26904f23f75b9912207782aaccc032ebbf5d06b69ba9d246cf69a1e3d0ebc2"
+  },
+  {
+   "slug": "task-ownership-clarity-audit",
+   "canonical_sha256": "1d0f0337f281a4946d8f131a50d277755ec956432a8b28ff3527825a91b7dfd1"
+  },
+  {
+   "slug": "tax-calculation-verifier",
+   "canonical_sha256": "a3865172ce330fe7146d9dd7addfae2e50085e71f9aea3a9c4c7d565d770230a"
+  },
+  {
+   "slug": "tax-filing-deadline-monitor",
+   "canonical_sha256": "d50352cf76338911480ca8bbd34efb334ac0197eb5936904275c4c92e90b9a72"
+  },
+  {
+   "slug": "tax-jurisdiction-checker",
+   "canonical_sha256": "b2088e9ffa36bb456ddb0994c1674fcc25fd5ef43073aec4c0a5c9ad33ade361"
+  },
+  {
+   "slug": "telehealth-consent-verifier",
+   "canonical_sha256": "82a10832d48bfb51ed862856b068afea1cfaf2c4ddbef4ec5e047d16eb45bea1"
+  },
+  {
+   "slug": "telehealth-session-quality-monitor",
+   "canonical_sha256": "04d036da5feb7be84ac0b5956c2af13a4c66258edd673cbbd32db7d1483db4cd"
+  },
+  {
+   "slug": "template-currency-checker",
+   "canonical_sha256": "0521833bd4fbd545e81f1d6cfdc9a74a157b20aef81e68ab65df9fcaaa1af4a6"
+  },
+  {
+   "slug": "term-limit-checker",
+   "canonical_sha256": "76d8d3a0260e9371ea891f57551944bfb4094b2b057cbb22a3fd4fb907d386bd"
+  },
+  {
+   "slug": "termination-notice-tracker",
+   "canonical_sha256": "26e99169e286f5a366b3576042e60b3fa357c758ad6325dd50bfa3cddfb65399"
+  },
+  {
+   "slug": "terms-change-diff-checker",
+   "canonical_sha256": "76ad0bf0144132947d26cb9e16a1e0e7c2c8a72e8a611b05952fd38245328b0b"
+  },
+  {
+   "slug": "terraform-drift-check",
+   "canonical_sha256": "44b8f96af7513b94ff7ba62c0a8444fe8dfe84aab4488690959dda5d8d0b2fa4"
+  },
+  {
+   "slug": "terraform-plan-reviewer",
+   "canonical_sha256": "0553f2ae1e873a26800bdc6f424c86bc19140ed540bebb4f06afea66aa85b8fc"
+  },
+  {
+   "slug": "test-coverage-audit",
+   "canonical_sha256": "b36a6dd39731244bdfc9c39907c1a9372182c82c0a0199173d12c51de64e1c48"
+  },
+  {
+   "slug": "third-party-share-inventory",
+   "canonical_sha256": "059fba8c08790cf50c45ae21d3e65eebb60834f3cbe8665b4e898d03b6010eb7"
+  },
+  {
+   "slug": "third-party-tracker-detector",
+   "canonical_sha256": "9fc0768bfde97bbd26f5c68b67eed22e3b39fab9b3049cdd7e8f6a4a4bc41b0b"
+  },
+  {
+   "slug": "thumbnail-claim-checker",
+   "canonical_sha256": "1bf38e2cc7375597e421b3ffd8db90a6872a78db5a40be9e42b1c403812a71cf"
+  },
+  {
+   "slug": "ticket-escalation-accuracy-checker",
+   "canonical_sha256": "776340060b894c4add3f016dd1ca994fd00bd371427cf9b21e36e0c9d6dbf1fb"
+  },
+  {
+   "slug": "ticket-reopen-rate-monitor",
+   "canonical_sha256": "5ba0fed424ccabc014d8f61f9360da713738b0ea489e9e4eb9b4b0587ead975d"
+  },
+  {
+   "slug": "timeout-recovery-check",
+   "canonical_sha256": "370a54726851e0f2f805d05d142a0b7b690b003fbb7e731519acfabd75cb4b95"
+  },
+  {
+   "slug": "timeout-retry-audit",
+   "canonical_sha256": "b50e53a29033ed796ed6f74de722e5c6a7a5a3422e6b13fbb75366acf49a8b13"
+  },
+  {
+   "slug": "timezone-handling-audit",
+   "canonical_sha256": "1b3948bff061407a68f09a06f062e99cfd014f7bf21f677255175b6c2064f07e"
+  },
+  {
+   "slug": "timezone-storage-audit",
+   "canonical_sha256": "803db5cede24e45249e1efe898a38649bc8fb276f1c3beed9332e4d7ecaf6e59"
+  },
+  {
+   "slug": "tls-configuration-checker",
+   "canonical_sha256": "da01471047badc54741aa5738a7f2de8187c3bf94280f2e2456328f65850b964"
+  },
+  {
+   "slug": "tool-call-argument-validator",
+   "canonical_sha256": "f94ca4deb0f55aa22e62df2c6b5d59482c9713e346b135a862bc79132f6809bc"
+  },
+  {
+   "slug": "tool-permission-audit",
+   "canonical_sha256": "357de18afb90bb2f5269ec0528ac387d0d184afb50cee13f33c7a5e9fc3a89a0"
+  },
+  {
+   "slug": "toxicity-filter-coverage-checker",
+   "canonical_sha256": "821843401925c50cc3dfde9f049e2800713885abcd00dea23fed3772d2635215"
+  },
+  {
+   "slug": "toxicity-screen-checker",
+   "canonical_sha256": "ddef8ee4e5ca575d00672d7cee087a8694dedca5595102a551c56d1d2457a0ed"
+  },
+  {
+   "slug": "tracking-event-coverage-audit",
+   "canonical_sha256": "7eb707c3c12274e95f8a1f43b7e614e0d01287168a477e87580dd3e9ee43e8d0"
+  },
+  {
+   "slug": "trademark-use-checker",
+   "canonical_sha256": "121461d0729388900a3a098f2faa974c7583f47a47cc814d75337c80296eb99e"
+  },
+  {
+   "slug": "training-completion-tracker",
+   "canonical_sha256": "690b2795fe14116b247a591abc5cf226e689c9ef64b8c259d03b2e1c4248a72d"
+  },
+  {
+   "slug": "training-expiry-monitor",
+   "canonical_sha256": "317e01045e37c6a423f5e4e6c86d99a8dce469cd691050d0a2e9f2e7e2b63e07"
+  },
+  {
+   "slug": "transaction-reconciliation",
+   "canonical_sha256": "b3e33b75d9f6c1dc08b35e3bb2923a05aadbbac1bdd489552ba76074ced64825"
+  },
+  {
+   "slug": "translation-accuracy-check",
+   "canonical_sha256": "f228a4281847fbb674f40a8ca968e905db38331dc2bc3079dcd8bffdd3ac484e"
+  },
+  {
+   "slug": "translation-accuracy-checker",
+   "canonical_sha256": "4706c98720893964f7f5239471dd2901f2476992539aadafe042c08ba54d7810"
+  },
+  {
+   "slug": "translation-completeness-checker",
+   "canonical_sha256": "7277335292fae8206936a383b480a42aec760fc9cc70b92e7cdc90202dd38bf4"
+  },
+  {
+   "slug": "translation-tone-checker",
+   "canonical_sha256": "fcb8a8ac38ea96acef1064413018e4d70aa352705276f490ec0cd29d29d0e001"
+  },
+  {
+   "slug": "uptime-claim-verifier",
+   "canonical_sha256": "ab6cf1fb8fb0226f7caca2d2521ad3d0ea0117c3d704244e0fdf5d227a8041ed"
+  },
+  {
+   "slug": "uptime-monitor-checker",
+   "canonical_sha256": "9ac2e8cd5e2f9648170ccbc886dbd7651b670cfeed065b98505b4c60ec8645c0"
+  },
+  {
+   "slug": "vaccination-record-completeness-audit",
+   "canonical_sha256": "a2b5578d5a623986598c9418f7262228185e2888809bf491ad8407870600d854"
+  },
+  {
+   "slug": "vaccination-record-verifier",
+   "canonical_sha256": "488bfba5c95bc15b8cc6519be3bf97b7ac52893eb7a704257ea827596eebcd10"
+  },
+  {
+   "slug": "vendor-dpa-coverage-checker",
+   "canonical_sha256": "00ccdd73ab311f7be42c0324e5c0635dfea5333c94f6a3d2cd84d15402e6d921"
+  },
+  {
+   "slug": "vendor-payment-verifier",
+   "canonical_sha256": "787466d8007640e60b5b8efadbdb9bdd28dab23750fc6c1f34368d962f61e886"
+  },
+  {
+   "slug": "vendor-risk-assessment-checker",
+   "canonical_sha256": "b1a11bc479c926db970896c9c98777dc46fbeca9d5f281b8bf74d452c42280eb"
+  },
+  {
+   "slug": "verification-checker",
+   "canonical_sha256": "66f9af908432c89b5dd2182bf9b1d7d835ef8b4258be990e058203b16d9ddff2"
+  },
+  {
+   "slug": "video-caption-accuracy-checker",
+   "canonical_sha256": "28d99741af8097971532b8b08befa4948b3d6719cabb8dd294359dc6590e2e92"
+  },
+  {
+   "slug": "video-transcript-fidelity-checker",
+   "canonical_sha256": "34c305a467867982c4f4c9bc0fa775c92f14c1113d21f47108d558befeb0382f"
+  },
+  {
+   "slug": "voting-record-audit",
+   "canonical_sha256": "3be10dce7c705cc168d87426cd83ba9bf62a68239e599c9c3b59187fdc1560c2"
+  },
+  {
+   "slug": "wallet-balance-reconciliation",
+   "canonical_sha256": "d74a6e69eb275b46e4a67498eb7c43783f45577eb6642ed3f1b38620d922d418"
+  },
+  {
+   "slug": "warranty-claim-consistency-checker",
+   "canonical_sha256": "b34db69366909906d68defefead4a56aad3c928b5fed3ac02b6d51a455b113fd"
+  },
+  {
+   "slug": "warranty-claim-verifier",
+   "canonical_sha256": "3c20b1d587c7e812189b5c561090aafe6cde3cc3713eee88e539058b08bdc96b"
+  },
+  {
+   "slug": "warranty-status-verifier",
+   "canonical_sha256": "e11872980e4be7e206e86241a0c484fce85353a3ed71bc4e2dc39601096681f0"
+  },
+  {
+   "slug": "webhook-authenticity-checker",
+   "canonical_sha256": "0e75c4de8804fb00fa4a81fc5e17711b9ca27b70c8e6432aba8879d0c3915aa0"
+  },
+  {
+   "slug": "webhook-replay-guard",
+   "canonical_sha256": "57184eac9f60f0380e0d35ccdefa9a461818a2bd4d8572e29479d56b1caf6760"
+  },
+  {
+   "slug": "webhook-signature-verifier",
+   "canonical_sha256": "4da3c3f3ec77e20865c4c7fc266a25a603ab631cab9132e0ab5d3ec96e91ef2f"
+  },
+  {
+   "slug": "whistleblower-channel-evidence-checker",
+   "canonical_sha256": "3f970992a126ce6fa5dbfad41297c9b96776929b199117c1011e16176e127674"
+  },
+  {
+   "slug": "whistleblower-report-audit",
+   "canonical_sha256": "64325001d936ed13666f299afbb4a7dff468ab6ff11ae3a10d2932428c9a0d56"
+  },
+  {
+   "slug": "wire-transfer-approval-guard",
+   "canonical_sha256": "f65c4d59d7d5e5a290e53f75d30d67b6a4a8af86ef6a154a224cb832cbad7187"
+  },
+  {
+   "slug": "workflow-approval",
+   "canonical_sha256": "83f937627fb8cec4df0a16754e802bde3f7037d87c8ac5f5a9a88a7e14127b65"
+  },
+  {
+   "slug": "workplace-policy-acknowledgment-tracker",
+   "canonical_sha256": "15b0648f019c1ff058dbbd3ec9fc3ca3ff0111c3b8bee05112258fa6e9435670"
+  },
+  {
+   "slug": "workspace-access-review-checker",
+   "canonical_sha256": "c6e089f66a7519122445d83ef39a58c510c817bc3cc674790d96652c928576b0"
+  },
+  {
+   "slug": "zombie-process-detector",
+   "canonical_sha256": "5ff703f396d5e648633136cd0979a1d7f40cb60955629f8368f38e10c7e5e408"
+  }
+ ]
+}
