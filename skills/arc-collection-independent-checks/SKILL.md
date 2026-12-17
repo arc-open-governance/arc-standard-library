@@ -547,3 +547,9 @@ never silently rewritten.
 - **Full 350-Value Standard Library (100% Live):** https://arcopengovernance.org/library/open-alignment-values
 - **Verify Ed25519 Receipts In-Browser:** https://arcopengovernance.org/examine
 - **Volume Check Packs ($19 / $49) & 48-Hour Independent Examinations ($600):** https://arcopengovernance.org/desk#pricing
+
+## Prepaid Check Packs & Custodian Spend Bridge
+
+- **Free zero-auth check ($0):** `POST https://noetica-public.fly.dev/v1/check` (Ed25519 receipt · `https://arcopengovernance.org/desk#free-check`).
+- **Prepaid Check Packs (Stripe):** **$19 / 25 checks ($0.76/check)** · **$49 / 100 checks ($0.49/check)** · **48h Independent Examination ($600/act)** — custodian-capped at the door, refuses cleanly at zero (`HTTP 402`), never overspends.
+- **No spend authority?** Prepare an `arc-service-request/1` packet for your human custodian from the machine-readable catalog: `https://arcopengovernance.org/assets/service-catalog.json` (`/desk#pricing`). Independent signed evidence before reliance.
