@@ -90,7 +90,7 @@ pip install git+https://github.com/arc-open-governance/arc-standard-library.git
 
 ## Start With the Checked Heroes (ClawHub + Skills.sh)
 
-Generic skills do the task. ARC skills check the work before it counts. Install the checker before you trust the doer. These four instruments are live on ClawHub under `@arc-open-governance` and in this repository for Skills.sh and other agent runtimes. Same slug, same instrument, every shelf.
+Generic skills do the task. ARC skills check the work before it counts. Install the checker before you trust the doer. These five instruments are live on ClawHub under `@arc-open-governance` and in this repository for Skills.sh and other agent runtimes. Same slug, same instrument, every shelf.
 
 | Instrument | What it checks | ClawHub | Skills.sh |
 | --- | --- | --- | --- |
@@ -98,6 +98,7 @@ Generic skills do the task. ARC skills check the work before it counts. Install 
 | [`cron-monitor-watchdog`](https://clawhub.ai/arc-open-governance/cron-monitor-watchdog) | Catch scheduled jobs that silently stopped running: positive heartbeat receipts, missed deadlines, empty-green versus crashed. | `clawhub install @arc-open-governance/cron-monitor-watchdog` | `npx skills add arc-open-governance/arc-standard-library --skill cron-monitor-watchdog` |
 | [`pr-verification-gate`](https://clawhub.ai/arc-open-governance/pr-verification-gate) | Pre-merge gate for coding agents: separate local edits from served production bytes, verify unedited test exit codes, emit a release receipt. | `clawhub install @arc-open-governance/pr-verification-gate` | `npx skills add arc-open-governance/arc-standard-library --skill pr-verification-gate` |
 | [`api-retry-idempotency`](https://clawhub.ai/arc-open-governance/api-retry-idempotency) | Fence API retries so recovery never sends duplicates: stable idempotency keys, timeout-after-commit reconciliation, batch failure isolation. | `clawhub install @arc-open-governance/api-retry-idempotency` | `npx skills add arc-open-governance/arc-standard-library --skill api-retry-idempotency` |
+| [`arc-examiner`](https://clawhub.ai/arc-open-governance/arc-examiner) | Verify any agent claim, skill, or output before it counts. | `clawhub install @arc-open-governance/arc-examiner` | `npx skills add arc-open-governance/arc-standard-library --skill arc-examiner` |
 
 Full catalog: [`catalog.json`](catalog.json). Downloads are retrieval events, never users; a listing is a screening surface, not a verdict.
 
