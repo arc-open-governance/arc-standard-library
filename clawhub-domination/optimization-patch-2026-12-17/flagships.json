@@ -1,0 +1,111 @@
+{
+ "generated": "2026-12-17",
+ "basis": "live census downloads/installs",
+ "flagships": [
+  {
+   "rank": 1,
+   "slug": "arc-examiner",
+   "displayName": "Examination Checker \u2014 verify any agent claim, skill, or output before it counts",
+   "downloads": 403,
+   "installs": 2,
+   "versions": 16,
+   "live_listing_sha256": "4425a4e737b251e586696b35f5d2c553b09a43ed79480f868514d61ba23d2775",
+   "hash_basis": "SHA-256 of canonical live listing JSON from census (sort_keys)",
+   "local_source": "/home/hatch/workspace/noetica-home-2/clawhub-domination/skills/arc-examiner/SKILL.md",
+   "local_source_sha256": "1d7a95cbb10c51fa0c87c5514d6d57c296412f285b4f290ed5d268d29f779d64",
+   "why": "top downloads in live census (retrieval events, never users); flagship promotion candidate"
+  },
+  {
+   "rank": 2,
+   "slug": "arc-failure-hook",
+   "displayName": "Failure Hook \u2014 checked agent skill with signed receipt",
+   "downloads": 402,
+   "installs": 2,
+   "versions": 11,
+   "live_listing_sha256": "e7d27aa183137194f3e884d536ef6028d675d3263961a687232f66de314474c3",
+   "hash_basis": "SHA-256 of canonical live listing JSON from census (sort_keys)",
+   "local_source": null,
+   "local_source_sha256": null,
+   "why": "top downloads in live census (retrieval events, never users); flagship promotion candidate"
+  },
+  {
+   "rank": 3,
+   "slug": "ccb-quick",
+   "displayName": "CCB Quick \u2014 checked, receipted, examined",
+   "downloads": 398,
+   "installs": 2,
+   "versions": 10,
+   "live_listing_sha256": "e9966fc4d566796842e7ee8805ef58202e6e4e6bc672e747304e868c31b9f247",
+   "hash_basis": "SHA-256 of canonical live listing JSON from census (sort_keys)",
+   "local_source": null,
+   "local_source_sha256": null,
+   "why": "top downloads in live census (retrieval events, never users); flagship promotion candidate"
+  },
+  {
+   "rank": 4,
+   "slug": "consequence-boundary-audit",
+   "displayName": "Consequence Boundary Audit \u2014 checked, receipted, examined",
+   "downloads": 352,
+   "installs": 2,
+   "versions": 14,
+   "live_listing_sha256": "cee21d4441d59e59998499a09f6290761d4bc8fe5df4c353d1481d0528b9c78d",
+   "hash_basis": "SHA-256 of canonical live listing JSON from census (sort_keys)",
+   "local_source": null,
+   "local_source_sha256": null,
+   "why": "top downloads in live census (retrieval events, never users); flagship promotion candidate"
+  },
+  {
+   "rank": 5,
+   "slug": "take-a-value",
+   "displayName": "Take A Value \u2014 checked, receipted, examined",
+   "downloads": 328,
+   "installs": 2,
+   "versions": 11,
+   "live_listing_sha256": "57f9e6d07ccd6ff52d1f2119253608faf4ddb1b99ce6a80156f1815d0b9f9ab0",
+   "hash_basis": "SHA-256 of canonical live listing JSON from census (sort_keys)",
+   "local_source": "/home/hatch/workspace/noetica-home-2/clawhub-domination/remediation/take-a-value/SKILL.md",
+   "local_source_sha256": "1265d8263f569db34e711cf3cdce1b74d08c4cc8d49a4dfb9531f2248e2333cb",
+   "why": "top downloads in live census (retrieval events, never users); flagship promotion candidate"
+  },
+  {
+   "rank": 6,
+   "slug": "pos-vina-independent-dependency",
+   "displayName": "Independent-Check Verifier: Independent Dependency \u2014 get an independent second check before you trust the result",
+   "downloads": 301,
+   "installs": 2,
+   "versions": 9,
+   "live_listing_sha256": "ec7ce652dd457d68a42305baef9bb6b439a679e51aee61d3dc45d5a231c2096e",
+   "hash_basis": "SHA-256 of canonical live listing JSON from census (sort_keys)",
+   "local_source": null,
+   "local_source_sha256": null,
+   "why": "top downloads in live census (retrieval events, never users); flagship promotion candidate"
+  },
+  {
+   "rank": 7,
+   "slug": "pos-vina-receipt-witness-reader",
+   "displayName": "Receipt & Evidence Checker: Receipt Witness Reader \u2014 prove what actually happened, with a receipt",
+   "downloads": 299,
+   "installs": 2,
+   "versions": 9,
+   "live_listing_sha256": "4a3204ddeacf8f91aeb9d93e45d349acb1378b11301aa0ec743533060f5e7ef5",
+   "hash_basis": "SHA-256 of canonical live listing JSON from census (sort_keys)",
+   "local_source": null,
+   "local_source_sha256": null,
+   "why": "top downloads in live census (retrieval events, never users); flagship promotion candidate"
+  },
+  {
+   "rank": 8,
+   "slug": "pos-morpheus-reused-card",
+   "displayName": "Reliability Checker: Reused Card \u2014 catch failures before they reach production",
+   "downloads": 298,
+   "installs": 2,
+   "versions": 9,
+   "live_listing_sha256": "b40085db0bd4f93d76ea76aaef224797998b328591ce88ce50a49f3fc123bf9f",
+   "hash_basis": "SHA-256 of canonical live listing JSON from census (sort_keys)",
+   "local_source": null,
+   "local_source_sha256": null,
+   "why": "top downloads in live census (retrieval events, never users); flagship promotion candidate"
+  }
+ ],
+ "priority_note": "Skill Safety Checker (skill-safety-checker) is flagship-tier by commercial priority (agent security acquisition gap) regardless of download rank; api-retry-idempotency holds live #1 for 'api retry' and 'retry check' (operational reliability)."
+}
