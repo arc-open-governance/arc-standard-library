@@ -1,14 +1,23 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.arc-open-governance/arc-examiner",
-  "title": "ARC Open Governance",
-  "description": "Zero-auth MCP server for agent examination and Ed25519 receipts: 199 ARC Standard Library skills, 816 canonical packages via arc_standard_library retrieval.",
-  "version": "0.1.2",
+  "title": "ARC Check",
+  "description": "Check agent work before you trust it: free check, signed receipts, standing. Remote, zero-auth.",
+  "version": "0.2.0",
+  "websiteUrl": "https://arcopengovernance.org/for-agents",
   "repository": {
     "url": "https://github.com/arc-open-governance/arc-standard-library",
     "source": "github"
   },
-  "websiteUrl": "https://arcopengovernance.org/library/shelf",
+  "icons": [
+    {
+      "src": "https://arcopengovernance.org/assets/arc-os-icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",

@@ -1,0 +1,39 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.recursive-settlement/arc-values",
+  "title": "ARC Open Alignment Values",
+  "description": "Fetch open alignment values by id or failure family: digest-pinned precedent, signed receipts.",
+  "version": "0.2.1",
+  "websiteUrl": "https://arcopengovernance.org/for-agents",
+  "icons": [
+    {
+      "src": "https://arcopengovernance.org/assets/arc-os-icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "arc-integrations",
+      "version": "0.2.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "-m",
+          "valueHint": "-m"
+        },
+        {
+          "type": "positional",
+          "value": "arc_integrations.mcp_server",
+          "valueHint": "arc_integrations.mcp_server"
+        }
+      ]
+    }
+  ]
+}
