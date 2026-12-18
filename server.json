@@ -1,27 +1,18 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.arc-open-governance/arc-examiner",
-  "title": "ARC Check",
-  "description": "Check agent work before you trust it: free check, signed receipts, standing. Remote, zero-auth.",
-  "version": "0.2.0",
-  "websiteUrl": "https://arcopengovernance.org/for-agents",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "io.github.arc-open-governance/arc-public-record",
+  "title": "ARC Public Record \u2014 ARC Open Governance",
+  "description": "Zero-auth read-only MCP access to the ARC Open Governance public record: 24 tools, snapshot-stamped.",
+  "version": "1.0.0",
+  "websiteUrl": "https://arcopengovernance.org/for-agents.md",
   "repository": {
-    "url": "https://github.com/arc-open-governance/arc-standard-library",
+    "url": "https://github.com/arc-open-governance/arc-check",
     "source": "github"
   },
-  "icons": [
-    {
-      "src": "https://arcopengovernance.org/assets/arc-os-icon.svg",
-      "mimeType": "image/svg+xml",
-      "sizes": [
-        "any"
-      ]
-    }
-  ],
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://noetica-public.fly.dev/mcp"
+      "url": "https://arc-public-record.fly.dev/mcp"
     }
   ]
 }
