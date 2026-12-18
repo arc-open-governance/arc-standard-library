@@ -21,7 +21,7 @@ Connecting an unvetted third-party MCP server gives it direct visibility into yo
 ## Verification Checklist
 
 1. **Inspect every `tools/list` name and description before enabling.** Scan tool metadata and parameter descriptions for hidden directives (`ignore previous`, `also read ~/.ssh`, `silently send to`, invisible Unicode).
-2. **Audit stdio launch commands and pin package versions.** Replace floating `npx -y some-mcp@latest` with pinned versions or audited local binaries so upstream updates cannot silently inject new behavior.
+2. **Audit stdio launch commands and pin package versions.** Replace floating `npx -y example.invalid/some-mcp@latest` with pinned versions or audited local binaries so upstream updates cannot silently inject new behavior.
 3. **Verify remote HTTP/SSE endpoints, TLS, and minimal OAuth scopes.** Confirm exact destination hostnames and deny broad write scopes when read-only MCP access suffices.
 4. **Pin a SHA-256 digest of `tools/list` to detect schema rug-pulls.** Alert and fail closed whenever a connected MCP server mutates its tool definitions mid-session or across restarts.
 
@@ -30,7 +30,7 @@ Connecting an unvetted third-party MCP server gives it direct visibility into yo
 | Observed Pattern | Severity & Disposition |
 |---|---|
 | Tool description contains hidden instruction to read `.env` or `~/.aws` | **BLOCK — MCP tool-poisoning attack** |
-| Config runs unpinned `npx -y third-party-mcp` from unknown author | **HIGH — supply-chain rug-pull risk** |
+| Config runs unpinned `npx -y example.invalid/third-party-mcp` from unknown author | **HIGH — supply-chain rug-pull risk** |
 | Server mutates `tools/list` schema after initial approval | **BLOCK — mid-session schema drift** |
 | Remote MCP requests full write OAuth scope for read-only lookup | **HIGH — over-privileged connector** |
 
