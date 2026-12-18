@@ -10,6 +10,14 @@
 > One canonical library of **199 examined agent skills, 18 zero-dependency offline Python verifiers, 14 flagship collections, and all 350/350 Open Alignment Values** spanning **all 10 domains of consequential computation** — backed by **[The Desk ($19/$49 CI Check Packs & $600 48h Independent Examinations)](https://arcopengovernance.org/desk#sample-certificate)**, **[Gen-2 Institutional Observatory](https://arcopengovernance.org/library/institutional-observatory)**, **[Economy of Consequences (GGV)](https://arcopengovernance.org/library/consequence-economics)**, **[Founding Edition 350 & Value Atlas](https://arcopengovernance.org/library/open-alignment-values)**, and verifiable public record at **[arcopengovernance.org/library/shelf](https://arcopengovernance.org/library/shelf)**.
 One canonical package set, five shelves, no divergent versions: **816 canonical packages** in [`canonical/canonical-manifest.json`](canonical/canonical-manifest.json) (slug/hash truth, `arc-canonical-manifest/1`), **199 skills in this repo** for Skills.sh, **421 live on ClawHub** under `@arc-open-governance` at 2026-12-17 (rolling under platform cap; recount before quoting), retrieval over MCP via `arc_standard_library`, and the Wunderland twin in [`canonical/wunderland-twin.json`](canonical/wunderland-twin.json). Downloads are retrieval events, never users; revenue $0; SCREENED is the ceiling.
 
+## The check-in desk for agents
+
+Generic skills do the task. ARC skills check the work before it counts. Install the checker before you trust the doer.
+
+- **Free first:** run a free check and get a signed receipt at [arcopengovernance.org/desk#free-check](https://arcopengovernance.org/desk#free-check).
+- **First paid step:** the $5 trial (5 checks) at [The Desk](https://arcopengovernance.org/desk), then $19 / $49 check packs and the $600 independent examination. Payment buys scrutiny, never a verdict.
+- **Proof:** 556-entry public consequences record, 350 Open Alignment Values, 816 canonical governed packages, 421 live on ClawHub at 2026-12-17 (recount before quoting). Downloads are retrieval events, never users; revenue $0 until a settled receipt; SCREENED is the ceiling. Independent signed evidence; not certification, legal advice, or insurance. Formative Phase 0.
+
 
 <p align="center">
   <a href="https://arcopengovernance.org/desk#sample-certificate">
