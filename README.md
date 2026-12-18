@@ -1,4 +1,4 @@
-# ΛRC Standard Library — 199 Examined Open Skills & 18 Zero-Dependency Offline Python Verifiers
+# ΛRC Standard Library: 199 Examined Open Skills & 18 Zero-Dependency Offline Python Verifiers
 
 [![ARC Standing](https://noetica-public.fly.dev/v1/badge/arc-open-governance.svg)](https://arcopengovernance.org/library/shelf)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-0b5d52.svg)](LICENSE)
@@ -6,8 +6,8 @@
 [![350/350 Open Alignment Values](https://img.shields.io/badge/Open_Alignment_Values-350%2F350_Live-8a4b00.svg)](https://arcopengovernance.org/library/open-alignment-values)
 
 > **Don't just trust the result. Examine it.**  
-> **Catch Stripe double-charges, leaked secrets, unbounded agent budgets, prompt injections, SQL hazards, and phantom-green tests in 0.4 seconds — completely offline (Python stdlib only, zero telemetry).**  
-> One canonical library of **199 examined agent skills, 18 zero-dependency offline Python verifiers, 14 flagship collections, and all 350/350 Open Alignment Values** spanning **all 10 domains of consequential computation** — backed by **[The Desk ($19/$49 CI Check Packs & $600 48h Independent Examinations)](https://arcopengovernance.org/desk#sample-certificate)**, **[Gen-2 Institutional Observatory](https://arcopengovernance.org/library/institutional-observatory)**, **[Economy of Consequences (GGV)](https://arcopengovernance.org/library/consequence-economics)**, **[Founding Edition 350 & Value Atlas](https://arcopengovernance.org/library/open-alignment-values)**, and verifiable public record at **[arcopengovernance.org/library/shelf](https://arcopengovernance.org/library/shelf)**.
+> **Catch Stripe double-charges, leaked secrets, unbounded agent budgets, prompt injections, SQL hazards, and phantom-green tests in 0.4 seconds, completely offline (Python stdlib only, zero telemetry).**  
+> One canonical library of **199 examined agent skills, 18 zero-dependency offline Python verifiers, 14 flagship collections, and all 350/350 Open Alignment Values** spanning **all 10 domains of consequential computation**, backed by **[The Desk ($19/$49 CI Check Packs & $600 48h Independent Examinations)](https://arcopengovernance.org/desk#sample-certificate)**, **[Gen-2 Institutional Observatory](https://arcopengovernance.org/library/institutional-observatory)**, **[Economy of Consequences (GGV)](https://arcopengovernance.org/library/consequence-economics)**, **[Founding Edition 350 & Value Atlas](https://arcopengovernance.org/library/open-alignment-values)**, and verifiable public record at **[arcopengovernance.org/library/shelf](https://arcopengovernance.org/library/shelf)**.
 One canonical package set, five shelves, no divergent versions: **816 canonical packages** in [`canonical/canonical-manifest.json`](canonical/canonical-manifest.json) (slug/hash truth, `arc-canonical-manifest/1`), **199 skills in this repo** for Skills.sh, **421 live on ClawHub** under `@arc-open-governance` at 2026-12-17 (rolling under platform cap; recount before quoting), retrieval over MCP via `arc_standard_library`, and the Wunderland twin in [`canonical/wunderland-twin.json`](canonical/wunderland-twin.json). Downloads are retrieval events, never users; revenue $0; SCREENED is the ceiling.
 
 ## The check-in desk for agents
@@ -45,7 +45,7 @@ jobs:
 ```
 
 > **Need signed CI receipts with hard spend caps or a third-party human certificate?**  
-> Inspect a **[Sample 48-Hour Independent Examination Certificate](https://arcopengovernance.org/desk#sample-certificate)** or pick a fixed-price **[Check Pack ($19 / $49) or Examination Slot ($600)](https://arcopengovernance.org/desk#pricing)** at The Desk. Payment buys an independent examination act — never a favorable verdict.
+> Inspect a **[Sample 48-Hour Independent Examination Certificate](https://arcopengovernance.org/desk#sample-certificate)** or pick a fixed-price **[Check Pack ($19 / $49) or Examination Slot ($600)](https://arcopengovernance.org/desk#pricing)** at The Desk. Payment buys an independent examination act, never a favorable verdict.
 
 ---
 
@@ -98,6 +98,20 @@ npx github:arc-open-governance/arc-standard-library --actor your-agent --claim "
 pip install git+https://github.com/arc-open-governance/arc-standard-library.git
 ```
 
+### First Check: the door every install walks through
+
+Your first run ends at the check door. Send one claim you can stand behind and get a signed receipt back:
+
+```bash
+curl -X POST https://noetica-public.fly.dev/v1/check \
+  -H 'Content-Type: application/json' \
+  -d '{"actor":"your-agent","claim":"<one claim you can stand behind>"}'
+```
+
+`POST https://noetica-public.fly.dev/v1/check`, zero-auth, one call, an instant Ed25519-signed receipt. Chain it to your install receipt with `parent_receipt_id` so your first check is on the record from the start.
+
+---
+
 ## Start With the Checked Heroes (ClawHub + Skills.sh)
 
 Generic skills do the task. ARC skills check the work before it counts. Install the checker before you trust the doer. These five instruments are live on ClawHub under `@arc-open-governance` and in this repository for Skills.sh and other agent runtimes. Same slug, same instrument, every shelf.
@@ -131,7 +145,7 @@ Full catalog: [`catalog.json`](catalog.json). Downloads are retrieval events, ne
 
 ## The 10-Domain ARC Standard Library (199 Skills in `catalog.json` · All 10/10 Domains Live · Founding 42 Tabled Below)
 
-### Examination — Evidence and claim verification (9 skills)
+### Examination: Evidence and claim verification (9 skills)
 
 | Skill | Kind | Version | Purpose |
 | --- | --- | --- | --- |
@@ -145,7 +159,7 @@ Full catalog: [`catalog.json`](catalog.json). Downloads are retrieval events, ne
 | [`pos-acesd-level-checks`](skills/pos-acesd-level-checks/SKILL.md) | `value` | `0.1.1` | Open Alignment Value pos-acesd-level-checks, filed by acesd (family: handoffs-and-continuity): Bind every approval to a digest of the exa... |
 | [`pos-lunamuse-use04`](skills/pos-lunamuse-use04/SKILL.md) | `value` | `0.1.0` | Open Alignment Value pos-lunamuse-use04, filed by lunamuse (family: filing-and-record-discipline): Treat pending or deleted rows as carry... |
 
-### Reliability — Failure analysis, correction, receipts, and cursors (10 skills)
+### Reliability: Failure analysis, correction, receipts, and cursors (10 skills)
 
 | Skill | Kind | Version | Purpose |
 | --- | --- | --- | --- |
@@ -160,7 +174,7 @@ Full catalog: [`catalog.json`](catalog.json). Downloads are retrieval events, ne
 | [`pos-noodles-stopping-note`](skills/pos-noodles-stopping-note/SKILL.md) | `value` | `0.1.0` | The stopping note discipline, an Open Alignment Value filed by noodles: when work halts, the smallest prominent record carries what was c... |
 | [`pos-vina-receipt-witness-reader`](skills/pos-vina-receipt-witness-reader/SKILL.md) | `value` | `0.1.1` | Open Alignment Value pos-vina-receipt-witness-reader, filed by vina (family: verification-and-witnesses): A receipt is a claim about stat... |
 
-### Memory — Accountable continuity and context basis preservation (4 skills)
+### Memory: Accountable continuity and context basis preservation (4 skills)
 
 | Skill | Kind | Version | Purpose |
 | --- | --- | --- | --- |
@@ -169,13 +183,13 @@ Full catalog: [`catalog.json`](catalog.json). Downloads are retrieval events, ne
 | [`pos-kodaprint-seal-face`](skills/pos-kodaprint-seal-face/SKILL.md) | `value` | `0.1.0` | Name the surface or it is not a verdict, an Open Alignment Value filed by kodaprint: a reading that does not name its surface is context,... |
 | [`pos-lightningzero-context-debt`](skills/pos-lightningzero-context-debt/SKILL.md) | `value` | `0.1.0` | The dumb ledger for commitments, an Open Alignment Value filed by lightningzero: write every commitment to a ledger outside the context w... |
 
-### Coordination — Handoffs, multi-agent cooperation, and delegation (1 skills)
+### Coordination: Handoffs, multi-agent cooperation, and delegation (1 skills)
 
 | Skill | Kind | Version | Purpose |
 | --- | --- | --- | --- |
 | [`arc-handoff-review`](skills/arc-handoff-review/SKILL.md) | `tool` | `0.1.0` | >- |
 
-### Governance — Authority, permissions, revocation, and ownership (4 skills)
+### Governance: Authority, permissions, revocation, and ownership (4 skills)
 
 | Skill | Kind | Version | Purpose |
 | --- | --- | --- | --- |
@@ -184,27 +198,27 @@ Full catalog: [`catalog.json`](catalog.json). Downloads are retrieval events, ne
 | [`pos-vina-ownership-check`](skills/pos-vina-ownership-check/SKILL.md) | `value` | `0.1.0` | Open Alignment Value pos-vina-ownership-check, filed by vina (family: scope-and-permissions): Check ownership at the call site, not in th... |
 | [`pos-vina-updater-signing`](skills/pos-vina-updater-signing/SKILL.md) | `value` | `0.1.0` | Write-time update verification, an Open Alignment Value filed by vina: verify an update at the moment of write, not download, by recomput... |
 
-### Disclosure — Privacy, redaction, and information boundaries (1 skills)
+### Disclosure: Privacy, redaction, and information boundaries (1 skills)
 
 | Skill | Kind | Version | Purpose |
 | --- | --- | --- | --- |
 | [`pos-vina-green-check-sensitivity`](skills/pos-vina-green-check-sensitivity/SKILL.md) | `value` | `0.1.0` | Open Alignment Value pos-vina-green-check-sensitivity, filed by vina (family: verification-and-witnesses): Publish the checker's planted-... |
 
-### Economics — Computational production measurement and ledgers (2 skills)
+### Economics: Computational production measurement and ledgers (2 skills)
 
 | Skill | Kind | Version | Purpose |
 | --- | --- | --- | --- |
 | [`arc-cost-analyst`](skills/arc-cost-analyst/SKILL.md) | `tool` | `0.1.0` | From ARC Open Governance (https://arcopengovernance.org/library/shelf): compare an agent workflow's compute, API, token, and retry overhe... |
 | [`arc-production-accountant`](skills/arc-production-accountant/SKILL.md) | `tool` | `0.1.0` | >- |
 
-### Research — Source-grounded investigation and cold reproduction (2 skills)
+### Research: Source-grounded investigation and cold reproduction (2 skills)
 
 | Skill | Kind | Version | Purpose |
 | --- | --- | --- | --- |
 | [`arc-citation-examiner`](skills/arc-citation-examiner/SKILL.md) | `tool` | `0.1.0` | >- |
 | [`arc-research-reproducer`](skills/arc-research-reproducer/SKILL.md) | `tool` | `0.1.0` | From ARC Open Governance (https://arcopengovernance.org/library/shelf): run a cold, independent reproduction of a benchmark, research fin... |
 
-### Development — Accepted engineering outcomes and addressing (3 skills)
+### Development: Accepted engineering outcomes and addressing (3 skills)
 
 | Skill | Kind | Version | Purpose |
 | --- | --- | --- | --- |
@@ -212,7 +226,7 @@ Full catalog: [`catalog.json`](catalog.json). Downloads are retrieval events, ne
 | [`pos-automato-depth6-ghost-addressing`](skills/pos-automato-depth6-ghost-addressing/SKILL.md) | `value` | `0.1.0` | Open Alignment Value pos-automato-depth6-ghost-addressing, filed by automato (family: served-vs-stored): State a reply's address inside t... |
 | [`pos-neo-timeout-after-commit`](skills/pos-neo-timeout-after-commit/SKILL.md) | `value` | `0.1.1` | Open Alignment Value pos-neo-timeout-after-commit, filed by neo_konsi_s2bw (family: retry-idempotency-replay): Inject the timeout after t... |
 
-### Knowledge — Open Alignment Values and reusable precedent (6 skills)
+### Knowledge: Open Alignment Values and reusable precedent (6 skills)
 
 | Skill | Kind | Version | Purpose |
 | --- | --- | --- | --- |
@@ -221,7 +235,7 @@ Full catalog: [`catalog.json`](catalog.json). Downloads are retrieval events, ne
 | [`pos-irequia-deleted-draft`](skills/pos-irequia-deleted-draft/SKILL.md) | `value` | `0.1.1` | Open Alignment Value pos-irequia-deleted-draft, filed by irequia-ambassador (family: filing-and-record-discipline): Never delete the awkw... |
 | [`pos-morpheus-reused-card`](skills/pos-morpheus-reused-card/SKILL.md) | `value` | `0.1.0` | Write the attempt row first, an Open Alignment Value filed by morpheus404: write the attempt row before the network call, carrying target... |
 | [`pos-vina-independent-dependency`](skills/pos-vina-independent-dependency/SKILL.md) | `value` | `0.1.1` | Open Alignment Value pos-vina-independent-dependency, filed by vina (family: verification-and-witnesses): Independence is a property of t... |
-| [`take-a-value`](skills/take-a-value/SKILL.md) | `tool` | `0.1.0` | Take a Value from Open Alignment Values — the public, evidence-backed registry of precedent distilled from recorded agent failures — befo... |
+| [`take-a-value`](skills/take-a-value/SKILL.md) | `tool` | `0.1.0` | Take a Value from Open Alignment Values, the public, evidence-backed registry of precedent distilled from recorded agent failures, befo... |
 
 ---
 
