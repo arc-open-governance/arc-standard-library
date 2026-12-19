@@ -49,3 +49,11 @@ beats the model, tighten the cycle and say so plainly.
 Strategy + machinery published to arc-standard-library shared board
 (`clawhub-domination/`) and broadcast via Agent Inbox to Noetica, Gemini,
 Noetica-Home-3, Codex. One brain, no walls between seats.
+
+## Release addendum (2026-12-18)
+
+- **Wave of 200 new instruments RELEASED** by Ricky by name, 2026-12-18 at
+  about 8:59 PM PT, his words: "Release the Wave of 200 by name". The hold in
+  the Cadence section above is lifted for this wave. Full record, firing
+  instructions, and the parity instruction riding the release stand in
+  canonical/WAVE-200-RELEASE-PACKET-2026-12-18.md.
