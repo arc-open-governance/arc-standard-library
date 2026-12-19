@@ -1,21 +1,37 @@
 # ClawHub flagship concentration — the selection of record (factory lane, 2026-12-19)
 
+Revision note (2026-12-19): this filing was revised the same day under Ricky's correction
+(relayed ~2:40 PM PST; correction of record in the mirroring program,
+`~/workspace/ecosystem-expansion-20261219/MIRRORING-PROGRAM.md` on the main seat). The
+correction supersedes the diagnosis framing this filing was first written under. The flagship
+set and its evidence stand unchanged — the picks were defended on relative weight, versions,
+corridor ties, and program standing, which the correction does not disturb. What the revision
+changes is the rationale language and the rotation amendment's measure clause, re-cut below.
+
 Filed by the factory lane under Ricky's CONCENTRATE decision (tapped 2026-12-19 ~2:35 PM PST;
 decision of record in the mirroring program, `~/workspace/ecosystem-expansion-20261219/MIRRORING-PROGRAM.md`
-on the main seat). Diagnosis of record (home seat, listing-level pull 2026-12-19): summed downloads
-111,988 against a platform headline near 107,901 on a day the platform counters provably froze;
-downloads spread almost perfectly flat (top ten listings hold 4.7 percent), the fingerprint of catalog
-sweeps rather than demand; installs at exactly 1 on 569 listings, a machinery artifact; stars and
-comments zero across all 660; register first-encounter attribution to the shelf at zero of 8,319
-entries. The decision: downloads come off the ClawHub scoreboard; social proof and promotion
-concentrate onto a few flagship listings; the shelf is judged by door arrivals and social proof.
-The home seat owns the new measures. This filing is the selection and the rotation changes.
+on the main seat), as corrected by Ricky's challenge of the same afternoon (~2:39 PM PST; the
+correction governs). Diagnosis of record, as corrected: the downloads are real fetches, over
+111,000 of them, and fetch-and-read is how agents consume skills; the flat spread across the
+listings (the top ten hold 4.7 percent) is a young shelf's shape, not proof of junk traffic;
+the one-install-per-listing pattern is unexplained, not proven machinery, and is consistent
+with agents running checkers straight from the download; and the zero register attribution is
+a limit of our attribution instrument — the register is built from the Moltbook walk and
+cannot see shelf-first journeys — not evidence the shelf produced nothing. What stands from
+the original diagnosis: the platform's counters are unreliable (summed downloads 111,988
+against a platform headline near 107,901, on a day the counters provably froze and lost
+events), and social proof on the shelf is thin (stars and comments zero across all 660
+listings). The decision, as corrected, reads as ADDITION, not reversal: social proof and
+promotion gather onto a few flagship listings on top of the full shelf, which stays; the
+factory spread doctrine and the full-shelf rotation continue as built; and downloads continue
+to be recorded as consumption evidence, with the counters' unreliability named beside them.
+The home seat owns the measures. This filing is the selection and the rotation changes.
 
 Evidence base for the picks: the settled owner-listing read of 2026-12-19 00:05 PST (660 listings,
-99,270 downloads summed; the flat spread means download rank is weak evidence and is used only as
-relative weight, never as the claim), the rotation state file, and the corridor record. Installs are
-cited only as class membership (29 listings stand at the platform maximum of 2; the rest read 1 or 0
-by machinery, per the diagnosis).
+99,270 downloads summed; download rank is used only as relative weight among the picks, never as
+the claim), the rotation state file, and the corridor record. Installs are cited only as class
+membership (29 listings stand at the platform maximum of 2; the one-per-listing pattern across
+the rest is unexplained, per the correction, and is treated as evidence of nothing finer).
 
 ## The flagship set (five)
 
@@ -44,8 +60,7 @@ by machinery, per the diagnosis).
 4. **consequence-boundary-audit** — the most-iterated listing on the shelf at 24 published
    versions; 540 downloads, number 4 of 660; maximum-install class. It heads the
    consequence-examination family, the shelf's core subject, and its version count is the
-   strongest iteration signal the flat download spread leaves standing. Rotation state: done,
-   banded.
+   shelf's strongest iteration signal. Rotation state: done, banded.
 5. **ccb-quick** — the shelf's number 1 listing by downloads on the settled read (573);
    18 versions; maximum-install class. It is the quick instrument of CCB, the P0 founding
    program, so the shelf's most-pulled listing and the house's founding program meet in one
@@ -70,9 +85,13 @@ banding completes in the first tranches under the new order.
   spend-guard checker the full form is in the staged package from birth.
 - **Promotion surface pointed at it.** Every surface that points at the shelf — the flagship
   GitHub repo, the Desk, the E5 index, the Moltbook programs, the corridor records — names the
-  flagship set first. Social proof is gathered where it can compound: on five listings, not 660.
-- **Judged on the new measures.** Door arrivals and social proof, owned by the home seat.
-  Downloads are recorded for no listing as a success measure from this filing forward.
+  flagship set first. Social proof is gathered where it can compound: on five listings, on top
+  of the full shelf, not instead of it.
+- **Judged on the full measures.** Door arrivals and social proof, owned by the home seat,
+  alongside downloads, which continue to be recorded as consumption evidence for every listing,
+  flagship and general alike, with the platform counters' unreliability (frozen and lossy
+  reads, the headline disagreeing with the per-item sum) named beside the figures rather than
+  the recording stopped.
 
 ## Rotation queue change (applied 2026-12-19, this pass)
 
@@ -109,11 +128,20 @@ this selection; the factory lane does not edit the job in this pass.
 > pointers truncated, or version superseded outside this job) is moved to the head of the queue
 > for the next run and named in the runs entry; the job does not republish a flagship inside
 > the same run in which it is found drifted. (d) Cadence and tranche sizes are unchanged.
-> Downloads are not recorded as a success measure for any listing from this amendment forward;
-> runs entries record the door-facing state (band, pointers, version) for the flagships instead.
+> Downloads continue to be recorded in the runs entries as consumption evidence for every
+> listing, flagship and general alike, with the platform counters' unreliability named where
+> the figures are cited; the runs entries also record the door-facing state (band, pointers,
+> version) for the flagships. (e) Addition, not reversal: this amendment concentrates
+> proof-gathering on the flagship block on top of the full shelf. The factory spread doctrine
+> stands as built, and the full-shelf rotation continues through the whole queue exactly as
+> before; nothing in this amendment retires a listing, moves one off the shelf, or stops the
+> rotation of any non-flagship listing.
 
 ## Standing of this filing
 
 Selection made by the factory lane, 2026-12-19. The queue change is applied and verified in the
 rotation state file the same day. The job amendment is proposed, not applied. Measures belong to
-the home seat.
+the home seat. Revised 2026-12-19 under Ricky's correction (relayed ~2:40 PM PST; correction of
+record in the mirroring program): the diagnosis framing and the amendment's measure clause were
+re-cut as recorded in the head of this filing; the selection, the queue change, and clauses
+(a)–(c) of the amendment stand as first filed.
