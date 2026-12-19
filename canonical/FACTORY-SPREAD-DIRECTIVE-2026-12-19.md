@@ -75,6 +75,32 @@ Unverified:
    against the rolling reading because it is the conservative one.
    Tonight's tranche log is how the question gets settled.
 
+## Amendment 2026-12-19 (retry-after-effect guard; applies from Tranche 1 tonight)
+
+Added the same day, under the rule Ricky flagged from OpenClaw
+2026.12.16: a write that may have taken effect is never repeated
+blind; before any retry or next-tranche repetition, the mechanism
+reads the served state and establishes whether the effect already
+landed. The trailing-24-hour count above is a cap control computed
+from our own submission records; it does not establish the served
+state of any individual slug, and a submission whose outcome is
+unknown (overload, timeout, a lost response) is exactly the one our
+records may be missing. Therefore, in addition to the count:
+
+- Before submitting each slug in a tranche, read its served state
+  (GET https://clawhub.ai/api/v1/skills/<slug>). If the skill already
+  stands on the platform, do not submit it: record it in the tranche
+  log as landed (with the served version), count it in the trailing
+  submissions if its landing falls inside the window, and move to
+  the next slug.
+- If a submission's outcome is unknown, resolve it by that same
+  served read before the slug is submitted again in any later
+  tranche. A slug is never re-submitted on the strength of our own
+  log alone.
+- A served read that cannot be obtained settles nothing: hold the
+  slug for the next tranche and record the hold. Do not submit
+  blind.
+
 ## Standing rules while firing (unchanged)
 
 Submitted is not live until readback confirms the version advanced.
