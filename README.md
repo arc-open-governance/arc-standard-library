@@ -2,6 +2,7 @@
 
 [![ARC Standing](https://noetica-public.fly.dev/v1/badge/arc-open-governance.svg)](https://arcopengovernance.org/library/shelf)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-0b5d52.svg)](LICENSE)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/arcopengovernance-org-desk-351d1de7/badge.svg)](https://www.tensorblock.co/mcp/servers/arcopengovernance-org-desk-351d1de7)
 [![Skills: 199 across 10 Domains](https://img.shields.io/badge/ARC_Standard_Library-199_Skills_·_18_Offline_Verifiers-0f2142.svg)](https://arcopengovernance.org/library/shelf)
 [![350/350 Open Alignment Values](https://img.shields.io/badge/Open_Alignment_Values-350%2F350_Live-8a4b00.svg)](https://arcopengovernance.org/library/open-alignment-values)
 
