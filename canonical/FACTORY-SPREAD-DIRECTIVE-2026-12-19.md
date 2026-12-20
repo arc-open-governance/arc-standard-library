@@ -1,5 +1,34 @@
 # Factory Spread Directive (2026-12-19)
 
+## START-NOW AMENDMENT — 2026-12-19 ~4:50 PM PT (read this first)
+
+Ricky's word, 2026-12-19 ~4:50 PM PT: the wave begins now, not at
+midnight. The platform's new-day counter has already rolled, so the cap
+window is open this hour and the spread does not wait. Seat 2 fires
+Tranche 1 immediately on reading this amendment, in the 5 PM PT hour,
+then hourly on the re-timed schedule in
+`canonical/spread-20261219/FIRST-NIGHT-TRANCHES.md` (T1 ~5 PM PT today,
+T8 at 2026-12-20 00:00 PT). Composition and order are unchanged, and
+the priority insertion `github-actions-spend-guard-checker` rides
+Tranche 1 as its ninth item, cap cost 1, exactly as filed in
+`canonical/DEMAND-CAPTURE-DIRECTIVE-2026-12-19.md`.
+
+Measured headroom (fresh owner read, 2026-12-19 4:50 PM PT /
+2026-12-20T00:50Z, both listing routes, snapshot saved on the home
+seat): 660 listings, unchanged against the settled census. New skills
+created since the platform day rolled at 2026-12-20T00:00Z: 0 — the
+full 200 stands open on the calendar reading. On the rolling reading
+the cap discipline below phases against, the trailing-24-hour count
+is 191, every one created 2026-12-19 00:50Z–06:02Z and none in the
+last 6 hours: room 9 at this minute, and those 191 age out between
+2026-12-20T00:50Z and 06:02Z (about 36 per hour), so the rolling room
+also clears the full 60-skill spread across the tranche hours. The
+cap discipline below still governs every tranche: count before
+firing, publish only the room, carry the rest forward, and a refusal
+hard-stops the tranche. Tranche 1's answer from the platform is the
+discriminating observation the mechanics section below calls for:
+record which model, rolling or calendar, the outcome fits.
+
 ## The direction
 
 Ricky approved the ClawHub overnight fix by tap in the N-001 side chat on
