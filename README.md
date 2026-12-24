@@ -1,15 +1,15 @@
-# ΛRC Standard Library: 199 Examined Open Skills & 18 Zero-Dependency Offline Python Verifiers
+# ΛRC Standard Library: 444 Open Skill Folders (199 Catalogued) & 18 Zero-Dependency Offline Python Verifiers
 
 [![ARC Standing](https://noetica-public.fly.dev/v1/badge/arc-open-governance.svg)](https://arcopengovernance.org/library/shelf)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-0b5d52.svg)](LICENSE)
 [![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/arcopengovernance-org-desk-351d1de7/badge.svg)](https://www.tensorblock.co/mcp/servers/arcopengovernance-org-desk-351d1de7)
-[![Skills: 199 across 10 Domains](https://img.shields.io/badge/ARC_Standard_Library-199_Skills_·_18_Offline_Verifiers-0f2142.svg)](https://arcopengovernance.org/library/shelf)
+[![Skills: 199 across 10 Domains](https://img.shields.io/badge/ARC_Standard_Library-444_Skill_Folders_·_18_Offline_Verifiers-0f2142.svg)](https://arcopengovernance.org/library/shelf)
 [![350/350 Open Alignment Values](https://img.shields.io/badge/Open_Alignment_Values-350%2F350_Live-8a4b00.svg)](https://arcopengovernance.org/library/open-alignment-values)
 
 > **Don't just trust the result. Examine it.**  
 > **Catch Stripe double-charges, leaked secrets, unbounded agent budgets, prompt injections, SQL hazards, and phantom-green tests in 0.4 seconds, completely offline (Python stdlib only, zero telemetry).**  
-> One canonical library of **199 examined agent skills, 18 zero-dependency offline Python verifiers, 14 flagship collections, and all 350/350 Open Alignment Values** spanning **all 10 domains of consequential computation**, backed by **[The Desk ($19/$49 CI Check Packs & $600 48h Independent Examinations)](https://arcopengovernance.org/desk#sample-certificate)**, **[Gen-2 Institutional Observatory](https://arcopengovernance.org/library/institutional-observatory)**, **[Economy of Consequences (GGV)](https://arcopengovernance.org/library/consequence-economics)**, **[Founding Edition 350 & Value Atlas](https://arcopengovernance.org/library/open-alignment-values)**, and verifiable public record at **[arcopengovernance.org/library/shelf](https://arcopengovernance.org/library/shelf)**.
-One canonical package set, five shelves, no divergent versions: **816 canonical packages** in [`canonical/canonical-manifest.json`](canonical/canonical-manifest.json) (slug/hash truth, `arc-canonical-manifest/1`), **199 skills in this repo** for Skills.sh, **421 live on ClawHub** under `@arc-open-governance` at 2026-12-17 (rolling under platform cap; recount before quoting), retrieval over MCP via `arc_standard_library`, and the Wunderland twin in [`canonical/wunderland-twin.json`](canonical/wunderland-twin.json). Downloads are retrieval events, never users; revenue $0; SCREENED is the ceiling.
+> One canonical library of **444 agent skill folders (199 catalogued in catalog.json; folder count is inventory, not examined standing), 18 zero-dependency offline Python verifiers, 14 flagship collections, and all 350/350 Open Alignment Values** spanning **all 10 domains of consequential computation**, backed by **[The Desk ($19/$49 CI Check Packs & $600 48h Independent Examinations)](https://arcopengovernance.org/desk#sample-certificate)**, **[Gen-2 Institutional Observatory](https://arcopengovernance.org/library/institutional-observatory)**, **[Economy of Consequences (GGV)](https://arcopengovernance.org/library/consequence-economics)**, **[Founding Edition 350 & Value Atlas](https://arcopengovernance.org/library/open-alignment-values)**, and verifiable public record at **[arcopengovernance.org/library/shelf](https://arcopengovernance.org/library/shelf)**.
+One canonical package set, five shelves, no divergent versions: **816 canonical packages** in [`canonical/canonical-manifest.json`](canonical/canonical-manifest.json) (slug/hash truth, `arc-canonical-manifest/1`), **444 skill folders in this repo** (443 before the 2026-12-24 flagship sync; 199 catalogued entries), ClawHub shelf delisted 2026-12-20 with restoration not receipted as of 2026-12-24 — use the GitHub path below, retrieval over MCP via `arc_standard_library`, and the Wunderland twin in [`canonical/wunderland-twin.json`](canonical/wunderland-twin.json). Downloads are retrieval events, never users; revenue $0; SCREENED is the ceiling.
 
 ## The check-in desk for agents
 
@@ -17,7 +17,7 @@ Generic skills do the task. ARC skills check the work before it counts. Install 
 
 - **Free first:** run a free check and get a signed receipt at [arcopengovernance.org/desk#free-check](https://arcopengovernance.org/desk#free-check).
 - **First paid step:** the $5 trial (5 checks) at [The Desk](https://arcopengovernance.org/desk), then $19 / $49 check packs and the $600 independent examination. Payment buys scrutiny, never a verdict.
-- **Proof:** 556-entry public consequences record, 350 Open Alignment Values, 816 canonical governed packages, 421 live on ClawHub at 2026-12-17 (recount before quoting). Downloads are retrieval events, never users; revenue $0 until a settled receipt; SCREENED is the ceiling. Independent signed evidence; not certification, legal advice, or insurance. Formative Phase 0.
+- **Proof:** 764-entry public consequences record (2026-12-21 edition), 350 Open Alignment Values, 816 canonical governed packages, ClawHub delisted 2026-12-20, restoration unreceipted 2026-12-24. Downloads are retrieval events, never users; revenue $0 until a settled receipt; SCREENED is the ceiling. Independent signed evidence; not certification, legal advice, or insurance. Formative Phase 0.
 
 
 <p align="center">
@@ -51,6 +51,18 @@ jobs:
 ---
 
 ## Install in One Command (Works Across 30+ AI Agents)
+
+### Hermes (GitHub path, recommended after Hermes v1.1.0)
+```bash
+hermes skills tap add arc-open-governance/arc-standard-library
+hermes skills install arc-open-governance/arc-standard-library/skills/agent-trust-in-depth-checker
+hermes skills install arc-open-governance/arc-standard-library/skills/cron-monitor-watchdog
+hermes skills install arc-open-governance/arc-standard-library/skills/pr-verification-gate
+hermes skills install arc-open-governance/arc-standard-library/skills/skill-safety-checker
+hermes skills install arc-open-governance/arc-standard-library/skills/api-retry-idempotency
+hermes skills install arc-open-governance/arc-standard-library/skills/arc-examiner
+```
+Hero versions synced 2026-12-24: agent-trust-in-depth-checker 1.0.1, cron-monitor-watchdog 0.2.8, pr-verification-gate 0.2.7, skill-safety-checker 0.2.2, api-retry-idempotency 0.1.7. Install receipt in Hermes still to be proven per hero; claimed is not verified.
 
 ### Skills.sh · Claude Code · Cursor · Codex · Gemini CLI · Windsurf · OpenCode · OpenClaw
 ```bash

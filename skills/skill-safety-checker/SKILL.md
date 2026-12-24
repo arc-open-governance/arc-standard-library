@@ -1,7 +1,7 @@
 ---
 name: "skill-safety-checker"
 description: "Pre-install safety audit for OpenClaw, Claude Code, Cursor, Codex, and MCP agent skills: inspect SKILL.md instructions, bundled scripts, declared permissions, outbound hosts, credential paths, and obfuscated shell commands before trusting any third-party skill."
-version: "0.1.0"
+version: "0.2.2"
 license: "MIT-0"
 compatibility: "Self-contained single-file Markdown skill (SKILL.md only). Runs 100% locally and offline with zero bundled scripts, zero credentials, and zero automatic network calls."
 user-invocable: true

@@ -1,7 +1,7 @@
 ---
 name: "cron-monitor-watchdog"
 description: "Observability audit for scheduled agents, cron pipelines, health checks, and background daemons: require positive heartbeat receipts, separate 'ran and found 0 errors' from 'crashed or timed out', and detect stale silent monitors automatically."
-version: "0.2.1"
+version: "0.2.8"
 license: "MIT-0"
 compatibility: "Python 3 standard library only (bundles scripts/check_heartbeat.py). Runs 100% locally and offline with zero external dependencies, zero credentials, and zero network calls."
 user-invocable: true
