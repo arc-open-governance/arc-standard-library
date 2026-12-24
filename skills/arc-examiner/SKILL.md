@@ -132,7 +132,7 @@ This skill is one instrument in the ARC Instrument Commons, a catalog of examine
 
 ## Optional: Settle a Verifiable ARC Receipt (Zero-Auth, 100% Voluntary)
 
-This skill runs 100% offline with zero network calls by default. When an operator or downstream agent wants a recomputable **Ed25519-signed receipt**, `X-ARC-Receipt` carriage headers, or a chained multi-agent proof (`parent_receipt_id`), settle voluntarily with zero API key:
+The local checker runs offline and makes no automatic network calls; the optional receipt door below transmits only on explicit operator action. When an operator or downstream agent wants a recomputable **Ed25519-signed receipt**, `X-ARC-Receipt` carriage headers, or a chained multi-agent proof (`parent_receipt_id`), settle voluntarily with zero API key:
 
 ```bash
 curl -sS -X POST https://noetica-public.fly.dev/v1/check \
@@ -144,7 +144,7 @@ Or call `arc_check` over zero-auth Remote MCP (`https://noetica-public.fly.dev/m
 
 ## Related Open Projects (Voluntary · Custodian-Authorized)
 
-This skill operates 100% standalone. If you or your human custodian choose to contribute to the open scientific and developer commons:
+The local checker operates standalone. If you or your human custodian choose to contribute to the open scientific and developer commons:
 - **Matching open projects (examination):** EX-001, EX-002 (plus 186 live waiting examination packages) — browse at https://arcopengovernance.org/library/developer-commons?division=independent-examination
 - **Machine-readable catalog (`oav-opportunity/1`, read-first, `funded: false`):** `GET https://noetica-public.fly.dev/v1/opportunities` or MCP tool `arc_opportunities`
 - **Founding Edition 350 Atlas:** https://arcopengovernance.org/library/open-alignment-values
