@@ -5,7 +5,7 @@
   "install_skills_sh": "npx skills add arc-open-governance/arc-standard-library",
   "remote_mcp": "https://noetica-public.fly.dev/mcp",
   "zero_auth_check": "https://noetica-public.fly.dev/v1/check",
-  "total_skills": 199,
+  "total_skills": 444,
   "domains_covered": 10,
   "flagship_suites": [
     {
@@ -1941,5 +1941,9 @@
   "founding_edition_coverage": "350/350 (100%)",
   "executable_verifiers_count": 18,
   "conversion_verifiers_doc": "docs/CONVERSION-VERIFIERS.md",
-  "unified_repo_scanner": "tools/arc_verify_all.py"
+  "unified_repo_scanner": "tools/arc_verify_all.py",
+  "skill_folders_in_repo": 444,
+  "catalogued_skills": 199,
+  "counts_as_of": "2026-12-24",
+  "counts_note": "444 skill folders under skills/ after agent-trust-in-depth-checker sync; catalog array lists 199 curated entries. Folder count is inventory, not examined standing."
 }

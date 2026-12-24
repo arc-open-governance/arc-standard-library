@@ -1,7 +1,7 @@
 ---
 name: "api-retry-idempotency"
 description: "Reliability audit for webhook senders, SaaS integrations, email/CRM bots, and autonomous API agents: fence retries with stable idempotency keys, reconcile timeout-after-commit ambiguity, and isolate batch failures so recovery never sends duplicates."
-version: "0.1.0"
+version: "0.1.7"
 license: "MIT-0"
 compatibility: "Self-contained single-file Markdown skill (SKILL.md only). Runs 100% locally and offline with zero bundled scripts, zero credentials, and zero automatic network calls."
 user-invocable: true
