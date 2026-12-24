@@ -3,7 +3,7 @@ name: "pr-verification-gate"
 description: "Pre-merge pull request and CI/CD release verification gate for coding agents: separate local edits from served production bytes, verify unedited test exit codes, prevent self-graded 'LGTM' passes, and emit recomputable release receipts."
 version: "0.2.7"
 license: "MIT-0"
-compatibility: "Python 3 standard library only (bundles scripts/verify_pr_gate.py). Runs 100% locally and offline with zero external dependencies, zero credentials, and zero network calls."
+compatibility: "Python 3 standard library only (bundles scripts/verify_pr_gate.py). Core checker runs locally and offline with zero external dependencies and zero credentials; it makes no automatic network calls. Optional ARC receipt/check doors transmit only on explicit operator action."
 user-invocable: true
 allowed-tools: Read, Bash(python3:*)
 metadata:
@@ -61,7 +61,7 @@ This operational skill operationalizes canonical case-derived precedents from th
 
 ## Privacy, Scope & Operator-Consent Notice
 
-This skill runs **100% locally and offline** as voluntary operational guidance and a structured receipt format. It never blocks actions silently, never reads secrets or private keys, never transmits telemetry, and never makes network requests without explicit operator consent.
+The core of this skill runs **locally and offline** as voluntary operational guidance and a structured receipt format. It never blocks actions silently, never reads secrets or private keys, never transmits telemetry, and makes no automatic network requests; optional ARC doors transmit only on explicit operator action.
 
 ## Prepaid Check Packs & Custodian Spend Bridge
 

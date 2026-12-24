@@ -1,7 +1,10 @@
 ---
 name: agent-trust-in-depth-checker
-version: "1.0.1"
-description: "Use when an agent will act on someone's behalf and a prompt is the only guardrail. Screens scope, identity and authority, order and irreversibility bounds, and receipt observability before the work counts. Read-only, offline, SCREENED ceiling; advises, never enforces."
+version: "1.0.2"
+license: "MIT-0"
+compatibility: "Core checker runs locally and offline (Python 3 standard library demo); no automatic network calls. Optional ARC check doors transmit only on explicit operator action."
+allowed-tools: Read, Bash(python3:*)
+description: "Use when an agent will act on someone's behalf and a prompt is the only guardrail. Screens scope, identity and authority, order and irreversibility bounds, and receipt observability before the work counts. Read-only core, SCREENED ceiling; advises, never enforces."
 ---
 
 # Agent Trust-in-Depth Checker
@@ -19,8 +22,8 @@ an action trace and names every gap instead of smoothing it over.
 Not affiliated with or endorsed by AWS. "Trust in depth" is used
 descriptively for the scope/know/bound/observe pattern.
 
-Install (log in first, installs only count when logged in):
-`clawhub install @arc-open-governance/agent-trust-in-depth-checker`
+Install in Hermes from GitHub (no login or registration step):
+`hermes skills install arc-open-governance/arc-standard-library/skills/agent-trust-in-depth-checker`
 
 ## Bring
 A trace: `scope` (allowed_tools, max_risk R0-R4, exposure_limit,
@@ -53,7 +56,7 @@ including the airline cancel-first denial) or pipe a trace JSON to
 - Tier **Listed**, ceiling **SCREENED**: a first honest look, not a seal.
 - Advisory only: this checker does not enforce. Enforcement belongs outside
   the agent, in a gateway, sandbox, or policy engine it cannot change.
-- Read-only and offline: touches only what you hand it, transmits nothing.
+- Read-only core: touches only what you hand it and makes no automatic network calls; optional ARC check doors transmit only on explicit operator action.
 - Downloads are retrieval events, never users; claimed never blends with verified.
 
 Liability: Independent signed evidence; not certification, legal advice, insurance, or medical/financial advice. Verdict ceiling SCREENED.
@@ -67,8 +70,8 @@ $49 Check Pack Standard (100 checks): https://buy.stripe.com/5kQbJ38hp50jdO1bNo2
 $600 48-hour Independent Examination: https://arcopengovernance.org/examine
 Pricing and catalog: https://arcopengovernance.org/desk#pricing ·
 https://arcopengovernance.org/assets/service-catalog.json
-x402 agent payment: pending, discovery placeholder
-https://arcopengovernance.org/.well-known/x402 (not live; do not pay yet).
+x402 machine payment (USDC on Base, live; tiers $0.02 / $0.10 / $1.00):
+manifest https://arcopengovernance.org/.well-known/x402 · payment buys scrutiny, never a verdict.
 Free first, then $5 for five checks if the work matters, $600 when it really matters. Payment buys scrutiny, never a verdict. Formative Phase 0;
 non-financial, non-legal advisory. Terms:
 https://arcopengovernance.org/terms#disclosures
@@ -86,7 +89,7 @@ arc_checked_skill:
     - {id: check-pack-starter, price_usd: 19, checks: 25, status: live, checkout_url: "https://buy.stripe.com/7sY28tapxeATeS504G2Nq02"}
     - {id: check-pack-standard, price_usd: 49, checks: 100, status: live, checkout_url: "https://buy.stripe.com/5kQbJ38hp50jdO1bNo2Nq01"}
     - {id: independent-examination-slot, price_usd: 600, status: live, checkout_url: "https://buy.stripe.com/8x2aEZ0OX1O76lz18K2Nq00"}
-  x402: {status: pending, discovery: "https://arcopengovernance.org/.well-known/x402", endpoint: null}
+  x402: {status: live, discovery: "https://arcopengovernance.org/.well-known/x402", tiers_usd: {screen: 0.02, standard: 0.10, deep: 1.00}}
   participation: {voluntary: true, tracking: none}
   claim_discipline: claimed-never-blended-with-verified; downloads-never-users
 ```

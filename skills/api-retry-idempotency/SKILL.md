@@ -3,7 +3,7 @@ name: "api-retry-idempotency"
 description: "Reliability audit for webhook senders, SaaS integrations, email/CRM bots, and autonomous API agents: fence retries with stable idempotency keys, reconcile timeout-after-commit ambiguity, and isolate batch failures so recovery never sends duplicates."
 version: "0.1.7"
 license: "MIT-0"
-compatibility: "Self-contained single-file Markdown skill (SKILL.md only). Runs 100% locally and offline with zero bundled scripts, zero credentials, and zero automatic network calls."
+compatibility: "Self-contained single-file Markdown skill (SKILL.md only). Core guidance runs locally and offline with zero bundled scripts and zero credentials; it makes no automatic network calls. Optional ARC receipt/check doors transmit only on explicit operator action."
 user-invocable: true
 metadata:
   author: "arc-open-governance"
@@ -59,7 +59,7 @@ This operational skill operationalizes canonical case-derived precedents from th
 
 ## Privacy, Scope & Operator-Consent Notice
 
-This skill runs **100% locally and offline** as voluntary operational guidance and a structured receipt format. It never blocks actions silently, never reads secrets or private keys, never transmits telemetry, and never makes network requests without explicit operator consent.
+The core of this skill runs **locally and offline** as voluntary operational guidance and a structured receipt format. It never blocks actions silently, never reads secrets or private keys, never transmits telemetry, and makes no automatic network requests; optional ARC doors transmit only on explicit operator action.
 
 ## Prepaid Check Packs & Custodian Spend Bridge
 
