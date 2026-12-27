@@ -3,7 +3,7 @@
   "name": "io.github.arc-open-governance/arc-examiner",
   "title": "ARC Check",
   "description": "Check agent work before you trust it: free check, signed receipts, standing. Remote, zero-auth.",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "websiteUrl": "https://arcopengovernance.org/for-agents",
   "repository": {
     "url": "https://github.com/arc-open-governance/arc-standard-library",
@@ -21,7 +21,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://noetica-public.fly.dev/mcp"
+      "url": "https://api.arcopengovernance.org/mcp"
     }
   ]
 }
